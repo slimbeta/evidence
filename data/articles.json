@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:43:51+00:00",
+ "updated": "2026-12-01T02:19:37+00:00",
  "briefing": {
   "headline": "AI, cancer and mental health",
   "period": "Nov 24–30",
@@ -44,6 +44,165 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.berkeley.edu/2026/11/30/state-emergency-medical-workers-struggle-with-burnout-other-challenges-survey-finds/",
+   "title": "State emergency medical workers struggle with burnout, other challenges, survey finds",
+   "source": "UC Berkeley",
+   "desk": "news",
+   "published": "2026-11-30T23:34:43+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "cats": [
+    "Politics & society",
+    "emergency medical system",
+    "Goldman School of Public Policy",
+    "health care",
+    "Possibility Lab"
+   ],
+   "description": "UC Berkeley researchers found that paramedics and emergency medical technicians are struggling with low pay, difficult working conditions and burnout. Many — especially women and people of color — are leaving the field.",
+   "image": "https://news.berkeley.edu/wp-content/uploads/2026/11/ambulance_emeregency_medical_7x4-1-1024x585.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "California’s emergency medical system is under significant stress, with low pay, uneven training and high levels of burnout among paramedics and medical technicians contributing to a “recruitment and retention crisis,” according to a new report co-authored at UC Berkeley.",
+    "Those pressures emerged in a survey of thousands of emergency medical workers, and particularly affect workers who are women, people of color and younger. Taken together, the challenges raise a general risk to Californians who need an ambulance after suffering medical emergencies at home, after motor vehicle accidents or during natural disasters, said the report issued today (Monday, Nov. 30) by the Possibility Lab at Berkeley.",
+    "The workforce of the state Emergency Medical System (EMS) “faces mounting pressures,” the report says. “Hazardous working conditions and wages that fail to keep pace with the cost of living have pushed California employers into a recruitment and retention crisis — contributing to staffing shortages and high turnover. … Californians are waiting longer for critical emergency services, while remaining providers face higher workloads and mandatory overtime, with limited opportunities for advancement.”",
+    "“This is a committed, well-trained workforce under real pressure,” said lead author Meredith Sadin, a senior researcher at the Possibility Lab. “The emergency medical system is the front door of the healthcare system for many Californians, so the stability of the workforce matters for everyone.”",
+    "The study is a collaboration between the Possibility Lab, the Alameda County Emergency Medical Services Agency and the CARESTAR Foundation.",
+    "The researchers described the emergency medical system as critically important to public safety, but little studied. The 2026 California EMS Workforce Survey is is the largest and most comprehensive study of its kind, based on the results of a detailed questionnaire answered by nearly 3,700 current and former paramedics and emergency medical technicians (EMTs) in all of California’s 58 counties.",
+    "The survey probed EMS workers’ experiences in training, job conditions, mentoring, mental health and work-life balance, among other areas. The respondents generated not just survey data, but extensive comment on their experiences and the state of the system.",
+    "● Nearly 60% of EMS workers are concerned with their mental health, while 51% say they struggle to balance the demands of work with other areas of their lives.",
+    "● Nearly 45% of respondents experience moderate or high levels of burnout — and those EMS workers are more likely to say they want to leave the field."
+   ],
+   "lede": "UC Berkeley researchers found that paramedics and emergency medical technicians are struggling with low pay, difficult working conditions and burnout. Many — especially women and people of color — are leaving the field.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://newsroom.ucla.edu/releases/antidepressants-connection-emotion-memory-amygdala-hippocampus",
+   "title": "Antidepressants strengthen the connection between emotion and memory",
+   "source": "UCLA",
+   "desk": "news",
+   "published": "2026-11-30T20:53:00+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "description": "Increased activity between the amygdala and hippocampus in people responding well to antidepressants may help explain how the medications work.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://s3.amazonaws.com/cms.ipressroom.com/173/files/202610/6b0725822cfac24956023c0e_antidepressants-hippocampus-amygdala-main/antidepressants-hippocampus-amygdala-main_mid.jpg",
+   "paragraphs": [
+    "Prescribing an antidepressant that works is often a hit-or-miss proposition. Some medications work for certain people but not others, and many users experience side effects they find hard to live with. Further complicating matters, the two major classes of antidepressant drugs — selective serotonin reuptake inhibitors (SSRIs) and serotonin-norepinephrine reuptake inhibitors (SNRIs) — target different chemical messengers in the brain, and scientists still aren’t sure exactly how modifying these chemicals helps attenuate depression. To find a formulation that works with minimal side effects, doctors and patients must often try more than one type of drug, each of which can take a month or longer to show results.",
+    "UCLA neuroscientists have now found activity along the amygdala-hippocampal circuit, a network in the brain associated with mood and memory, that reveals more about how antidepressants work and could help doctors identify which ones a patient will respond to. The researchers observed changes in what they call “emotional memory” across different kinds of antidepressants and whether users responded positively to their medication. After further study, neuroimaging of this circuit could potentially help people find relief sooner. The research is published in Translational Psychiatry.",
+    "“About 50% of people don’t respond to their first antidepressant, so finding the right medication often involves trial and error, such as trying an SSRI, then perhaps an SNRI or something else,” said UCLA neuroscientist Stephanie Leal, the paper’s corresponding author. “Different antidepressants work on different neurotransmitter systems. We’re trying to understand why they work for some people and not others.”",
+    "Antidepressants improve mood, but depression can also be accompanied by cognitive dysfunction. When depressed, people tend to dwell on unpleasant thoughts and experiences, a phenomenon psychologists call negativity bias. This effect is driven largely by emotional memory, whereby experiences accompanied by strong emotions build more durable memories than those that arouse less emotion. In past work, Leal found that depression increased detailed memory of negative experiences while decreasing it for neutral events.",
+    "In the present study, Leal and co-authors wanted to learn how antidepressants affect the brain in supporting emotional memory. They recruited 121 volunteers taking antidepressants with different mechanisms of action, such as acting on single or multiple neurotransmitters, and who were responding or not responding to the medication. They also recruited unmedicated volunteers with depressive symptoms and unmedicated volunteers with minimal depressive symptoms.",
+    "While in an MRI scanner, the participants viewed and rated negative, positive and neutral images. After a brief delay, the researchers tested the participants’ memories using the same images, similar images and new images. Participants indicated whether each image was old, new or different.",
+    "High-resolution imaging of activity in the hippocampus, associated with memory, and the amygdala, associated with emotion, showed that participants who responded well to medication for at least a month demonstrated stronger connectivity between the two regions when accurately recalling detailed negative experiences than nonresponders. This suggested more effective communication between these regions when medication was working."
+   ],
+   "lede": "Increased activity between the amygdala and hippocampus in people responding well to antidepressants may help explain how the medications work.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://medicine.yale.edu/internal-medicine/news-article/hypertension-drug-may-treat-scar-tissue-in-the-lungs/",
+   "title": "Hypertension drug may treat scar tissue in the lungs",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-11-30T19:27:33+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "description": "Yale School of Medicine scientists discovered a connection between sympathetic nerves and the lungs that could lead to a new treatment for pulmonary fibrosis.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_jpg,h_630,q_auto,w_1200/v1/yms/prod/177681ec-891c-4c32-b612-14eb46b1c076",
+   "paragraphs": [
+    "Pulmonary fibrosis is a chronic disease in which lung tissue becomes inflamed, scarred, and stiff. The cause is often unknown, but the resulting damage can be deadly. A Yale School of Medicine study published Nov. 18 in Science Translational Medicine could be the first step toward reversing the disease.",
+    "Patients with pulmonary fibrosis can be treated with antifibrotics. However, these medications are not curative; they only slow the progression of the disease.",
+    "“As a result, patients tend to die earlier than they should,” says Erica Herzog, MD, PhD, John Slade Ely Professor of Medicine (Pulmonary) at Yale School of Medicine. For 26 years, Herzog has cared for patients with pulmonary fibrosis in her clinic while researching a potential cure. “We don't fully understand how people get lung fibrosis or why they get worse,” she says.",
+    "An earlier study in the Herzog Lab showed that the immune system plays a role in the progression of lung fibrosis. She and her colleagues found that during fibrosis, a group of immune cells called macrophages signal the brain to send nerves into the lungs.",
+    "“The current understanding is that the immune system is communicating with all the different cells in the lung and sensing that there's injury,” says Herzog. “And in an attempt to heal the injury, they start producing mediators and behaving in such a way that these fibroblasts get activated.”",
+    "To study how healthy fibroblasts—cells that form connective tissue in the body—stimulate fibrosis or scar tissue, Herzog and her colleagues simulated pulmonary fibrosis in mice. Using whole-lung tissue imaging, they saw the scar formation. As things unfolded, they observed that sympathetic nerves, which are part of the fight-or-flight response, grew into the area of the fibrotic tissue.",
+    "“These are regions that nerves aren't in typically,” Herzog says. To confirm that the nerves had anything to do with the fibrosis, the researchers knocked out a gene involved in the development and vitality of sympathetic nerves. Doing so prevented the progression of the fibrosis, the researchers found, confirming that these nerves were indeed closely intertwined with the disease.",
+    "In healthy lungs, sympathetic nerves can be found primarily in the large and central regions of the airway. Meanwhile, Herzog and her colleagues found that fibrotic lungs had nerves innervating the small and peripheral regions. “It appears that during fibrosis, the lung becomes rewired,” Herzog says.",
+    "One thing stood out about how these sympathetic nerves were distributed: In both healthy and fibrotic lungs, the sympathetic nerves accumulate in regions where the protein alpha-smooth muscle actin (α-SMA) is abundant.",
+    "In 1987, the U.S. Food and Drug Administration (FDA) approved a medication called terazosin that decreases the production of α-SMA. Because α-SMA controls muscle contraction, terazosin—also known as an alpha-blocker—was given to patients with hypertension to relax the smooth muscles in the blood vessels, which in turn lowers blood pressure."
+   ],
+   "lede": "Yale School of Medicine scientists discovered a connection between sympathetic nerves and the lungs that could lead to a new treatment for pulmonary fibrosis.",
+   "tags": [
+    "longevity"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://medicine.yale.edu/news-article/how-lysosome-stress-may-drive-parkinsons-disease/",
+   "title": "How cells’ waste disposal may go wrong in Parkinson’s disease",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-11-30T17:50:36+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "description": "A Yale study outlines new findings on how cells switch on a key risk gene for Parkinson’s disease, revealing how lysosome stress may help drive the disease.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_jpg,h_630,q_auto,w_1200/v1/yms/prod/3097a138-a51d-48b7-b343-194fd06edf2e",
+   "paragraphs": [
+    "Parkinson’s disease affects nearly 1 million people in the United States, and the search continues for disease-modifying therapies to slow or stop the progression of this neurodegenerative condition. Since some forms of the disease can run in families, scientists have spent decades hunting for the specific genes responsible. One of the most common genetic causes of Parkinson’s is a mutation in the gene that encodes an enzyme known as leucine-rich repeat kinase 2 (LRRK2).",
+    "LRRK2 is expressed in cells throughout the body and, like other kinases, transmits signals within the cell. In people with the Parkinson’s-associated mutations, LRRK2 enzymes are more active. “So that’s great—what causes Parkinson’s disease? Too much LRRK2 kinase activity,” says Shawn Ferguson, PhD, professor of cell biology and of neuroscience at Yale School of Medicine. “Except that doesn’t actually tell us what's going wrong, or where in the body, or at what time, to lead to the disease.”",
+    "In a recent study published in the Journal of Cell Biology, Ferguson and colleagues identify a previously unknown signaling pathway the body’s cells use to recruit and activate LRRK2. Their findings shed new light on the enzyme’s normal function in healthy cells—and how LRRK2 may contribute to Parkinson’s disease progression.",
+    "A primary focus for the Ferguson lab is how neurodegenerative diseases like Parkinson’s are linked to dysfunction in our cells’ lysosomes. Lysosomes are the cell’s waste-disposal system, digesting and breaking down worn-out cell parts as well as cellular invaders like bacteria and viruses. Research shows that lysosomes recruit LRRK2 enzymes when they become stressed or damaged, suggesting LRRK2 plays a protective role when functioning properly. Once the enzymes arrive and bind to the lysosomal membrane, their activity increases dramatically.",
+    "“A signaling protein gets delivered to these sites of distress; what would we expect it to be doing?” Ferguson asks. “It seems reasonable that it might be recruiting and organizing the machinery to solve the distress.”",
+    "But Parkinson’s disease pathology may arise when these cellular emergency responders start working too hard. “If everyone’s trying to scramble and reallocate resources, but they’re doing it in response to a false alarm,” Ferguson points out, “that can have long-term consequences even if the alarm system is a good thing in principle.”",
+    "To learn how this cellular alarm is wired, researchers are now exploring the different types of lysosomal stress that can activate LRRK2. Since the enzyme is especially active in immune cells, the Ferguson lab opted to focus on immune cells called macrophages, as well as on microglia, the resident immune cells of the central nervous system.",
+    "“These cells eat a lot of stuff, and the lysosomes act as their stomachs,” Ferguson explains. “So that’s one reason these cells might be vulnerable to problems with their lysosomes—they’re professional eaters.”",
+    "In previous studies, the researchers found that damaged lysosomes recruited LRRK2 by throwing up a “red flag” in the form of a small protein called GABARAP. That led them to believe that GABARAP was crucial for attracting LRRK2. But when Devin Clegg, a PhD candidate in Ferguson’s lab and lead author of the new study, applied a different kind of lysosomal stress, LRRK2 arrived and was activated as usual, even in cells engineered to be missing GABARAP."
+   ],
+   "lede": "A Yale study outlines new findings on how cells switch on a key risk gene for Parkinson’s disease, revealing how lysosome stress may help drive the disease.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemtGb2owUTdWbWdKNkIxTHdaaUlJZnduTzVkOTVsSnNsZWlMa0dZZXB5UDNSdjJSMVI3a18xNC0yZGphSy1UY21SVzhySUM5NXh1alZHYkU0TEl3QWt3LV93d2p0RWlfZ0JUUDdxREprSjNkSnpJdDlfdjJHUDhTVmRHUk8?oc=5",
+   "title": "AI identifies high-risk group following a ‘healthy’ mammogram",
+   "source": "Karolinska Institutet",
+   "desk": "news",
+   "published": "2026-11-30T15:35:08+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "longevity"
+   ]
+  },
+  {
+   "url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier",
+   "title": "AI tutor kept students working on difficult maths",
+   "source": "University of Cambridge",
+   "desk": "news",
+   "published": "2026-11-30T12:57:57+00:00",
+   "seen": "2026-12-01T02:19:37+00:00",
+   "description": "An AI tutor pushed students to put more effort into solving difficult maths problems but failed to match the wider benefits of human teaching, in a newly reported experiment.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.cam.ac.ukmaths.jpg",
+   "paragraphs": [
+    "We need to start judging AI based on how far it supports the whole learning process – not just where students end up.",
+    "University of Cambridge researchers studied how 149 sixth formers handled a series of maths problems they had never been taught to solve, when given different types of support: from a human teacher, an AI chatbot, and an internet search engine.",
+    "As the task developed, students using AI reported putting in significantly more effort than those working with a human tutor. The human-tutored group, however, felt less stressed, found the work increasingly manageable, and tackled more questions – while those relying on web searches felt more stressed and attempted fewer problems.",
+    "The human-tutored students’ growing sense of ease may explain why they felt they were putting in less effort than their AI-assisted peers. While the study was small and the findings should be treated with caution, they suggest that the AI acted like a relentless digital coach – keeping the teenagers plugging away, without significantly alleviating their sense of struggle.",
+    "The study was led by Megan Ennion, a doctoral researcher at Cambridge’s Faculty of Education who is investigating the rise of AI tools in education. The experiment tested Khanmigo Lite, a specialised AI tutor developed by the US educational non-profit, Khan Academy.",
+    "“Generative AI tutors are increasingly being marketed as learning partners, but most evaluations focus on whether they help students to get the right answers,” Ennion said.",
+    "“We need to start judging AI based on how far it supports the whole learning process – not just where students end up. Education is also about developing independent, critical thinkers, so it is important to understand how AI facilitates students’ engagement with difficult tasks.” The researchers recruited volunteers aged 16 to 18 from a large sixth-form college in England. The students were put through two 20-minute rounds of extremely tough maths problems, which were intentionally above A-Level standard. All the students were told that they would be facing unusually difficult problems in advance.",
+    "Each student was randomly assigned to one of three groups, receiving support either from a human tutor, Khanmigo Lite, or access to an internet search engine with AI features disabled. Neither the human nor AI tutor was supposed to provide direct answers; instead, they guided students to work through the problems themselves.",
+    "After each 20-minute ordeal, the students were asked to rate their effort levels and the task’s difficulty on a scale of one to five. Once both rounds were complete, they were asked to choose follow-up problems to tackle from a list of options arranged by difficulty, from easy to extremely challenging. Finally, they were asked to rate their stress levels, from “calm” to “very stressed”."
+   ],
+   "lede": "An AI tutor pushed students to put more effort into solving difficult maths problems but failed to match the wider benefits of human teaching, in a newly reported experiment.",
+   "tags": [
+    "money_ai"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQQlA5ekZDcW11NkFtNVVpcUZFbDFLdEpreHdQZTlDeXdid0tkZWJvTkpFWFNVSXNZZHI4bEM4QlduNTJXWEhLdlBNZjgtU2RNdDY4T3ZnWlZDOXhQbjR1eEFCVjJvVkp6b1pxS25LZFprOTBhcUVvV1cxMks1T2Q4VWo1a0dKNGZlSXlMQ0ozV3pfYVVYUFIwcTBYdHhPYUNwMi1qdE5JcFVLN01TWl8wMnRCWm5kQ0d3QzE5aHFKQUJMVzBqeXFPcVdESEZjMWtMVUV5ZFpaaTFrRjg3Y280aWpOOWJ0bGZXSXlFa2VSNERwRTg5bmJDRWduMHVBLTN6dl9UREduRTFvLVdFMjJUYkgxaFNCX2JhVVUxNGhYYXRGWUZaOXV3?oc=5",
    "title": "A long-term image-derived AI-based risk model for primary prevention of breast cancer in individuals at high risk",
@@ -2464,8 +2623,10 @@
   "https://insights.som.yale.edu/podcasts/lessons-from-the-yale-school-of-management/turning-social-enterprises-into-social",
   "https://isps.yale.edu/news/2026-11-18-how-yale-students-used-data-to-forecast-the-2026-midterm-elections",
   "https://jackson.yale.edu/news/catalyzing-changemaking-new-haven-nonprofit-collaborates-yales-social-innovation-initiative",
+  "https://jackson.yale.edu/news/yale-research-cooperation-bosnia-and-herzegovina-travels-united-nations-sarajevo-and-tuzla",
   "https://journalism.berkeley.edu/media-literacy-seminar-bolden/",
   "https://medicine.yale.edu/childstudy/news-article/fathers-for-change-strengthens-families/",
+  "https://medicine.yale.edu/internal-medicine/news-article/student-run-clinics-to-address-chronic-disease-in-ghana/",
   "https://medicine.yale.edu/ortho/news-article/can-a-common-blood-thinner-stop-osteoarthritis-yale-study-reveals-dual-targeting-mechanism/",
   "https://news.berkeley.edu/2026/11/18/theresa-may-will-be-the-first-visiting-fellow-at-uc-berkeleys-new-nancy-pelosi-institute/",
   "https://news.berkeley.edu/2026/11/19/watch-how-a-uc-berkeley-innovation-led-to-the-microprocessors-that-run-the-world/",
@@ -2475,6 +2636,7 @@
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY283M0tVUl9uRWhYTmZVa2NNWGdsMGU0c2JWVW52eWxQRGY1aFRGVlZscG9xMDlBRHZPeGlZRVBkVFR3eUg1c082QXF5eEkyNWduNGpEN3VPeVN3MFZGNTJIWkdkdFRmYnNBZlhZUWV6UHoxYlVwU011OWdHazFzcF9Ga1prZjRsUzdpWUxxLUpHdnJtdUpRaXdLU1Nqb0F5b3NTQ1pQaDhzS18tSkp6WTNfb3VkSUctRDdmTUhDd0pSdjR5OEJuZGNaMVotend2?oc=5",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYlR5UDFVUGJ0SHdtT0pZWDBpWW1XUTB0ZlRpamdNUlpST0JyTkVmZXRHNktYYzMtZnA3Ny1FcWVBNmg4X0p3U1ZBNTBvV1ZzUmNpTE1XMnNFdDBPNDBzYXF0Y0dMUGpNYzBvWXM4SkE4LTFLeEo5elc4N1ZBZnQyQ3BaWGQ0LTN1TzNIVHlDaVhweWJYazFCYjBzdENLX09kckk2bHlIb1ViQ08yU3JldG4zem5mZ0tuajZhLWZxWVBhMER3dnB6cERLb2hHbzJLemc?oc=5",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1lnbEQzMXRPdDhGZGo5QWw0cm5VN3dUdDJoLW5GTTVuZ1huemZabEpXN3ZjVU5iaGJMMlRCWDhDei0tSDVNaGFwNFBERjJhR1FNZ2pyUVVUUm9VQU1uZ0JHd3lta1BlMHVqa1RDb0pVd21jMEZITGhiY1lsUV9kS2szSHJueFpuLWRmQy14Tm9qckltTVRNd1doWUhQb1RFdk81NnBFeVJZY092RThMUElBeENpak9JaVNwNjVWckFUZUk2YmpFd0E4ZUowNXN0MlE?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1Vmakdzb2R6U0pBeXlZV2VFNGFfS1FTSlpfNDkzTWRmYXFLOU9PQ09ILW1MQko5dWlhcTJMSFlRa2dDVkUzdUNIMTg3ZlVoZFc3ZTRjNXV3RlhXekJ5b3l5akIyX05odk1OeTNtQWhleXpHeXFtVjM3b051LWhUVmd1OEo3S1FwMFpZSGNlTUpUdV90M0VYV0EtUEZpTEt5Um9KNHpfd2VfVDdzXzVXSUJDV0sxb0dEUFh3eVRkX29hbHlPUmVrR2lwaW10bzVDVnc?oc=5",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZzhwY1diRmFQMmgzNTgwUzZPSEtGSDMzWUhGWVo1WHBlZVVGeHFabHdNV0pmZWdoRWVSNmpWbUthbUpzRmpxWk90WFlZVkthaGd0c1BVZWxMUWJuRGZwZFFYSDdONV9lbWZzQVI0Q2dvY2x6N3VaRmY0TTdQYXdLTGV4Wk8waWU2OFFPVEd5SzJpNVJaU3pQTFo3bWRSdkR0WVdsT3g1VXM4RWdHM1RHTjFEM3B2Qi1sdEZXS0ZIT3hFbkEtNVRaOUF5V25kNzhLU3Rv?oc=5",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdlc0b0IteFNOWjVnbFBKS0p2M19PZkQ0UDhMV0FoaWYwZEtzc3BrdnQ1U2lGMUE4YWQ2THNOZm43TkVDYUpGTkdIQjk1M2RMeWRHVGJEZUFlak9fMk5jZmJaNk51UE0wX19rbmhOeG9NZU90YWhFdWFNdlpkckVwZFlrQ3hIdE4zYzVkZTBhaXBuVHd5VTVIcUFCNmlMUXk3NjQzYm5ETkl2b1U0V1NkcTBrcmN3NVJKWDR0LXFkMTY4REtTenVPOGxMMGpWSFlKNTU0?oc=5",
   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVi1tbFV3MjRjdmVUNnVWX0poN2hIZW0yTW5hNEJhNkdjcWZpNkVRdFV1cFJGMW11VTA3blZzaVNnMkFVZDRWMFlOOEJ6TFU4VTk0LTJpc1kwdWhVckplR0l5NFI3bDkxaDRGVl8zdVhyeFdMNnFQcmtoWDA2YkJQWUtGZjFjZHdoTmVmQkNVcGlpWGVyUE1UOGlhMV9NbTZ4bTc5T1FodlpIeUlNdWx2TEl3T2pDN25lXzlzSk1wYkFBUktNaHQ5RVRBWWFpWnZ2aTNCaw?oc=5",
@@ -2569,6 +2731,7 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAydVdPV0QzUjBHbW1FcUQyU1pjbGp5T29Uc0hvTnB5WGxSWkJDaXo1OW1nRTNadS0tTXc4UzMyZF9CNllrTXJnRnQ4ck9pMnBLVDluLTIxZjVBMGc?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFMW1PTmhxOHlXamdvcGpwRUxqX0xPODhBUUkxTjhsMEt2aG1XYWx1RzY4aTJPVVE3dXFxUmJ3MVhtNTdNSTAyMmhDS2xHOGFNSUxud2VZdFBIQU0?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuLWFoN21ENE9hdnp3OTVEMUY3QWdtTVZEbXNHdk9IV2o4Y19YQjgzNGNMenUzSmEtMTJKcU4taV9TWXhFdzBEYjlyb2RUWHVVZ3IySlAyZUVGcU0?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUDJXbmM3SXFQWFZNaXRnRjN3Mll6WHlILVZkSm1mSlFlSzdkMUJ1NGY4TV9NcTJ5X0llZERsaHZmbTVPT0JkRy11N01aa3EzUWd1U004ZzI4bWc?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10UG9SUzNISXVqTDZjdEMzb0pDTVdzSW9XT3JrZ3VrVWdSMFZwOGtuMXVTRU1RdmFyTC1JUlQzOFNGM3E0aklmcUxiNU1xS0Yza29mcmhqVXJqUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DSHlCUTIxeEZxdG9oSUNPX0tUU0U1OEctbUljVDRfdnBOV08wTGtiWlgxZUZZWWNQalZDNnFlT0lQYmU4RnRpQmlVOUtlN0l6M3NiT2ZJeklYdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NejFXV2hPRUhQVkZucVNKNnFaX2RKTWpPb2d2UjVaS3ZreHhRM1ZBWlIxdDduOGJuNDN0bVRYWVlQZERxWGlKd1cxOWtXN0d6NTA0SmFJbUFqQQ?oc=5",
@@ -2580,6 +2743,7 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vY1hOSjVDYklrSmFvTXNhb3lsSDhmZEJITmpocW90c2tUUkQ0d056bEI3bkMtanNpNkxlWGQta3NUVWZrOVlrWlJiSkV2b3FEd3RXM3Vlci1SZw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2ZkJnTUprSmhHSUdwQ25DYWZNcXVybkV1NlUxX0hzTXBoejhBbnVsSGFsZlJVakh0N0t5bWNfYllYUWpRT0NWNEh0Yk5KNXRNRTBSd0ctQURhdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwUHp6Uk0ycEtZSms2QXo4d0NHLVlTcFRPaGc3VlFnaG9LTXNQY3lfQ3BBdDVSUnBvQm4zZzRhSFpNU2tjM3pteWFyRm4tRDhKczF3M1VKRFZ4dw?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTHo1azJ5SFpCYUQ4MDZlRjdabTJVckw5VkpjdktULTJOYzVfV1RySUdiZzlDQXlsZ1ZfYTB0bFR1ejN6NVl0YUc3TUNCcEJfVFJfM1dVeXhldw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbVBtQWt4QzJCRFlRVTJCQ2xCUUdyNTI3ckpBNVA3SVd6X0p2X3N5bmdPT1UzU2dMVkNQcUxnWVlHcnIxajhtX3VQN2lHRjMtVG9hUHd5elMzZw?oc=5",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11bDFNQ25taDJNN0dyX1FzX1Z0dlpDU1B0Z3JnU2RkY1B1cXlQTkNzcU90cXB4V21UaHhHTl9pZ2V5aVY3aVVQbW1QcFRaa05RcndLVTlDZGV2dkZJOGZZ?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53ekUxWFV4WkdIQk5yNmNNbXRHVlMzSTZ1T2tGUlZ6UXVNVzJfQTRhRlViUnZNdGhyVDQyNlR6N2xNbVlBSUVaZ19xNlR1QVcyekdTQmlkUW1aVnhB?oc=5",
@@ -2596,6 +2760,7 @@
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YMU44MzhqaV9TWktIbnVfWDN0a20xYWJTb2VZMXF2Um5RV0txdDQyRGhKN3c1U1dSMFdyN21qVU85OXRPSkliOHRFZXdCVnEwcFd6UkJncXMxMEhYdkJ0UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EakdmX3hRZWFxYUpzdGF3WG91dFVVUWVPX20xMjB6UjMwU2owbWxEcUk3eFdxejJPOW9JZnR2dVFCVXpfNXBnYTRITWM1bFRJV1ZWRzJEeXFfZDBUUUFVeQ?oc=5",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fa01uV21lQnUweHh3MHdwYjljeEFEZ1V6a3RZZTdTVHVXQlREaWlpOWo2UkZTRU5ibkN2UDBaekJ3WVlwVFJkYVlnUlluOFJzcDJZRlduR1NVMXIxcHVPVQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JcGU0VEJOVkF4aWJJQ2JpeXJIdXcxMy1OREh3LTJpb1o4bmFwUUpoanhSU0RybUluLVBUeWI0OFhOX3pwTjFMN25Xc3hKMDZLbi1lcTVhWm1iREx3d09OVA?oc=5",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2c1l6RVU5VWktWlNJQmRaYm5CVkN3bXBBck04SGQ4OER1R0RCR1gycXpINWNNblN0NTZ4YjFWd182X1A2Qmx0OE9ya1FsUDdPMVJPSzNXcHZILVZmUkprSg?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zQmMxUDdtUnVQLW05enNnSkxLWWtHS3otYzRaUmJBQ0cyUVhKajVpeEhJSGI5Wm5JZVp4b2dUSFVNNTVVSU40YlhXMUwxeVg5UEwzR0M2R2ZVTS1lT055MVZn?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NQzR4RDJXM1Z0c1NTYjNXTjVweHlQdS1lRTRJT3VDNjhjMlZObUZCSml6M1VleEs2X3ZDRWFLUGRWUWRNbHZIQ0VfUTBEOHdEdHdGQUZrRzNMUHE1UUlFQkRB?oc=5",
@@ -2623,6 +2788,7 @@
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzWWE2cDFhS3Y3QmV3YnhwZmloWk5iUERxdndCVHNteGV3QnNFRWctSXNnWkx5dllzTXhOMWtOQ1hpdHAwZF9kZXNhNDd2NVNxSURVSVNaRjc2LWwyMTRzeUdkcTc?oc=5",
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pUGdRZHhaSk5pdjFFMWJJRUlZaHlKbk82bXA2WlBsajJhbTdQZ1RVMmg2RjdOQkJNWTNoWW1oSTBpYWtUMUhZSlBnUHlxeDQ3OXYwNVJDVjl6RGZMX2tGM1BKRnlXQQ?oc=5",
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYzN2Y1FldGQ3XzJvcGRaYllQeTVtYU1NWkdGTmpneE96Q25oZ1FCWl9icVVxaUJyVTZmcFVXVVVMMVdwck1KTjZkR3BUbmkzUk5mWXZIdGJjYW1KcXkwc3lURi1NLTE3Zng0VnhYbm9iSjkyMG0waERfUTFBX3pPUDNuLWxnR2E0RmhBSGI5X1JIbGI4aHNPclZKYWc1WDZral9DVHlfSUhJZzliR2N6eGg2YUdDSTNod1R1NThJcGpOUG1aVEJyQ1BIbDAxSGEzZnlVbk1PZWhPWUNjSzVicjltYlN0THc0bFRwcUw4ZVFJN2pjZFl5OGFjWHY?oc=5",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1teVhDSjQ4LWd4X1dlS29hbl9CT0Y3MWdqSmEzUVBRZUJ5ZFVaVXFWTGFZLUZfNmV4TG44OTRhSUxCSzQ4d2UwZTRQQ0Nja1JNaTljVWdscDdpVThvT2ZqRVRrRGtqZkNBc0FJ?oc=5",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WUlo2T1JoeGktbVgtUXFHejY5VmJNdFZkbk1zVUt0YmNzRjJiT3ZKRUtOMllVQWZmUEJ0R2JhRG5wSXZfVzNYaktDNUZfeGFERDRkMGhYbUhhNlVFbE1GdXVhTVh3TlBuQnI0?oc=5",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oUWM1RDVsR1RkNDBUQkRkYmRCOU43Q0NiSmVDd0g3UlFDT2toZk52Z0pFXzJRbFU3VXAtRWhWR1FjT3FiU2czTFI2UVlkOUZlQ3hmMjVwUVdYT1kyYlFIMlI4ZDhIQXUxMU93?oc=5",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTWVZvM2RRMVhZRHkwLTBQcjJwOWNlTGRmVUFlcjMxaTlyLU5nSzN4dmQ0dnFFTDBmS0NRc2EyekZRRF8wTU9fWER3UXhna3pEeGM2bXoyRUNyRkxaWHgtc1ZLZ0FScTZZV1hr?oc=5",
@@ -2641,7 +2807,9 @@
   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpRW56ODlxY2VDd2hNSkdKOVdfMkc0eE5sRzZaVGxzWEtnODRfMTJlWDU3X3JmREh3ZTgtNmtNVkdBVUpqUzZFMHhHaElZTk9kNHFCeVZKRC1rQThueGwwTzduT2ZoMXgzX3NIRQ?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQ1pxTTlvNGdHMmNzYlFwTmhIV1lybkQ0YnFRZEV5SUNsRkxfX1QzUWs4OWNsYkI4ZDdKb1JfN0daekphOHlkbGJmejBLR3EwWXdyMng5V0R4V0o0Ymd5SEY4WVJhdy1WMUp4Uw?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sa3l3RmFZMHZlZFZWMWJ6a1pTUWxEbGZvLWNkcVB5dHkzcVlDZXpQWmw1MVhpNkZwa0hwOHViMmhjZEw1NzFWc3h5WVhjZkFDT1ZzbGlHeW1xbzNHSVhBNUZYbzZuTHlfTUg4dDhB?oc=5",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rTnBCY3JvQktjRGQ3RU9TX1R0Y3JFQ2tVMm1kYmZ6SXZXaFloWlA4OU1kNGdxcDFjQVg1bENpbjFFb01nSVY2RnZNTkIyc0ZkQXlST0FpYnhHeE5rUmg5UTRQdGprYURxS3JDSDB3?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOOFRUSjR5ektIUkwzS21zLTBVNGRfdVAycTV0Umd4WDBQMVdadDZhYkpYVmd5a3NOR1VMUk9DSGl0U2E1MVd3QzB2Y1hhTWxDU2U4c09rX3VzQ3FscDNkZV8za0swc0w1MTRINjZR?oc=5",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UZDVsbUFHSjdwSVIwVXhOaGRuMHBpVjhFMTVDb2xUR2w2aE94M0FiSWtNWi15MmVlVGNKLUhvZlhnT0xQMGl4cVJ3S0tnYktOODFnSE5kNGR1MDZURWFLNGNWRzBWQlVZYjhkcFdMOUl3c2s?oc=5",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pVk9DUVJQZTVfQTJNUXRYZnVSazYteEwtTklXYXFFTUplZ3FGUHJ0NnhLckFLWm9Bdlg5aXFObzNJTXh6aHN2OXFWQmJIRGlHV0hwY0xnMFdiTDJQRlBBY3RXOVJHeU92U3laSXZ2Ny1IS0U?oc=5",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rZDV1ZlpvNVZLVzk1RUJXUDlPVmlaVnpaV21lcjRUeFJKbTRFeUhXSmotMWVaakFLQXY1XzNYWWlsZ2cyNWI3ZmFXVXc2Z0VYQ25VbFJvUEo4b3RwWkN0bTQ4TjF0M0kyRWxzcmVpdFlrQ1k?oc=5",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SLS1mYndpdlB3Z3lxbjFGZEttU2F3bzNjaG0zdFNFdWdVM3hkaUxoUkgzeVNZZkRtUGlOc01mYjFncmdWZjU1bmRVMjIzLVB3aEw3T2V0OEkwcHJHck5DNnp1MXBkbjJOeFBIYXVxVTktaFU?oc=5",
@@ -2675,6 +2843,7 @@
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BdlZ4MzBiWHJhYWFsYVZGYVRGLUdBcDB5NUdfTk9aMXBibUtBNmJ1dXJoSFlZa3Iyb1pWWGNZa2xMQVRDbU5xdG1tVnM0cXZyZFhIMEM2YmJabjNSekxKLVNWRkNCUTVUNVBKTWtBZFhjR1Z5SVJqeGNR?oc=5",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oMTdzS0FMM2NtcW5sLUNlV0Zxbi1LVzdPcUhLaU1YLTBqMW5TMmJMTFBBT1kyUHlMc2R0M2Nlc0ptbkxXbUc2djRtblVvVVBYbC00c3hFMXV1bkJXS1F2YUVzSThFRHdhZ3JLd2V4UmtqNk00VUdKQkFR?oc=5",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6RmVFcXpvRDBJX25EUXBjUHdFaTYzdl9ZeVBjNGQxRmtQOVE0VnNzMnB6a2tUYTgwQ0FiRHNycG85SXNmWXRHaTlkSUF4UW91Nkt5VGdfZEtaUmJnMlJJcUJpaHhrV3JRd01KOTZpM0pBZVJqZDBCb0Fn?oc=5",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbHBoaEVUNEtJVzFLbVNnbFR0eFZDMjBqTTlMaG43ZzNxRS1pVzZ6WXlJMDExMTNjZ1BVQXVJTDk2WGgyVTg5c0YwLVdMLXpkNGVMNUdXV3RpR29hZDJKelowVlhpQms2WlFEcDNkNVhMeEFVMThZX0R2b3gyVkE?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wcGMwU3dndGE2VWJ2NnhRams0RHJTLWkydlBxaFZpX2JCRU1seGtDNi15cHNtMnpkaEVyX1IxQ1VlYVBOdXdfbng5THgtM2g3RTg0S0EwTlhqaXdNOEFyNUJtUTlDZlhXdXc0MWRlN1l5cWNiVVo0em9iTEU?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wcG9oVEhEeThnLVMtWTNRZmROMG1zLWp5aUJVUXpxcGE1QW95WlVJNVBnSlVyaWtFVUZsTXRhaGFaR1M1bkdNZ3d1bzc5Yi1tR3BEVWlwUUJ3V1dMMGtIakRSaFZ2MVk5RG9sT0NXR3J4STZUMWh6U2JzaDU?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zVDJvZ1ZfRjVtSVU3TFJsUi1TWGp5SkVTUXhVRnFMRTFVSkxuS0JkOHhuQTQtYmpENXdUWHlQbWNTYy1SZEZLMVl0OG1CZS1ocDk3ZEl6ZnE5T2JpQXFmS3Z1ZHYyaUhTc1ZTVnZGVGVYSzRTR3RyeVBTYjg?oc=5",
@@ -2703,6 +2872,7 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0w1M09reVJmeFBmV2FQdG85UG90MmIyMXI2WmZBU3ZmYTZqVFZ4aGFJSDdXNnNvWk9nZW5RNmNjbk9nQmRvcG1yZXA5azJ4THMxR2g2VkhqdElQZXctbFB1VFVHcVVfQ3k3S25HV2pIOUt2SEhhdVgzOVdHaVZBdHh3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTm9TTzJvR2VEeTY0RmtwTV9kQUdmbE9BQm9BdG5pLXMwSFU3TjFCYlFFbDVxTU0zM0xrMTQ5cnhrVHFiZnBLWFpLVHllOVdsRHhzWEFwWkxFbTltU052S0hiYlVaMkVGdmY5UFlBbUlzRnZEQ3RLR0FhYnl1Mk5VMnVB?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmtfN1AwcmtBVG9qOXJidG02WElNbE9IaFJMMHR0c29LbGV5RDRUa3ZnTF9ndmRDek9MbWhZZGdaUFpjWWNTeHV4dURHcTJYclNqbnBjNl8zYWY2QzRTRlVwTTRXak9FYWtxLTNCNUozVXFiWm8tRzNJTGZhWmNVZjZ3?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHpvQ092RWcyQ3VtTHlqWkZaZVdUemQ3RFc2ZnNPeDhtN3lVUGZZa3ZJbmtUcmJCUmd3X0JrVGtqWXRTbmdOak5TSnBjcW43Nzd0cGtyODFHYVVyS3BVckptbDVDVG9vdXZWalpkVnk2SXBXV05Jal9QNlRpWl9VZ3Z3?oc=5",
   "https://news.google.com/rss/articles/CBMiggJBVV95cUxObHA5MzBoS2dERWJSc1NOTXBvdnhUZFNtaWMtZDNhZHg1czNmRTVaTVpES0NQdHpEZnFSUU4zM1h0WjNsQUJtX0Y5Ny0zRjBqZUFGRUw3RC13ZksxZXcyX25ZMFNMSVJPcVRrU2Y1UnZLVmJNLXRJS3NKTndxMHJjc2c2Z3d5bGkwZ2xjYXNWU0VxVEY2SThpd1hEczg0VDN5UmdJdU9kODQ1UWV4WU9zRl9NZnhMOTV2dDJHN0stSmhtRmlQRU9lcWRTWkgza2V3cWVndHI0LTF6OHo4OGsyN0pRTTZ1MTJIVllaZ2liOHozejlOOGRLbzFYLWVyMENXN0E?oc=5",
   "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXNFY2JDdU9oOVJjRkszVnpSZ0JmYkNER0xWeERnX2lZdmtRMHY5UFJQdVhhQmNPeGx2TFdYZHN2ajEzSzRQT3dNb215b0dZQ2x4eldFMF9Uajl3Z1pkZ2RjM01kclJvekYzMWp6QURoeXBDdU1Tci11aHJxekZmNDd6eVhQRHRPeG9jelJUdnBUMU1DUFl6TS1KQVRqNnJBRHFHR1ZvQUlEUVk0eFlqT1hudkpxR1dGQXREM3pJZlhFNVB1aVVqblkyZkV1ZjNYOVdPMV9wY0N2V1UzSnppRXVnazg0MVJfREJEZVRqel9fbHVaQlFRazlsMmRyd1B5UXc?oc=5",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmJGa2ViWUFGMU5ZZm9QZWM1ZFduRkY5VEg5cnRlb0lOWnJha0g3Z3R6UF9jNE5zVFYxU3JNTjhhMEs4dk04MmcwZ0Utc1RNd194S3ZiT180MmxHVW5VNHpvUDZaVmJvczBaakY2aFBhSXNrcFp4QjNXZURQblZvbW5oRQ?oc=5",
@@ -2790,6 +2960,7 @@
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkRnLWRNajdjQldjQnd2ZXZTVUJ5NVJxRjdTSXRYbzJtYUtHdThlNHN1WXJiTUhXRlMxNEhVUllaVEE3RW1BQ2ZRMFA3dkJKYjlhelJsRHIxUnFFQlBqTXZUdjN4UEdWQkVsczJPN003cDZvNWd6RUppeV94SEZubGhKY0UwOU5EVGFCdDJESDg?oc=5",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFRKNG5NcUg1elJqdW40VzlKMVp5bGxBNHFIZFZ2UVBFRmVOX1BYMU5nMXppMG5kaGc3QndPYVlzZTdpMUROTGRxelpQcnR0dWdSREJHNllaNER3eEVDdmJHRzVBQ2xCUElmUGRwNWN2c3BJMTN1UDBJQjRoX0Q3bnR4MWFnZkxTOUF6UU5aQ0M?oc=5",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHJOUVFTX05BY0JpYUtFQ3AtZG16YlRhcktJczlLQUx0WnhGS1BpaGRCbFBvS1FWSTBadXNwWWlfMFBtVVlIb0Y2MlZhVF81bFB1d3ppZF9vRGlwWUl0UWUxZEVrSUx2N3A2cUEyZGVVRXBKaF9RQk8zRFBrUlJ6V2t6V2dZQ09nRjdHaVg4dWV1dw?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGw2MWdJYUtUeUp0QjBsanVQY3AtWnNYaFFHMEFmOHNRWEhCNHR3czRtRVFPQ0VLa1B4Ny1NZGRiTlJGdWQ3UFlqNno2R0g3RllncWxwdkVmVkMtQW5wR2xDNG9rc3RQeHVaRVZvb0hHX3JwQzRqbktHaHpIaWdhdjlNdDZJVk9jSmxJM01rSWEwZw?oc=5",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMllHRUQ0cDFmTG1yLXNOQ1FTUDREczY0RWVtVm9TZFhpbjVFWEJBQnpJVzJLUXJERGxhT19HOTVwQ1RUV1hNUVd0V2NlRGJ4ZlkwajViZWlQTi1wRjdLUkdCV0NiZ2dPQWZ5dnMwUF9Ic29xZzAtSkprbmtRVVE3ZzFyckFMQkttY3NDNDh6OXE5QQ?oc=5",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNTZnQ2dJbWpNZ2dFUmU0RjlxOW5BU2xQdndzcXVMZTJ4cjZFMHVlSjJTOTYyRXFzdUp6aWExeHNRZXRRcFRpZUx0UzA4RDNzSWlOUklqSGdwUWlHTzA1UGNvc1poclJ0R1EtX1l6dmdmQ180d2VtVEFoOW5sb2RuN2F5TG16YmRuUG1TSlJ5OTRXdw?oc=5",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0YtT01sd0k5dF9yc0UwcjB4SnYwc2g1ZW1EMmtaM3RMTVVfNTRJVlJIdUtrbU5OQ0MwejR3eFBnWEg2SFlZOUJUUFNZRzZxdk9tMVlRS0FiZnZNVXZKYnNHWUdrdzBOSmNVSmhjSFZBbmdueXN2ZFZwVVlBdUc0eTByYlBzMk9kaDZtNnZaTEhFZw?oc=5",
@@ -2906,6 +3077,7 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWRCQllFX1VHM0ZJWmY4VGhuQmlwdTNDNjR5WG1vd1VFdG1rZ1ozSzdmSXZ5MG94T3ZFRUZtR2hfRHNqS0pQUkdwWURsOVdOSU4tZlY5NnZOUW00VlVjSzBXRWo0elpkWVFVNmpaWFJxLUx5Zlg0cEpOVmFhMjNnOVQydTZMZnFjSEk0QV9iMW1uTWZQTjVnRkduZnNQekxZdlc3dEZ3?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUJLUVkyMEthRm5mVWxlQ2J0RFpPeFVMeV9ETWptSHhUa0ptOFV4RUFSYURCVEROU1ZCVVY2VzdHNTlqR1FTY25qUFUzdHdoeThXbGhYM1BobkRsbFJTU1B4cTNfRjNKWk1XelE2RGUwTEtwS3hid1V5aVZOd2lsU1pIWThHbC1BVjVFM0xyNTZ1US1ERXdiX0N2dUxiWEpjdW02b2F3?oc=5",
   "https://news.google.com/rss/articles/CBMipgJBVV95cUxNNVl2TUh0OVYyMWNERUxqTXNjUmhLRnY2T0tLa202aVVSblYtSEg0ajF3VDBtdzYxQXgtQWtsRXJUaVFiQ2ZEV0R5N2F3Z1dMWWs5dXdNMlFjRlItb3hhT0FWVjlYdEVoYTlSTGc3bndnVnVfbV9DbWJwajNKVzBRT2IyR0FBTjF3dWx1R1hDc2VKSGhSQmJDc2wybk9sZGJTQlllRUI0RHcyN0VfMjhOT00yTS1pSUEzREJ2TXozYWUtbW5qdkpsb0RWVGVEcFNacHVoTzRsM0xGUkQ0akswWUVwU2puWWpCQ3d5SzF6YUpraDVNRlZHZHhwaWF5QWY3N0tLYWJZLUdHRTZwN1M5OHFMdFFzamNQRUtpM0ZGUTExTjJzQ3c?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGxfOG94ZW44SUxHcXNuUEZiSmctVWkxcEgtLW84bmp2QTFWV09SNkRSN2JBMzVDZmdJanVmWVpWNjVlTmZJRFoyMzNfc01yQWFaSU1uTEFtcGlXLXZRWDVRQ2dDcVUwWmNxdDhXZWNuRm05Zm55UFlUbkRXcDRoSjQtcUE2MWNxOFdYdmFMNmNTV1lWbUZRVEkzS2l6WFBhT21aZnoxTQ?oc=5",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDdIeWR1X0ZKM3Jzc3dhN3RyTGZBejNlY0Qwa3g1a09QY2tlV2w5TEJ0S3djb19jQ3VTYTRWSzh4Zk5qdFNmZ0w4WTY0aGZGVE1WRXVkeTRzRmRwa0NBSVJ6VmY3NGZPYmVBUHc1SWNrS2FsTmNhVU9PUnhHSEtyTnZEenkyTTd6blVON05KdlZQVFg2YXZGMHBKVUhyMkZKZ1RzQlJJaw?oc=5",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVVsVTlvOXFyWjYySjk0RFBoSnV1dmJIUnpyeF9rLU0zYTh1MEUzZWFJVFY2SE13WnJqc2NjLXlWSDZVRlhKcmZWM2x2Snl5aFZtUVpHbGZLVkxjT3g5LXBWbjk5QkdhNlczQ01GaGlXWFhKd3ZUZ044dnNqMGd5QnFFcWU0dXN0ZThyR3hCc2xPNnEzTWdXMFR1X29aRGMzTm9UZXlXbw?oc=5",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSV9nZm85OW9VTm8wb1pwTktnUG1zR25JN2dxT25tNXQybU12R0VSWjBlb0h6eWVjSEVTY2ZVQXlKcVc1WHVoS0JPTVk4N29kcWhoa2t2Y3dTbDA4WkRDZ3pDTExYY2ttekZKVzFPMGNWcjhoUVkwVTJuSkhWUVlXNVVyZTIyZWRvVFgtNkVPLUxBZzBLWnVuclJkazB4bEVCeDRxX3BaRQ?oc=5",
@@ -2935,6 +3107,9 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalVVLUdYdktWN2NFZ1dQNW1XeVJVRnZWWUVJdkJRMXZuU2ZZWGtqVzliLWlPYmZHSnQ4eDJ2U0lROVJmZE1ucVZIbWNDdy04YXFZX2xDa2ZzdWFrR2RmVEFfUUhqYjFwSXFtTkV2SjUwSVZKSVc3c3NrT2wxYUJ3WHJ2YTdWMUpQemhUdXBaRTZQTEJVdnZtV3FYYV9RTzMxT3BRQ0lXVEJsdWtF?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXl3WnNVM0Y5c0g1VEgtQWRFMlMzcXdYazhQc09zZDFnQnF2TVBkbWZWSlZXdmtXT3U5Mmpsa1QtLVdCSHR6eUdMeVlQc3dYWU5DdGdHQXFnZURMZkdRWU5qT3M2ejFLLVE4Tmw4SHJlN2toSTB5WjlOamRuS2x6M3ZNa0JmUkR2elZqOUV3azROelNyTFhhQTJqdGZJaEpQWkUwaGk0U3d0UXZ6?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlg3cDlVY2JTemFYV2VMdkptUWFaZnhNdTc4XzllSFpvZVBFV3ktSE1VcWtGT2RLekUtNU9IaTRrU2I5a2hkVUNCQWhqUXlIc1J5OTlJcm00VFZGVUFKWjdQTUhvaUpPeDBTMlZDWHE2TF9qMDZsRk15THpTamszcEpCcHY0WmNfUkUtSDhmTF9iQ1hhYnpfUjR2QkhKUjVjTEdDSUhlcURMeEZmanc?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlpwT0dsMzB3cEFsbklKZFBTWjhFcVl2Rkt3STBMQkdTdEVGS3NSSldyVkpBMGtUSnVZcVhYWGJhb0paaVZPN25FaUJJckRUQnJmM1BvRUdIcUJQbnlDb0Mwa0NXRkNPUGFVcVN4UFI0MzBHUU9pTmJfR1JZTFdDQ0FDSWdiZFJ2Yk4yLVlYMDVQNF9hNk1RY3FwWnZZTVdkLTZnV1o4VHJEOURDX0E?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUhqbkgyUG1ZYnZ4aG52UEl3NnE0ODZER1ZxMVk2WUZYZUZwYm5zQ01KT0loSWVRbHVxNmhpTnZPZVpsb0Y0RUFwM2c0bmlJQm5pYmtjODdhaTE5ZmdIXzJtZ3ZRUGJ0cElhZmFJNFE1Vk5xcXplRUxyOVZURkk0ZFBmR1hQMkJHVVdzWjZzWWM5MTFNUkI4N3hPcTJxaUtsVnFfX3BIQkZaN0lBdkE?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemEzb0NoZHlPWUhkdDRVZ1RMc3lzdTRIVGJpRGw4Y3pkS2RPdVVPRHFPUTR6eUZIdV9jVDRTU1RFOE5nVzZmVmVrWExCODBpcEZ3SjBLLXdOOTVIY25aSXl4blZuc0RERGRhY1E2cFlFNzdtbTlWSDlYZGRrY0M3bl9iYVhRVTVmNHFLak1KX1h2aGx1cm9hZWtKTnA0dHVKRldueUg1QVBqVHZRS2c?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzc5WWxDZnBHSTFnT3hScjdpSjNDaU5fRHZUQVM2aENqWGlCLVZ0M0hHcldKUTdDZFJmYmVSM1dFdG5iYV9oUk4tWW9yLTFkSkt6RGdUY1U1OWNvclF0dFNGaVhpRWp4Mjlta016VVgwR3BVYWhsaTdCN29WemJpVllUYWcwWTNUUW1qdnNXTUZycjlTdDBMcTh4LVFEb2swTjJRd0Q4dGg2WVFWMnc?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODAyTHRhcXhzOWowR3FtMHJQZXZVQjRrb29rajc0RzBqcUIzck1DZGFwdnJ0QXgxNXAtQWRoTXhTcGliNFhXTnJVRUg4VFBGaFY0SlZPR3VlVzQ0dU9oNjNWdVNjOTd4aUVHTTJSVkZIMXg0X1lYWjluOGl1SWFxZllNa1JmZ3RxRHEzV25uU01SX2hEWUVfX0tpMWNIdDBlb05ZdTFkSTFmbjhVdnc?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTI4b203Y0pRQTdxMUtsdUZaTkkta3h1NWVHUFBhN1ViUFZGUjZNMF8zVlg1R3VpWUgtcUpVaU5OTWYzbFJ1eTViMWtGbXMycXd0bHBnNUQ1QXctZGMxRm9CNkRJV2U0U1MyQjdSaTliTUh3TGJWSXdnMmw5TW94aDhfRnpBQjFQRXpEZTl4ZXFxdDJhRG0ydWtGaG50aDExeEx5bHdDMVFfTmRpQmc?oc=5",
@@ -2979,6 +3154,7 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXozcXFzSmQ2V2Ixc1FNZnNJNjZtU3ZWcmY5VnNndEx2Y21NRTgtQXFCN1JONVBMY1BtUTBTbDIwa3RRbGRDMFBwbnJPdWJWeFZLcXFoUVZBREZCSEN3MnJwWWhWaFpsaFNJZVpXWmlxaEh0NFFEMDJfSGVzcHpyRk55NnhOUGhhcXg1QWd0ZENzeTdVS3phRVJTTWppTmo1Tlc0YjBtR3dpOS1kbk01Ujd3X2o?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjQyakxOaU45azV2OFdjVWhRWkFEc3VFdk1ucUVrQVh2M3VibWRiQ1AtRk5KSFYtNUlpdnNVTGUxMkZHQkVaOGdVOVBrUmFpMlpTVXdxNGZBV05zdFB3TXhZWF9mR1k5b3dJSzlZMlVPOW9zMm9zVjl1ejJ2Z29tbTJYZDQ5X0NOa25qWEU0cjVGNUg4VGgxdzU1VmFJVm5TeUJpeGZ3OUx3bDVTZ1ZKLXlRT29aUQ?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXNDR0syMkdIQjVFeHBBLS1xOGpjcmlNREM5Vm8yaGlZN3BmLTJFY0JfenNVTUF3RDBsS0tBRlM3WmJRUHhocGJ3c014UkZ3RGlFTXY4WXYzQTgyOUVJMlo4TGY5Zl9HMEViejIwU1NjeU9tQ1d2cy1CVlljSERwOTh4NEFiNEtlS0VJdWNaNHh6UjlfRXkzR0VlTGdteXlKdFFVbjFwSlliZ0t6REQ3SjFHM181QQ?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXpya2k5Vm5NT2gxaHQ2dERMZlJueVJMdTNWMWJrb2dUeUhZZWpVUldkODc0QVRpR1F1elQ5VFRRdjIyMnl4TXBXZmlXcE9IaGtPbkJMS1dQSTZMb0xFOGVvS1VZNHVMYko4SXZYZlV2Sy0xaFFXaHk1UmhKU2V5WmI3WldaLUxldVFxTEx2NjBpYnAtN3lCa21WUVUxT0F6ZU5JQzVlQjZ2RzlIa1RmTTg0dFRGdw?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxONE01MG1aaFZFM3ViUnBsTkx4WnNsZXF2TDluRDNxQlpsR0pXUWcwQTN4N2taOE5vR3NpSGtuSWJtODh6aWdUVHB4RUJkTnExV1d1UTM4UlJ1M1hoQ2NYdEdPZzRNWERPWWRzWGpzR0lCR21GaV9hbWM0dWJocG9TV2lhTzlyeENJbGJwZjdBMTg1YXV2VkRUazFFWUUyb3hLZGpheTFjN1ZQeGFDRkdrZzFLMnVnUQ?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTVXMl9OaEhUbUVQZHBTNEc2MlhJcERnZUMzRllGRlFaOHRSdEdLY25VNXFHTXNTM0xnLWZnV2lISDJRYWJnZ2pEZ2lIWk9OcURTZkdsWVpELWZ0bzdMazBHUW5fOXh1UUVKamg2dWNMeW1nOWNZZkVNazlZX2gzY2tTR00zb2RnN1NaN01Qc09TZE9faG5PUE0tazRpbkhkd2NSYWptTjR0NXBKZG5ZNWtDTkRHUQ?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGJBNHU1d09WUzhSZ0ZNcXcxbzdJNlFpaVZjNE5zYU9fTDVra3NfYVlSbElaOEx4ZEhpcHp1aEFJTWJ1NGUzS0NVUWhJQTBMWTJYSEVaVjR5anJSMHdLY0MyXy1tS1RnVlU5YVJiM1ZKd2pQc1F2UUJrV3dIOEFHVThCVkF6OHVqVEMzTHZFMWsxbndZZUZ3a3Q3VXB1RmpxdjNLejE3VjZPalNKZ2RBekl0YWxjUQ?oc=5",
@@ -3017,6 +3193,7 @@
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFR4RkVrOGxGUHItNXF3bzhManJoR3ltTGN1dE81aTdwMjVia0RvSk53Ylk4V0ZHakU3X1JHODRTTFpMZkkzRWxtcGNGYTRhUFIyaF9wcnRmVDBGX0ZUSUluOWZtNEJ4UHZhTTlsMjdxYTZfMzFJblJXa1ZMdHlxZWJsbno3ZWZscktkRE9fQmNMQkxrUHYyMlhhNy1hQnZBeEhJcjMwcWhVcFp5RllXeXhQeTNUUUF3NnJJMg?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmxLT3A1OGNUR0w1VDZ5dkhGNVctbEdabUg4ajdqSEx1UUhRd3ctWWpsNWpEaUV3YzhUazdkM3dPWXFkWnQ1TnduVFlXdjZwVmNhRkt2R19fNHVPaW5xVVR5OVMxMW1FSUc4VjlrSXZHX09lRU96NDRQZWxhWXhzLTZoUHBOUE9hSDRBVjlDQU00M2xOZGZYT1RkZzNoeEx1S3BQX21qNjAtRnFOWnh0RVl2b2E0ZnF0Y19USA?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSS1aUWY1UWxPNDZvdFFtamcxak9HQU1XcmZqcEtGTFZ0aUpMaFlvMkdjbDBQWGJEcUszSTF1V3MtbW9taHlaLXA5dFlMS1ItNXltS0VER1o3Y2NqQkJ2cTFRdktqZ0I4Z1dxWWtLcnc4cUk3SkpuRWR4UmxQNFF6U0RnM2xZTlUyQXhqN2pKNzJBbUVWckpRRVA3a05FUWVzT2RHejY0WnlqZ3NUN3h0cUNURHJYU2ZtZ0E0UA?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDBYb0pBWXFrS3lESDZBY3ZUVzhsRmhEeUdKMGZWMXQ0SkZBX0Uta09YLVhTcTM2VGc5U3dBbWVEcGRZWEc2TjREdzQ2WTlFTjd0anlWS1BEYnBRUHhUT1Fjak9LdjBQLVZoUi1VZ1ctSG9pN0RtSkZUdmQ3TDhrMkFvV25IZHJIcXlnb0RKVHFNNVNjSW8xQklOS1ppd3cySFNSNkRhX29SbXg5U2VtSnd3X3hBSTA0X1YyWg?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzFCX2twUnhTakIzbUpUNWtOZFVMNUx5WkVsZXBjRFFPU3E0UWNtOVRvQzAyVms3b1hkYnNCYkR0SFV3VG1rYXBtclNFVDd5RzU0Mnc3NWwxQVRscXBDSmVPdzJJRnRjTGU5VXcyMmxTOEptRU4yS0ozY1RMNlBGazNURk8yMGNWVXJuOTlaVEt1UmhDZGVKaTVEWVcxMUo2SzQ2UmpFaTFiUkstRkRDUjVsaktPa0FGRGpXSQ?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbC1uUlQwdDVrTTdQdk8zQ2NJcXdtMWQ0NlkwS3RVUDNBellWRGVDQnlQNEY0UDluOTlsOWh5ZkdKbjBQa0xoQ0ladnpmeXlCenZoak1Da3RSb3dfQkNwWHZZWl9FVXpHaE5IT2k4ejBLc2YtdnVrZExpUng0cHRHbzhDOGJnWjZDZXJGZDlWOFBXZmtjb0dsblFPN2pxZmlIOFFSUVowNFMyYmZ0cDR1azJhZW8tdW1KcWtGOQ?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUl5NlZWX2hMRkFnSnBzeVk2TUUzSEVUZnh6T2stdzEzRFNZVVF5Vktadl9aNGtPVVRQXzNhMW42VndPSnliYVRsdjBEWnpuMmNzNmY4cmdIZkNhS0cwbmpTTENjdG8xUkFWZWVRNGpMSmdpeHZYaldST2hjczlWZnNuWjlNMHdWQ0xfYjdRUXFrZXkzcWVDV1ZlS3pQcFdVcUREdEptY1RXOF9fN1Vxcm5UcEt0cENMcjZhNw?oc=5",
@@ -3051,6 +3228,7 @@
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNU5meXpoMWljRDNFSDF3Qm44M2dPQkVsUmlVLXNDR3k3Y1pYbWd0MkRwZHpuZWpQbzhCbG9EQmNkVTEteUlmMFh0SURtMTZzeWI0eU9TZTI0MFlYVGtndHRzQ1Jua3dXSFd4U0VjX2NReF95UXF4ZEI0bGExMXhrb0EtS3llTWtjdm1IaU9hRGRkMzFNWXQ4U3c1RVBhd1BaRHluYkZNc1NIVjFyazdsbldnZG5QQUQtbTRvdHVObENxMnM?oc=5",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRUc2a2J2RXM3YUZHbFdRMkxPM0R6c2o0VFk2bC1mcHJCZE9jUHJkZ2pIWlkzSG1zcFVSVmFCRVc3R1B1emdyVDBKUUNvMW55UWJ4eWNlVXQxa00wc2hWbUwzVWVCZ0NSa2hXMERpMHJNNG42ZllxbUZjX0swejM1RHFxU29VUW54Z3VxX3FBOHFrSHdjQWxzM1F3LWllQTN0aHpubVByaHJlcWt5Znk0SHFLUzZfb1podnl6OFR3Qzd6MU0?oc=5",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYURvbldLRHA2cGdjY1B3TjVpYl95REZ5eGR6V0pZNGU1VVdRbjl5MG5uTkg3UC1lMjVVR0tTaUdEWDc5ZG1Hbm1Gc1dUUmhkTkU2MU1jRmVDLU1lbVVfRVdhTWJSTHAxWUFvSG12d0FWVk1KYmw0dE9GVHpYdGJKM3Y0UGR5T1dkMzZncVF5bWc3blA4MGNXOXpTbU5IMEFmWl9oX2F1TE54MExiRHNWMXJlWnBaVXVMSTJqemswVXBleDA?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0g3NjJQT2xPc0hZMnZkX3pfVXBNdGJtbXNXRFFYLWxyb0lmRS1pb09IRWktdU1wblhweDdYcVJzbnEyckxfclk3dUN6aUxQcFhGRkFKMnpLc1NyaGRWbXRvRzBfdTJGT3lmS0VPMEpydUdiRjd4UDFOUkRRellDQld2QXNIQjloMEhMWjBRUC1NdS02WE9od3NNWVFEcFRJaERRcEVmYU9PUk1uZDZyY3FyMmRFdTFtYnpORkd0QmxZejQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalFGZk9LOExZcWlzenI5MW9XbzRWVHVLU3BUaTJkS01DMlpkX0MzaEFKdE8zODRYcHNyWUs5ckNsSkZsUjRkV3gxX1lDNHpzalBUSTlXTFRMaUctUENyLUo1aG55cWM3M190eFZsWkVQZjJYMU1fNnBEQmZZaTVacGp3RGZDUzM1ZHp5TkhfQ2tHeUVjWi1sN2VJdXdXbGZ4ako5Y0pOdlhfSGwxYzZDVHRTX1ptVVd4emNqZG5SakR2LXM?oc=5",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNWZaM1hhRk9MNGdqTWhhNjNxLUFzeGF0ZUQtQ29Ga2NsQ1czbzJmeW5KMFpIcjhQTXZHVk9XQnBKNmN2bGFZZnFSaUNUVmFpcld1ajl0ZDhmcHViZFJpLXYwWjBRN2QyTE5QYm5ud0tnSmh1OHhTSUxYR1NWR0E4aVlUempGd25NR0ZGOFF5b0xQZmRnSURUX0loN2tKbldfSkdhRVZ5OThuMHdRaFBYZ1F0TGNoMkxkR0lzSEN0cndSZUM4?oc=5",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVVYUTZ6U0dsdXlPcHp2c0tJdEw5VUcxaVBuVkYyLWI3NHd5Vjg0dlpMUnZJdlN2ZlR2eWpCMXhOS1JoUTQyM25ZYzZ2OEtWeU9NWVlqVkRXNmVXejVvall4T3dyTFVRenk1OVFrQUZwX1NuTlVCS1YzTzFuel9VcjVBdnd6SXJwRUxuOW40RF81Ry04cERnY3JNZ0dlcERrb3lPWjR2QV81Q3pXT2pRajBRMU5Oc3dMcFBreGlqRGVsMnVx?oc=5",
@@ -3161,6 +3339,7 @@
   "https://news.yale.edu/2026/11/23/wolbachia-mosquito-bug-could-change-everything",
   "https://news.yale.edu/2026/11/24/unified-framework-carbon-dioxide-removal-ocean-view",
   "https://news.yale.edu/2026/11/25/how-prepare-youth-respond-firearm-injury-risk",
+  "https://news.yale.edu/2026/11/30/yale-course-offers-insights-mystery-sharks-and-slow-steady-pursuit-science",
   "https://newsroom.ucla.edu/in-the-news/ai-may-have-solved-a-167-year-old-math-mystery-but-understanding-the-proof-is-another-challenge-and-more-ucla-media",
   "https://newsroom.ucla.edu/in-the-news/how-much-is-ai-contributing-to-climate-change",
   "https://newsroom.ucla.edu/in-the-news/mathematicians-develop-their-own-ai-tools-amid-concerns-over-commercial-models-and-more-ucla-media",
@@ -3169,6 +3348,7 @@
   "https://newsroom.ucla.edu/releases/scientists-put-lid-tiny-test-tubes-opening-new-possibilities-cell-research",
   "https://newsroom.ucla.edu/releases/ucla-prosper-institute-fosters-interdisciplinary-research-global-good",
   "https://newsroom.ucla.edu/stories/how-wildfire-smoke-damages-airways",
+  "https://newsroom.ucla.edu/stories/midterm-elections-jim-newton-wendy-greuel-mike-bonin-ucla-blueprint",
   "https://newsroom.ucla.edu/stories/these-u-s-data-centers-use-four-times-the-power-used-in-la",
   "https://newsroom.ucla.edu/stories/ucla-fielding-alums-lead-the-way-in-veterans-health-research",
   "https://newsroom.ucla.edu/stories/using-archaeology-find-bring-home-remains-missing-american-service-members",
@@ -3187,6 +3367,7 @@
   "https://www.caltech.edu/about/news/the-history-and-future-of-neuroeconomics",
   "https://www.caltech.edu/about/news/the-silent-ambassador-to-the-galaxy-voyager-at-one-light-day",
   "https://www.caltech.edu/about/news/uncovering-the-hidden-origins-of-the-placenta",
+  "https://www.caltech.edu/about/news/what-makes-a-parasite-tiny-worms-offer-new-evolutionary-clues",
   "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
   "https://www.cam.ac.uk/news/cambridge-enterprise-opens-new-hub-south-korea",
   "https://www.cam.ac.uk/news/cambridges-shared-future-building-a-stronger-city-together",
@@ -3211,6 +3392,7 @@
   "https://www.washington.edu/news/2026/11/18/artsci-roundup-december-2026/",
   "https://www.washington.edu/news/2026/11/19/clarivate-highly-cited-researchers-2026-list-includes-48-uw-faculty-and-researchers/",
   "https://www.washington.edu/news/2026/11/20/new-faculty-books-rhinoceros-auklets-the-toda-lattice-model-environmental-harm-and-more/",
-  "https://www.washington.edu/news/2026/11/24/uw-news-wrapped-top-stories-of-2026/"
+  "https://www.washington.edu/news/2026/11/24/uw-news-wrapped-top-stories-of-2026/",
+  "https://www.washington.edu/news/2026/11/30/november-research-highlights-ai-agents-hazardous-species-ocean-salinity-more/"
  ]
 }
