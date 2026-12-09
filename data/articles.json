@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:20:47+00:00",
+ "updated": "2026-12-09T00:47:49+00:00",
  "briefing": {
   "headline": "Cancer, dementia and AI",
   "period": "Dec 2–8",
@@ -44,6 +44,123 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.ucsf.edu/node/433076",
+   "title": "Should You Participate in a Clinical Trial if You Have Metastatic Pancreatic Cancer?",
+   "source": "UCSF",
+   "desk": "news",
+   "published": "2026-12-09T00:13:15+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "description": "Learn about clinical trials for metastatic pancreatic cancer, including eligibility, benefits, risks, and questions to ask your oncologist before participating.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://images.everydayhealth.com/images/2026/participating-in-a-clinical-trial-with-pancreatic-cancer-1440x810.jpg?sfvrsn=d76ba75b_3",
+   "paragraphs": [
+    "“In pancreas cancer, because there’s so much tremendous progress being made, there are a lot of clinical trials that are coming,” says James M. Cleary, MD, PhD, a medical oncologist who specializes in the treatment of gastrointestinal cancers at the Dana-Farber Cancer Institute in Boston.",
+    "Below, find out what you should know about clinical trials and how to ask about your options.",
+    "First, the trial itself has to be approved by the FDA, and then it has to go to each institution‘s internal review board, says Cleary. This ethics board assesses whether the new treatment has the potential to work better than the standard of care, he says.",
+    "For example, KRAS inhibitors recently got approved for patients who had chemotherapy that stopped working, says Cleary. “But we want to start giving KRAS inhibitors in the first-line setting. And so what we’re doing with those trials is we’re giving patients standard chemotherapy with the KRAS inhibitor.”",
+    "“It is quite a complex decision, but for a disease as difficult as pancreas cancer, what we know is that our standard of care options offer some benefit, but we want to be able to do so much more to advance the field,” says Dr. Ko, who has served as the principal investigator for trials testing new medications for esophageal, gastric, and pancreatic cancers.",
+    "Even though they provide many benefits, clinical trials can mean extra effort, cost, and time. “There’s a whole host of considerations that go into participating in a trial,” says Ko.",
+    "“But even for patients who live within five miles of our cancer institute, we’re debating whether or not the trial makes sense to them, because there are other things involved in a trial,” says Cleary.",
+    "New treatments may improve survival. “A big part of it is you have the opportunity to have access to a very promising new drug that we certainly hope is going to help you live longer and have a higher likelihood of response,” says Ko.",
+    "You have more options after other treatments fail. When standard treatments don’t help enough, clinical trials offer another path, says Ko. “[These trials offer] something additional, something new, something that we hope will help them when they’ve maybe run out of or run low on available options.”",
+    "Clinical trials fuel treatment breakthroughs. Recent advances in pancreatic cancer treatment would not have come about unless patients were willing to participate in these clinical trials, says Ko."
+   ],
+   "lede": "Learn about clinical trials for metastatic pancreatic cancer, including eligibility, benefits, risks, and questions to ask your oncologist before participating.",
+   "tags": [
+    "longevity"
+   ],
+   "evidence": "Clinical trial"
+  },
+  {
+   "url": "https://www.ucsf.edu/node/433071",
+   "title": "New Research Gives Insight to Where Your Brain Plans Out Your Speech",
+   "source": "UCSF",
+   "desk": "news",
+   "published": "2026-12-09T00:11:05+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "description": "New research shows where this all takes place and what it means for possibly treating those who have speech difficulties.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "lede": "New research shows where this all takes place and what it means for possibly treating those who have speech difficulties.",
+   "tags": [
+    "brain",
+    "nutrition"
+   ]
+  },
+  {
+   "url": "https://www.ucsf.edu/node/433051",
+   "title": "New Human Data Hints at Psychedelics’ Potential To Combat Inflammation",
+   "source": "UCSF",
+   "desk": "news",
+   "published": "2026-12-08T23:58:21+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "description": "Lab studies have shown that psychedelics like psilocybin can lower inflammation and may be protective for a range of illnesses. Now, researchers are publishing some of the first data in humans.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x3510+0+102/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fea%2F29%2F0361994a40cc8074c1bf20de2edb%2Fgettyimages-2200623380.jpg",
+   "lede": "Lab studies have shown that psychedelics like psilocybin can lower inflammation and may be protective for a range of illnesses. Now, researchers are publishing some of the first data in humans.",
+   "tags": [
+    "longevity"
+   ]
+  },
+  {
+   "url": "https://newsroom.ucla.edu/releases/ucla-led-study-uncovers-never-before-seen-battery-processes",
+   "title": "UCLA-led study uncovers never-before-seen battery processes",
+   "source": "UCLA",
+   "desk": "news",
+   "published": "2026-12-08T21:21:00+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "description": "Homegrown imaging method expands understanding of next-gen batteries, with potential applications and new ambitions.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://s3.amazonaws.com/cms.ipressroom.com/173/files/202611/6b1766222cfac20d351a9aa5_diagrams+lithium/diagrams+lithium_mid.jpg",
+   "paragraphs": [
+    "The lithium-ion battery that is likely powering the device you’re using to read this story has a longer-lived cousin waiting in the wings. Lithium-metal battery technology, still under development, holds double the energy. Such a dramatic increase in energy density could extend the range of electric vehicles, allow drones to remain aloft longer between charges and even enable electric-powered aviation.",
+    "A new UCLA-led study embodies a step forward in bringing lithium-metal batteries to maturity. The researchers used an imaging technique they developed to generate the first-ever view inside lithium-metal batteries during discharge. Focusing on a layer of corrosion that forms on an electrode, the team observed previously unknown changes in which that layer grew thinner.",
+    "Follow-up experiments yielded new insights into how batteries lose charge while at rest. The study also demonstrates a method for regulating the corrosion layer to reverse capacity decreases that occur over multiple charging cycles. The findings may ultimately lead to future lithium-metal batteries that approach perfect efficiency.",
+    "The research, published in Science Advances, began with curiosity about what goes on within batteries while they’re in use.",
+    "“We try to identify an interesting fundamental scientific question, even if we don’t know the exact implications,” said corresponding author Yuzhang Li, an associate professor of chemical and biomolecular engineering at the UCLA Samueli School of Engineering and a member of the California NanoSystems Institute at UCLA. “We got a glimpse at things that had never been seen before, then tried to understand what was happening. Going through that process led to new insights.”",
+    "The corrosion layer, called the solid electrolyte interphase (SEI), affects battery performance in both negative and positive ways. The reactions that create it use up some of the lithium on the electrode, but the layer can also protect the lithium from continuously reacting with the electrolyte solution. During discharge, lithium sheds from the electrode and the metal is redeposited while charging; the more lithium on the electrode, the more energy available for use.",
+    "Traditional imaging methods have only given scientists before-and-after views of processes inside batteries. In a method called electrified cryoelectron microscopy (eCryoEM), Li and his colleagues examine small batteries frozen during operation at different time points using instrumentation that reveals details tinier than the wavelength of light. When put in sequence, the images reveal the evolution of a process that’s similar to how individual frames join together to form a movie.",
+    "The new study is a companion piece to 2025 research from Li’s lab that deployed eCryoEM to examine SEI in lithium-metal batteries while they charged. Until now, due to lack of direct observation, what happens to the SEI during discharge has been poorly understood. It turns out that the corrosion layer grows significantly thinner, and thickens again when the battery charges."
+   ],
+   "lede": "Homegrown imaging method expands understanding of next-gen batteries, with potential applications and new ambitions.",
+   "tags": [
+    "longevity"
+   ]
+  },
+  {
+   "url": "https://medicine.yale.edu/news-article/enzyme-drug-for-aicardi-goutieres-syndrome-brain-disease/",
+   "title": "An enzyme drug could stave off a deadly brain disease in children",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-12-08T15:04:24+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "description": "Scientists at Yale School of Medicine extended an experimental lupus drug to Aicardi-Goutières syndrome, a rare autoimmune disease that affects infants.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_jpg,h_630,q_auto,w_1200/v1/yms/prod/c5f1611f-34f8-4307-9d0a-d35b5d3df871",
+   "paragraphs": [
+    "Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10.",
+    "In a study published recently in Molecular Therapy, researchers at Yale School of Medicine found a potential treatment that could stave off the disease.",
+    "“The unmet need for this disease is severe,” says Demetrios Braddock, MD, PhD, a professor of pathology at Yale School of Medicine and senior author of the new study. “There’s currently nothing that can really help these kids.”",
+    "Aicardi-Goutières syndrome is caused by mutations in a group of genes that control how cells process nucleic acids—the building blocks of DNA and RNA—and, as a result, trigger an overactive autoimmune response.",
+    "“The bodies of these children are sensing that they're infected with a virus or bacteria, and so they must produce immune proteins to fight it off. When in fact, it's just their own nucleic acids.”",
+    "“The bodies of these children are sensing that they're infected with a virus or bacteria, and so they must produce immune proteins to fight it off,” Braddock explains. “When in fact, it's just their own nucleic acids.”",
+    "In 2024, Braddock and his team developed an enzyme drug called “1687” to treat the autoimmune disease systemic lupus erythematosus. The drug is made of two enzymes—DNase1 and DNase1L3—that help remove extracellular DNA.",
+    "Shortly after they published the results, Ethan Lester, then an undergraduate in Braddock's lab, proposed testing the drug in Aicardi-Goutières syndrome, with fellow undergraduate Sam Lopez in his corner. “Honestly, I wasn’t sure it would work,” Braddock recalls saying to his students, “but I told them we could give it a go.”",
+    "There are a few overlapping features between lupus and Aicardi-Goutières syndrome, which are both autoimmune diseases, Braddock explains. The blood of patients with lupus and Aicardi-Goutières syndrome typically contains similar antibodies and extracellular chromatin—a mixture of DNA, proteins, and RNA—that cells release due to their defective recycling machinery.",
+    "Patients with the two diseases also share similar symptoms, including skin rash, mouth ulcers, low white blood cell counts, and arthritis, which all point to potentially overlapping disease mechanisms."
+   ],
+   "lede": "Scientists at Yale School of Medicine extended an experimental lupus drug to Aicardi-Goutières syndrome, a rare autoimmune disease that affects infants.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Tc2ZVeEw5SDE3cHJPTDVMeXgxUk1sR25UOFRlRzRoLVRxcl9KR3JNS1RxMzVWd1k4RTA0d25oQ3pUTU9KUVJJT2l6NWF3TTJxcUNQQmd2VVlTdG9tS1F5VWxWbHhHWW44bllGckM0QlluMFpGaDVMUXR4cXY?oc=5",
    "title": "Study design to assess women’s and children’s mortality and child health 13–15 years after exposure to a successful community-based participatory women’s group intervention in rural Bangladesh",
@@ -1330,6 +1447,20 @@
    "lede": "In this episode of Beyond Blue, Yale endocrinologist Ania Jastreboff discusses the science of obesity, biology’s role, and how new research is opening the door to better treatment.",
    "tags": [
     "hormones",
+    "longevity"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDNTSE1STDJWY1JnX0MwaTZxOUtDVEhOZUU5d1g3dUJ1N1JpeE9RaFFubzdKVFZBRzBiVFRIUEkzdUFncVo3S3kwc1JEMlc1VnJIaFNDWGVDLUtxLTlBbU1YVm1wRWxNbUlhYWtzSlRCdkRweUJZb1RuYmdQNXlpTTJLVC1IbzVGYjQ5SHJjNzdfQ1A1UWRyYzdtaUZSbnp6OGJnSGJsZHR0ODVnVDVKZEVIYUo3WHNJNHNQMTJSbTd5dGI5dXBKRU94cGJZb3VzaEJfN2JWNUZzcnRf?oc=5",
+   "title": "Two new studies point to advances in personalized lung cancer treatment",
+   "source": "University of Chicago",
+   "desk": "news",
+   "published": "2026-11-24T08:00:00+00:00",
+   "seen": "2026-12-09T00:47:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "longevity"
    ]
   },
@@ -3593,6 +3724,7 @@
  "dropped": [
   "https://alumni.yale.edu/news/yale-afternoons-alison-steven-wilkinson",
   "https://cowles.yale.edu/news/261119/can-ai-drive-hard-bargain",
+  "https://cscce.berkeley.edu/publications/report/climate-of-fear-immigration-enforcement-ece-workforce/",
   "https://engineering.berkeley.edu/news/2026/11/seeing-clearly/",
   "https://engineering.yale.edu/news-and-events/news/combining-their-skills-researchers-prove-quantum-prediction",
   "https://engineering.yale.edu/news-and-events/news/your-gut-not-so-complicated-after-all",
@@ -3641,6 +3773,7 @@
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1lnbEQzMXRPdDhGZGo5QWw0cm5VN3dUdDJoLW5GTTVuZ1huemZabEpXN3ZjVU5iaGJMMlRCWDhDei0tSDVNaGFwNFBERjJhR1FNZ2pyUVVUUm9VQU1uZ0JHd3lta1BlMHVqa1RDb0pVd21jMEZITGhiY1lsUV9kS2szSHJueFpuLWRmQy14Tm9qckltTVRNd1doWUhQb1RFdk81NnBFeVJZY092RThMUElBeENpak9JaVNwNjVWckFUZUk2YmpFd0E4ZUowNXN0MlE?oc=5",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRy1nSjFtdV9rNGVKa0RNVklPNlFRNDZ4cXIwNVdFdDNndTk4LWJ3bnJYelMwdGpfendFMzVlNFJjcUhsNi00ZHdGa2hTQ0xTbjFqazRiYzVlMEhXNFRFekFpQzJiNzR2NkloRDJJVXJTcEtncDlLUFFUZXc4cXFLdVdfaUR1QmNpVWZOcFhFT1BHOGVocEpfMmVlMnpDTUIxSTBZRXo0ZHFjdENsVkljSGwzYWQtc29zVU5VQTEwUENLSURIMXhfRFNoYVhjbmdweWc?oc=5",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1Vmakdzb2R6U0pBeXlZV2VFNGFfS1FTSlpfNDkzTWRmYXFLOU9PQ09ILW1MQko5dWlhcTJMSFlRa2dDVkUzdUNIMTg3ZlVoZFc3ZTRjNXV3RlhXekJ5b3l5akIyX05odk1OeTNtQWhleXpHeXFtVjM3b051LWhUVmd1OEo3S1FwMFpZSGNlTUpUdV90M0VYV0EtUEZpTEt5Um9KNHpfd2VfVDdzXzVXSUJDV0sxb0dEUFh3eVRkX29hbHlPUmVrR2lwaW10bzVDVnc?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVkNuc2xmcWpvUEgzWGt1dkNFLUFUNVJpdkZjWXVwMF9tN1FuM2l6MHZxVFdXS2ZTWlhleWJIc2FmU2MwX0U2eFdNMXhlQWxfWVpKLXlnRnZlZHdjNzV6bEIwZXhQel9GQWhhWEltX0hkNFppV2V1d1pZcU5qVTlWR19jTE0zLWR4VXRDUnpJaFFIODdRU01rWmZBYlptYmJ4SXJfRTdQd3BQVDRQMlJpb1NIVTM2amFwcVprT0s1RDZtZ0FrbnM2YUx5Z2s5TU9IdWc?oc=5",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZzhwY1diRmFQMmgzNTgwUzZPSEtGSDMzWUhGWVo1WHBlZVVGeHFabHdNV0pmZWdoRWVSNmpWbUthbUpzRmpxWk90WFlZVkthaGd0c1BVZWxMUWJuRGZwZFFYSDdONV9lbWZzQVI0Q2dvY2x6N3VaRmY0TTdQYXdLTGV4Wk8waWU2OFFPVEd5SzJpNVJaU3pQTFo3bWRSdkR0WVdsT3g1VXM4RWdHM1RHTjFEM3B2Qi1sdEZXS0ZIT3hFbkEtNVRaOUF5V25kNzhLU3Rv?oc=5",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcGFKYVVYaTJYOWRCOVpVTE9vVERRS3NrYWU4SWtYYm80R0ROaFlOd2dVb0pSRWUxV1h2S1cxelpSWWdhWmFWM0s4OS1jVEN0V2hnazVKUmNIa1c2NVRjSHBqTzNSVG84V1ZsWDBvOHR0bWo5ZWdpa2V3dTlvYVhoc3RlcW5CQjZDamJGUzdqYktoUVpFaFhCS3VNY05kbkI3eGFOeTF4aFNhd2dNOGFzaTFycjZFMW9sckYzRF9oQUVyaU4wWG5uSDZpaWpWRnFnRFFV?oc=5",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdlc0b0IteFNOWjVnbFBKS0p2M19PZkQ0UDhMV0FoaWYwZEtzc3BrdnQ1U2lGMUE4YWQ2THNOZm43TkVDYUpGTkdIQjk1M2RMeWRHVGJEZUFlak9fMk5jZmJaNk51UE0wX19rbmhOeG9NZU90YWhFdWFNdlpkckVwZFlrQ3hIdE4zYzVkZTBhaXBuVHd5VTVIcUFCNmlMUXk3NjQzYm5ETkl2b1U0V1NkcTBrcmN3NVJKWDR0LXFkMTY4REtTenVPOGxMMGpWSFlKNTU0?oc=5",
@@ -3650,6 +3783,7 @@
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVmpTcmJ1bVdkNEQwa0lfVjhYUy04SzV3bmVEUkF0cm5lcERuOTY0ZWVWRmNMWGlBcXV0NzB2dW92MUVhNEJCV1JuX1A5eHAzWGRIc2JuX2FQQmJyaFlYSXFzOUZrMFg5OFhjU2x6emdhRU9tTHBiQWNwTWZNb1N3dGFCcXhzVkl0U29XYm10Y3hYenNsckVFUGtvalN5YjF1VnZkdXd2ME9vQWMtSTNtNld0dmVJWEJyQUxiS0xQVmdlRG1OSWp0NGZDREJVaHFEa2ZuUm53?oc=5",
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPakdDbVFwalZSVngyTVNQbFNHNzRrVFk0TDJCVUVZUTNyLXJTMXJwRDVKdXM5QndaRHQxQVRFeGI1d1BqVW1TOFc1anlDU0ZnbFNjYU0zWVJlTndLQXJOV0hqRkswdlg0emJIYWNiT0hUbk93dWU0REtBejNnLXhvZHR0amhLRUVVR0JYenVDX2RVZTZkZjlGUmhCbHhqa2xwZXIzRVFHalc1aHkwNldkQzA2MTB2OFhJVTdoaGZrVDBIdTZDenFGd2R0MG9xV2RGb1JNQ09B?oc=5",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd0VVcWpIVFkxY0toVmZaQndsVjNHcVI1alBQd2JFSGFUamc0VWdGTGNrTWdjM25EanJMSDl0YV9OVXpMLUFiWENTT0p6Z3RFaklvQm85bm9wdm5sWm55VExuYU9qNTRsUnJIWVNLeHpDWUsyWC1YeTVKRXFxNy1jTDBDN2pCRElHU2RnWloyejZ2STRVRm9FVVR2c2ktMnl5STlBY3VCbFNYQkNmY0d5NF9qT2VXa3BvSmtRdmcwMkhVcVl0Sm54ZlFrMGt1VTZEWC1VZmpQdw?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSHBKbXlRNzhpS1NBYzJvcWVNV1RmcTBwdTR1ZDZSNWhySkxfVkVoSW84ZERKLUJ3YXkzZkc1TUZuVmx6amFlVUF6SjdVSTAwb0xaTWdnbHNpUTBkdTI5M0Z1NkNTRjVfUkVpeXJ0LUF3bEhZVml2YzhqeV91UXRMTmlRZGc3X2prX3Z3dFk3UGtuWTRGaVY4ZkVabUo4aFlWc1djZUVNQXIxdEVNdFJ5QVFRSEhfT05nLW55N21DajVyNDEtQkdoTEF3U1pubFlseHZMQWFIRQ?oc=5",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX09GSnh5MWNwYlZiNkkzYnMzRUx2M1dGU1dSOTR0UE01eDZLckFMbDZuYURNNmFVSEU4WGxXTFVuN25ycGswMjJxZUFtTTY4alNWSmlTLW5pZ0I2RnFXMkF2V095WHBqbVBZVG5fb0hrb2J0Z1dqQ0lJMTVkMjl3R2xpU2tKQ3NINkhyeEpnOUhiaXJ2cHExU01lNFFSejdaMzJpOVVIMmw0YVpPNVNsbkh1ekJfQ25FZDlQaWdhT0t4Qk1QWnNiMmZvcTFZREowSjdCbk9OOA?oc=5",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbUpHbnJFN1k5QjI0S0YwMHFkb0dqazlvMlVpTHBuY2hNYWhyUFFkRnBtNDZCT1RQOG03dzJJbkRIOGR5Vm1FSTFnOFNINkdvZkNSY3Z5THRQeGtWaHlvaUhTcjdMcXc5TC1BbG5lbDdmTzdLX1ViRG9SaFZGaGVhZy1RSUhmZGRxamx0R1Qtam9BMWxvaE4yTWNIdG02WVcwN0lmcFFxck84YjRVVmcwT1BjclU1UFFqOWt2dURNM3pjUGF2NW0ydWhqTFVaZ2FyRUZOUzJsNA?oc=5",
   "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQcGxDMXg5Njl5TjZaelF2enY0Q0J0UmxuMmNSTkRmYVlZMUEyem5xenBqT1RJZWY1SkVYcVVHR0FfdFNBUXdqR2xVNHd6YlJRQU11VEtoSkZNS3JlZ2lvN1RfQWVRd1psdERDQUhFYkxOWVZmRTVTdXNwcmlWbVdhbXVkekNQd245QkZHWnIyUHdsWGhCejhSeWxrZkI2YUduS1NyaHdSb3BaMHZQX2RGRlNpdklxN2NocFVhck5NSy1xeXVCS1FlWTF1YzZpRVNEb3Fnb3FTZTRtTEVYV0RDbnFKd2dEcy1BRXBQcF9pZl9laGhtZlZIY0lORndIUTlKRUxOdTJseXF2ejUzamFpd3hKNmdHRnRfaWpBNWlnNlpjdmM0SHpMUTBoNVViS1hmbS01MDJpWE1mdFVYZzJORDNlZ1ZZd1BEWDFnN2xYX1VqZHhFdmdJ?oc=5",
@@ -3719,11 +3853,14 @@
   "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1Sc3Y2cURLQVNnSEc5Nnh3NFJsNzQzZGY4SVd6bUtJT2ZsODNxcWRjZlJFRURkSzlSQ1A1XzYxNl8?oc=5",
   "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMXVNdWE4UXZCMVhsTHlqOTNIR0d2dXFHczdVdENwd1FyZXRWenJFQzZqdkExNjRRX1hTdFIyT2NqUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lekRjNGdBSE1CbE10N2FlR2RDXzVjd2F0THFUc0hTWVJhU0NqMVZ6bHp5U3psQzl2dzdLaGxYYXBER3h6N1o4?oc=5",
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTFBma1BneFJKcUJOb1ZSU2RtcF9hazB0YW11aE96ZU9XWVFKNEhlSzFheUhhRDh6UFNoY0hROVNUZkxIb3M2?oc=5",
   "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rZlRMbHF6dnh3TnlOS094ajRlN1Bpajl2TlV0eEhyWHN1anNZSTRRRXU5MjZITDRnU2VndUJlUVRsMGl4czRYUEZ3?oc=5",
   "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nb0FnSDdVbFI0em0wS3I2UUlwZHpxdU5aeEhpdVVsLUJFeHc2WElwMGpTb0laaFVaXzdCX09JR3ZBb3NEQ0NQc1VUTWc?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FMld0dUc3UDE3MzBxOUl0S2lNTjkxMjBTWWpyUWd3al8wNkozNnU3OHRKa2VnRDBXRS04cFNYY1Y0aGlYVUcxR2E0NElZUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KdURhdjdicG9qWHdmZXF5TnBFNk5NeG5UNUJveEVPOWFIVXd3YkU3TDVvZmJDaWQ0UkdyLTQ4X1ZXalF6X1RoY0hoSXJxQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PN2psWjdvYTdYeU5raHFDRWVRQ2MtT1lzUksxRG8wMTc1R1lJQ1dFQ19ucGZTUTNyTERYMXJaM25kenNNSV8yUXhqQ1RIQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmU2Y2bDl4Q29odU1RdXA4dUpuVTQ3QjVPX205RUQ4ZzFZWDBMMUhaWWJ6M3V5YXREWjV6UlJxVXcxU05WbjIwbEczVGtoZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnWW53ZUJDM1p0TnEzbGs2bGNmLUFGdXpJN3REd0htRVQtRDV1RjJOQjNVSGNpSkJzSVFoSTJmM3ZKQWtWVXRFbmE4TXNUdw?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxV2JaS0dQZ1cydk5iLTZrRmxjTlpiLVNNc0QtTHphWWc0cThMekROclVILVh2RXZVd1kzQmVhTF9MOWVwTDJxb1QxU09nQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SVVpKQ3FRdHpKT2pNUXR6Tmd1WUhSTkRKU0h6S3VIVl9qNTcwODBNay00WE5FYVJ6UmhwY2wzUGVZR2s1cFhHemxZR3dYY1pHQ0hn?oc=5",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mRWYtblJsQWJYRllVRDZocUpIMDdhU1RQVG1uQURBOVNqODVNcGNOSzRzMlZfbHNLOTJCWkNWbzNDei1hV1M3T0Z1S1ZuMVRtdGVV?oc=5",
@@ -3801,6 +3938,7 @@
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YNS1nVnQ2b01XenJTWUxNVjIxQVR6cHFSQTlhcEFsb1Y4WEpvR0daZWRCZ2FPTGpBQ3k1NGhUZW5xN1V0RzlfamZ4Y0lsUDNkOHFMMkJfWlRvanVf?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uV1pqZDZ4QmpWZzA2MGZFd09FNVVaQ3N1WmxudGctRUV5TnZRdDBoTW1jQjVualp0ZC1MRkFmd0lVMTQ4cXBHNnVNUXVwbFFia1FNMFFKOGJodU43?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5bHROX05KVlVhQkVaMFZobWVUZUFPckdmeGxUOXlycENxckdGSkNnUm1Pam9NTXZ2bng2NFg1Z0RoTFNfdUpiNGgzSERMemJ0RDliUTByMmkwX05y?oc=5",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGNWtTWlVuVkM4cUJaZTRMUUNKXzhiR05uaVRYNUJzclRzTklaR095UGRCZE5WSGhRd240aUxfaTZ1bWxSd1Q3eHJiNW85QzNCbGRaMWxpWDZwbkJ2?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMMkpFVkF6YUM2WG5IMlhjYTQzWGFJanpNNk1RNFRwb1JHSlpSN2wwSmp5MW90SWtzbHVuRVpYQVVzLTZ4cEFTa2hoMF9lZzVyUGQwWEp6LUVqS0VM?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYzJLd01DVEFzODR6X1RYdER0eHVSZWlyeFBFeEx6eVg2ejlKMVRsbkI1RkkyX0dTZjVZbHRQUk5YcWludDFyWVduUjFSRlYwenBjZm9zaDRIR0xF?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjZFVFek5VdndJODYteHBlc25FbnU5WW00WGJnTnloVHlORkotWVBUOVFLOVZWdVotOVB0Q0JGMG9IMlhaTzFnaXJHR3VsbGcwbW9yUXRVY0dUUlVP?oc=5",
@@ -3930,6 +4068,7 @@
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BdlZ4MzBiWHJhYWFsYVZGYVRGLUdBcDB5NUdfTk9aMXBibUtBNmJ1dXJoSFlZa3Iyb1pWWGNZa2xMQVRDbU5xdG1tVnM0cXZyZFhIMEM2YmJabjNSekxKLVNWRkNCUTVUNVBKTWtBZFhjR1Z5SVJqeGNR?oc=5",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oMTdzS0FMM2NtcW5sLUNlV0Zxbi1LVzdPcUhLaU1YLTBqMW5TMmJMTFBBT1kyUHlMc2R0M2Nlc0ptbkxXbUc2djRtblVvVVBYbC00c3hFMXV1bkJXS1F2YUVzSThFRHdhZ3JLd2V4UmtqNk00VUdKQkFR?oc=5",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6RmVFcXpvRDBJX25EUXBjUHdFaTYzdl9ZeVBjNGQxRmtQOVE0VnNzMnB6a2tUYTgwQ0FiRHNycG85SXNmWXRHaTlkSUF4UW91Nkt5VGdfZEtaUmJnMlJJcUJpaHhrV3JRd01KOTZpM0pBZVJqZDBCb0Fn?oc=5",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRUTNhQ3ZJcTBCbDdxRWo4S0JYQXVEWUpPelZUcmVCejVxdW11dlBHVERsQVR4R3BPSUxxN3lqSzBZY2NNaGJ4ZUVkVExEWkJ0eDRuSkwxZHJRZnNIREpNalhmdG05anlPQ28tRmVoWHZjLXFTN0pGRnlB?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbHBoaEVUNEtJVzFLbVNnbFR0eFZDMjBqTTlMaG43ZzNxRS1pVzZ6WXlJMDExMTNjZ1BVQXVJTDk2WGgyVTg5c0YwLVdMLXpkNGVMNUdXV3RpR29hZDJKelowVlhpQms2WlFEcDNkNVhMeEFVMThZX0R2b3gyVkE?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVXM0V0FNdXZVQkk1VVBRTWhaaEFkMnYxZHc5UjgyaThFRC1GQk11VGphQjVLVExPRkV4R193NF9DMXVnOV9ZR3YyMWhJZ3p4S2gwb3FQUlc1bXZ5Z2VrWlFjNFZRVzRLazdDVnMxZWtSNWotQ0JSaUpTc0ozXzg?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wcGMwU3dndGE2VWJ2NnhRams0RHJTLWkydlBxaFZpX2JCRU1seGtDNi15cHNtMnpkaEVyX1IxQ1VlYVBOdXdfbng5THgtM2g3RTg0S0EwTlhqaXdNOEFyNUJtUTlDZlhXdXc0MWRlN1l5cWNiVVo0em9iTEU?oc=5",
@@ -3948,6 +4087,7 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zMFpETndHem1IWVFDWklHQzItVDB0clNheEVjX1Q0M3hBSVF1RExMb1hyeTQ3OFRqNk1zVFh1cExXWUE3RFNGcEZKdVUyMGtkTFpfLTlBMklkUkJRX28wVk5uWV92MjVyU2NKY2lyZGN4dmQzbVVOUGVDSTg?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3cG5ya3FhaEFjWnB1aDJMZ21MUjU4N1dpa0JkWjJDZHhiQVEyeWVISjE3SkQzNWhfQXlTcVo0RVNsOVA5bmFudFRLeDYtNHRzd3ZPQWRXS2NwMFRiRWhWUjNpeE84c2JIWXRUMHdYdmJWVlVGaFh1VFBya3I?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrNlB2bXNCSFB2VkEwSk9rWHJpQjROSk1Ga0lzcUJMc0lSZHdXRlVpVDQ3WWRtLVdDOXNHSlhaTHNLNmdQeEZ2ME9QclM0UVZFclRTNXgwTGc0cTdFYmxvVzVGLXNoZjgxbWpUekZiZWRlRmtRb2h6MHNoMjc?oc=5",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UQVE5TEd5MUJHNFE1UF9HSnVWd3ZIclE4RDVjaXRtNlYxbEFVeDBiNVV3MDBTZDNrOUt3cl9lMTVxR25ub0htMUhkemxuUHVuM1dWZVdCci1FbXNkNnFaNzlyWHY2Mmp3czlERnlJNEVQTVhub0lYai1ndTlNQQ?oc=5",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zdi1kQTVHb01aTFdLUUY5REJCSEJzUGFJZENZWWhZRjIyV2gyOGxPVUlVUUR2NFJMRS04ckhlWU1odVJQSFZiQ05MU280RVJya1ZVMkhUZFdqc1drNXV1VDRSLXdKRjlYa0RDNC1RUDllUzdZbzJJNk9GZ005dw?oc=5",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BNEpfT2xXLXVwSlgxR2VHR0g4emgtaHlJMUlrZzVFR0padHhiYjYxbUk5eTBxUXdPZWRENTNULTRxd2ZKN1J4R3N6TllnMWkzNHJWZW5MWElRME5WdW9Cd2ZjWEo1empZRk1sS2p2RXR4TmJtZUNkckxqdmd4UQ?oc=5",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5weW1VR2xuRGV5STdwMlgwUWx3Q1ZSNVBhRkJ3b29WeU1TWV9iM0IxaVFpTDJQYVpnVTFSZXJjTlpLN1llVl9FMEJqTmxSbU4wYmtDQkpDS0stVlVuUXA3Um1yT1EzdzFBdUhJSFYyNkxFbWJtSy16dEwtaGdNZw?oc=5",
@@ -4144,6 +4284,7 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGIxMXIzcnZMN1dLb0I0dGtkZGk5bjJiekVTY1Y2NEdwbG1FZVZUNnhmakJ0aXExMVJpdWk3a0Y4TVVnSlRmdEZ0ck5XdmlQU1pVWVNMemotOHQ4T0p3bEtEZ3l1d0h5QU5CdnJleHdpTkgwRTVObkpKM05HRmRDVnkyekhwMW4taVJzTF90MkkyTjg?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS0s2S0RsWG9QNkx4MkwyXzFIMHVtcFVHaWEyOFBPYjVqb3Fkd3ZaaGxtMHVRdkFjUG1PSTZ6TUVZWGtsWWpFNzM4UmpfbkFUNzVpVHRhZXNSOURxUkxWMTNiWEIxdkwyM0xiME9sTDM4MU1USE9KWUNQTGZrTzU1Y2tELURCVWlSUmphUTNmZlI0MHM?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlAxa2xKU0ZwbnVRU0lwTWV4cjZtZllOYzhLeHZfWjhGQ3Y5TmwtUmlUOGxDUmtoWUE0VktidUpSaWRTMURkYXBOcmJDWkZXM1FTT3BDSjJXNl9JZFhCSmZWdlpfZTRodTVoWTNKYmpZd0pBWXpKdXZuUnN2c1JyLVdCMHBIcmdkdzdYWWVsTVIxOWc?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHVBdkNjS051UEtTRmJqZXFwTGFQNmp1UzE3MVBtbnJMVWNJZEUxbGFJaVhSc3dXOVdpMkEzOEZqRFItMTBKRjJuVmtVYjBpTzNzWUNTOUpvMXpmeVBQdXZKSmhXSDgzeDRvWkFsXzEtVXNaV05WWXdtRW5fZTFHcFlCRWQ4SjhmTjQtQWkyUnZHbUU?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFV4NGc2OHZEU2FGRTBjN3A5MXJzMW5sdUxHSmlpRFoxeG9wblZFR3Ztc0pfNktRSnRJMmtvLTVqRjY5V2R1bklIaFF3STZ3Q0JXMWFMTHBtU0RROUdMeXFFa2VUQUVzRk05X2MzQjdJREkxMTBIVGtBSkkwOUpvbWNGVHFNck9PRUtUX29uejBPNmc?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnF4Y3JhQXVrUFg5U25NTlMzMDdJTm9pN2JLNk80RzlHV2xtT242T0ItX0ptX0pkYnBrMzZ5anBOb1Frc2RxQl9hUjlhU3oxc01pekdUWDRVbjlPMGxTRFdTV0VLcmMxTjgtTEh1TDQ1QXUxaGVjdklJWWk1emNuOEQ0RXdpekhROEpPOGJ0SkhqT00?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkpBdURqS203U050TWg0VkNCMTNsTGw2VUs3ejdKMzBpQzY5aGJkbTA1TmcwclJ0eDRMV1M0NmJVTEdWZ08zUHpkVU5hN3RiQVd5dERBeGVMekt0WDU1NUdYTjUtaGN1a3hUR1lfMEZlc18xTjVONkJlOW1pQlB2eHZRd3JISm5PZi1YQTVOanYzSm8?oc=5",
@@ -4228,6 +4369,7 @@
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXF4bnJiWm1fQ2R5M0o3blpFSXhIT0dRRmQyYno1Tkd3cFJYMkpHU010d0ZaVkdGSnRaamtfZ3hlZWFSOW9DaDVGdm9rY2tYVTd4MXc3N1Z2TjBBS3NMRW9HREFTRUF6S0FVNVZqSjRzdGhEWF8xQlNMQVdnUm9TeGJfR2RyYV9iYlU0UDZMczRwVDJWVUxsMzlWSTA5YmJo?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXFIUGQzVndVdnN0S192R0h3bDM3OGQtVDVNYmJ6VFpLSjdLYmN6NHR6UFhBMHdvcV83TnV4RGFkODdRcUh6dHRkMnhLOEltZzk1c2hDYnZqX2JRRjFGWU4wbTNLQ3l3Smw4VXV0QUZaaFJMQ0k4V3NnTVZOX1p1elpEbWh3em9jeTlsaFlXMjAtQTBXekFEdkdwUVFVNFlR?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjVjQzZ2ZDVSYUVUQ1BSekhRemxnQ2NXSjZrVGRBT294Xy1XcjFkMVVYbDhUNE5iYWNDaXdCZHNmVzBSWVljNk9ka3Y1ZkgwQXFDUTZaSG5TeXVGLTM3encxNS1CWGRzREhFemdnSVNBdHc4YV9zSURMa2JBVHlkRV9mYndDOXRZRUFPclZNT0FCbDd5Q2NuQUxuSTExRFpI?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHkzbE5ROUtBai15b0p4b2pidjc1VjJOVFpZMkJUNmRxNmQ2MXJXdkZSNk9HeXltUURaYlVNZkRKTXU4TGJfd0dPVlk4Zjk4SmZfWWd2eC0xU0pockNsZzJYbnhwa0FjaTIxRzlYdVJpN0ptTmIwbWdINGtxRzR2WnpiRmt0bzUyN2Y5ZkZiMFp1SDlVRzVXWU5lU3RNckU1?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaklNcFFqZ2x1UnBRN1hmMnNKMk5MYWJtbmljZTBnd2FJeHhFQy1GU3RQRklzdUYzczRjbXkyRkJqRnN2a01vb29Mczh4MVdaNWRWX2xLMHN1TXRUd1U1NV8xV3ZiZ0gzdmhBVk9vZFB3NlBoQVNya3ZFNlVxMC16R1ctdGF4OHQzX0tKZXNjVVVLU21oWkZHM1ViZk8wbHRh?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjVTbnFzZUVXR2ZLU3dJVUF4dmFLbjQteEEwUENydTNyYWtLQlU1Sm9heGlkY1VyeUhUTV9UblUtWDZmN1lVc3ltRUN6Ui0yWXVZZXg0Y3p5a2dUWE5pTWVJRnNYd3dtU0N1ODlRYkZqMVljM3NlbS1vRmw2clR3Ty1GRWZ3MG1kU3Z2eFdSTEdHSzB0bVRpVHF1b1YyNjUz?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWtyY3FmeTlfSjVKWWF2RVR4ZFRXblJxWm5sNVFpNy1HLVJKdGk0Y3lyZXNSb0ZDZXBYYklvTjV1R1RSWFBhd1U1QmZCbExxaGhYVWU0ODVJTmhwZThob1M3MWJDczZ0blA3MlREQUFPbVNPb2F4dDhUNTh4VUhxMVpSREltRWhxSGFuS3pCc3ZvYXBWbjgzSHNjQzF5RTBxQ3c?oc=5",
@@ -4400,6 +4542,7 @@
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnBsTXVqOGV2SzloVHFhUUd5WlBabmRsNjJSRVpqa3h4WWNPOHJVX1psUjJvS0tXVmdyeE5ySHl4M05Fa0R1eV93NWwtZXdEVjlYdlVCQUljWllGeF9uemtFRzd4VzlQRDhGcHVZeEhPMUlfSXk4SjR1WTRQZmtnTmNzQ2VzbDdlN1N6dGZrNTFlcmJYa1R1SHJ6bmkyVmZ5bUY3Ni1YU1hRN3pUVHVqaTgxMnRIdEk?oc=5",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVdYb0VIWnEzUk14ZHhFTmNaMkk4ZXFXRzZXX2hmTDFQUVUyV3o3TW9Sa3Y2WG9iM1d3NGR3MDRwaXF1TDd1dW9BNFlmM0lReUszdkRVbzlJVjIwd2dfNUl1V3V3bVhzb3JWbHlUZTJwUVNhcTljOW44dGpxVWtTalJSWlpWSEptWk5HM3dtQzBHWURibXBzdjZxZDkwOWdRenAzNFlaQ1V1V2VZMGpoZ3J6WkNnR28?oc=5",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazZJamNLUDBWeUVHckpDd09QX0s4dDc0NHI4QWtjNDYwdThqS1M5QWxMejYxMEtvZEZsQ1JZdkFuaVEwMFNhRWFBTWliRm44S19zWDkwUmdMWUhGVFp5LXhVcTNGOWdJSUdYVXpXWTRha3dtaFJRWEE2czl3SGVmMzBaQ0xtbkJmYUg1UGNzN0JCd0ltRXBneG50QUY3YlE4VzRya2thbGJaQ2xLdlJqYVpSOHpFajA?oc=5",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXdrVU8wVGNBNXBWVXRmaTRvRjBmTWpHZEpNUzktODlQN2Y4MmN3OXdidFpxOWl4dDJFWXB6dnZyYzJlTHhnUGM5QWpmcXZoQVNiWXpiNXgtczlYaVJ5UXl3OFlzdk1oX3duSkVtRlNWd1I0UVdTejdDNTB0V3dxV3ZSRWR1b1FDckwwNHBTTm9Tc3BKVVU3blA3ODQ4a0t3V2JzV3h2VS1VNWRMb0p2aUg0LTI0c0k?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1NBdS1pZGRob2lxR2xZdHJzRW5DZWM4bjJkeHdQdkZvaWM1cmRRcmIzRVRIenRkRjNkN2RUV1NJMWJmZC1PTmpRM0Y3Tk9iMzFuc1BIU2I3eHhzRUp0X2pXVTNJNXpmSnVvU0NMZUJESEM1Z3h2MzBtUl9fSU95SGJ0TVJBQ2F1c0x5NGFBNGtDejY1VU0xdVRCby1EV0RxUjFjM0JQb1Etci0wNkgtdjkzNW1XSTN2?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2EzdzJyMnhId0dSS1BBUFAwemF1RlpQeXhCanVuRDd1cVMyMTBNaHowVjJFUTYwWTVFa1RlNkdIbGVnb3ZCOGN2dlVfSjg2RkZienQ3cVdWYWlrQlFvN2ZSdGRScV85X2Y5RTZWVVVfQlFySDBWUU9wUmdGbEk5cnh6U09wUHZFbHZkZFQ5cmVVZFNEMnNDUmNwX3hnd3pPUldlZEh5VW1TZkRmckJxQXdNRWRXTWVy?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOG9fMXRremJlbFVBeWhBRFRGa2J2dlRsU29fS1dyZHlHWEY5cEZLcnN4M2VJNWRqRnhaR3gwOXJhU0g4Qm9GbGhYN2ZPOUNaMWg3THFNRTc1MDVsRXZfOWx3emJwbGg4cDNDbV9QcHJuSkFOYVFTR1dEZFhDWEhZQWJOUGNpaHpHVXpjcUdObVJZM2h5QWNNX1NvaDBvQ0k5ZE5pYUsxajNnYWlsTXNIV2VzTXRuYXBH?oc=5",
@@ -4412,6 +4555,7 @@
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWlodEZwNy14QmdoM2lrQVM2RzZxUDk3cjJIeHMta2FUQ19BbUhEaXBfbXFYMm9jNWNXVkx0eWlzSUZWbms3OTA0UlRHYnV4OHlvNWE1WkJweWh6eDFScTJhMjE1bmRod2JwS09DczhqMUlHazd1bnRWQUotRmN2RVlTdHVkWWthS3NZeTV4cmxsenpqWXlUbmtvc3FoalJwbjdnTGlQeEZQVHhCNlR0QjY4SlRONUlB?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFB1MHJKY2F4YmFXOElHb1FKSndUTHNaeUlNbzBkdEQxTzU0Q0pFSUVFUW9JVFJWM0JrU2JHWjN5bXpXSjVfN0tya0hnS2dXZGVDZVh5bV9KRjl5Q1l1bnlSbDByeV91SUZfSkFLMi12WmNfTm5ybTBwNVd0LTU2WlhDalRqRzViX0hGV2F5dEh5S1RrT0N5b1RuODZyYW9ySEdPRUZEUi1zZWdEMnJJU3pDSlZFaVRW?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW4wc0ZCeTVHMlVMeXpHMmdrekhpUG5xRmdhV09XV0dCN2lJRHVHd0ItdFMzZ213SmphYl9aWjFSZlpFYXNQTEU1SlhONVpxTlc3aXhNLTNsM3FTeTBqXzA5Wmt3S0oyd3NrNGxFb2w4RWMtQWpxblRsT0FFc0tRNmtkclNyUUZ1dHE0ekE3eEVyYUFETHdCVHB2ZWJMVTlnWXJOMG9CNFpUQWRldk5KLUZiVGdsVVow?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWpXVXA5UmRwU2tVVXdsaTRrWmFrNFJETVdVX3FmckpuNnRZcUlVakthaXM4bnd6ME5CdE5DWjA3QTFqdThHdmRteC14RlZCdWJja2Jad2M2MmUxNk5KTFRKa2o5QVZFcnhLVlRyN1NJN2kyVFYtNjNORjNSZ0VlUGZ1QUpVOGdGaTBDY05nSk1lNXBNVEVzcnRSZDJJSjFHZklNdnJSdklfblM2TC1aSVFKSmNGdGxy?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTEZDanNVcThPdkxiQzRLRUJiclNfYVpCVVQ5STdkdENGQ3RsUkROdE03RF9Nakd0cm1VcTFzeU5Fd05IVzFCUURkTFl5SUM3TjV1dzFsRFZ4Q3JiX2RPV0h5ZlRPYlZHOTZFWElFekprU3RRQzNlR1BKZ0FHdTZPQzVYN3ItM2hvREdfakdlN21iX3FlRFFCa3hCcUhvNlpSVmhTT282YTB3YlZ2SnFZRVI1V3JaVi04?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlYteGFtSUlWQnRlZjhGLU5sTnYyODhCSlBKY3JSTnAtNlNaNlQ0Ym5RYlZzcEtFR0E5Vmd2MXpnUmZ6eGg4WGYwZWRDZC1xWFVLenVROWxSV1FOa1lMLWFtanJoNE1vZlF0a3NEUndLMFVsOVB3TkZrdFVtcVVZcmF0QUgzZTZhTmxvaFBBMGx3SmV6bGozU1JkNGRDZVZ2UWw5bXRXYkY5ek50LWxURGZqRHA2MVlT?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0l4SWdoVk53aUM1U1QtZ2tGLXVvcXpYMmhHWnZzX3dLY2NwaHlPUWFpX2Q2ZzNVOTA4eG5FUTZ6WE1uMlQtbEpkZ2FQLVZhQTFQVGFPQUl5QTJDQmJuSXdkaWpoTC1mUml1b2p6WFpqeU9OZzVDUFJlekFDc0dXMlRfNk10N3hSZG1FT2x3N2lnWGt2VDR3cV83RF91LVBlYnhrOWlWZDU5ekhweDZIZjE5YXVGVFU5?oc=5",
@@ -4464,6 +4608,7 @@
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3FFT2lQaXMyZnJmVEl3NEJENUEwRDh2UWhtZUtXTWxTZWs2djI1Z1hScHVpLVduTTNNeXA2ZXo4ZmtJNlRuTEVzNDRSTE5pUnhkMlhmdWUxRjBRUkpIU1ItNnp6azYwTzg4WkZUa0t5TWxaTURtMmk1LXo5SGxrcVZTS0lTZkQ1c29YYl90R1h2QzlLNDJDemx0MDRJVGc5aldidWd6ekx2THdHbnBod3l4SGQxaFllcjRvYW5jcEsyQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWlMVHh4U1pNMVVjRDZ3ZjE2bmgwYUplR3Y3ajh6d0Z4Ym1aLVZjR3N1WnFhTklNVW1xczg3eUw5SVQ0TlRiOGxPZERZX0ppYW5rRjFqZW03UjRJTi11QktLRDRXcmNNSjloZ2RRem1tRHVUUTlfOHFVZTRXcExram42Ykw1UGFUUVdINm9FRGZVOGcxeDNJeGpwTGdjSmd0LWlVcTZwTFlDQXNDcG94c3VnNC1GSE0zcFNvRDNGVWpyUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1dYQUJwcTFVN3RFQWJBaDg1QjZJRGZEU2xhdDlkMS04YmFEZTctci1mdVFWX2ZGQzFqcnNhTklKYTdFdTd6a29meGh4eUhKV1lsT0YtQURLVjJLVjVxUWlyQ3FzSWYyTXJaREZZYVc4NjlvT2JTVDFUVTVOLTFvVGozcGpERVFKTXBwc0RkX3plVnB5VGN6OU5zakw3UTVrNHU5UlVXM1gwQlVDM2pnRjZiM2tJR09HSGlscHhhTnFpZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWltYm1uQXY0V2RLLWlYX0NEQVdvY25BcnNPTXFqdXBLMHpxY2dXNi13Qk15b0pwSWgxV29xU1YtamVlcl9IWF9SQnRXZXk3S20wU3NCYk1HN3VIcWc2MHN1RTNYZDdhZTVIY3JYcVg2aXBobXRiMmxKQ0Y3OVp0YXF5M1VfaEVqMHllbU9pb1pPVzJCQ2hKX013U2JlN3BOV3dabE1neVR2V2xUVXppWWZpTUhqU0k5VGlraUdVRFlWUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0dxWHF6LU1fWjllWVhVeXhDS1JKdGlIMldhdVZkMGF0NkoyTTdEdzZiak50T3Bvb2ZYUWQ5b1pNQXhRUG9LeEFzNUtac1R1eE5zT1JLSDV4TFhoVTdhQTFLZjl0OWJSelhtSWdhNEdFZnNhOUpXZ0dGRWNsblphQnRxenBpTWN1UUZBeGM3V2p2N1hheTFxdF9Ca25fY3BqNkVrNUtqSlViazBOWWYzVFdrYVVnMGdBVjdJX1NjTGxJQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZU12VnM4SlF0YkVxMGRYZVpweUpSdGV3ZFZLbE9rLU5BNDNBRVdoVEJyajR0WHZYN3FyZjI2WGN4ME94VmRhckRnMVd6dEdZYU9Md0IxckpaRDRWSFpsa1BOTk92WWVoRlFZV2w1VjZSVHFxT1F0VnZTc0hORS1TSDQybDVjbzhtUGlBQ21wZmNwa3RqOVRkODlkN0d0MUJvcUlxb3FFVUttV0lDMmpmRTJtbTlxQUZSc0lNR29qV1dkUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR0QxR1gtODhkVElySC05R3BFdUNQQUE2Zng3M0U4eVRHSS15WWNrZERPRlRRelpzeGk3bE1YVXc1WFBvdDhIVm9KeEwxbUJROEJGbmJjNU1YblBCMUZsS3JPY1BpMkNxN3p6aGdpZV81ZVA3ZEJmMzI0b2lDNFJNZkNQVFE1NUFsNVU1X1NDeVhkdjFSeHFpc1kxengxaGsxVW9lLUFRRWNUeThRdzB4bkw3NVhsVFdrNVJfRUZhbUFEQQ?oc=5",
@@ -4546,6 +4691,7 @@
   "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
   "https://news.harvard.edu/gazette/story/2026/12/parenting-advice-tested/",
   "https://news.harvard.edu/gazette/story/2026/12/the-things-that-money-cant-buy/",
+  "https://news.harvard.edu/gazette/story/2026/12/time-to-stop-worrying-about-ai-taking-all-the-jobs/",
   "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
   "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
   "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
@@ -4553,6 +4699,7 @@
   "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
   "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
   "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+  "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
   "https://news.mit.edu/2026/design-software-reimagines-everyday-objects-as-self-aware-devices-1022",
   "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125",
   "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
@@ -4617,6 +4764,7 @@
   "https://news.yale.edu/2026/11/25/how-prepare-youth-respond-firearm-injury-risk",
   "https://news.yale.edu/2026/11/30/yale-course-offers-insights-mystery-sharks-and-slow-steady-pursuit-science",
   "https://news.yale.edu/2026/12/01/shark-tales-yale-class-takes-sea",
+  "https://news.yale.edu/2026/12/08/tree-life-some-branches-might-be-impossible-untangle",
   "https://newsroom.ucla.edu/in-the-news/ai-may-have-solved-a-167-year-old-math-mystery-but-understanding-the-proof-is-another-challenge-and-more-ucla-media",
   "https://newsroom.ucla.edu/in-the-news/how-much-is-ai-contributing-to-climate-change",
   "https://newsroom.ucla.edu/in-the-news/los-angeles-is-trying-to-solve-flooding-by-capturing-more-rainwater-underground-and-more-ucla-media",
@@ -4650,6 +4798,7 @@
   "https://www.caltech.edu/about/news/caltech-and-broadcom-gather-to-map-the-quantum-future",
   "https://www.caltech.edu/about/news/caltech-names-the-bridget-and-william-coughran-department-of-computing-mathematical-sciences",
   "https://www.caltech.edu/about/news/cosmology-technique-inspires-better-characterization-of-ocean-swirls-and-waves",
+  "https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws",
   "https://www.caltech.edu/about/news/one-big-star-ate-another-erupting-in-spectacular-cosmic-show",
   "https://www.caltech.edu/about/news/proving-order-exists-in-multidimensional-chaos",
   "https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more",
