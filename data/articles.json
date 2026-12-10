@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:52:23+00:00",
+ "updated": "2026-12-10T04:14:42+00:00",
  "briefing": {
   "headline": "Cancer, dementia and diet",
   "period": "Dec 3–9",
@@ -44,6 +44,163 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.yale.edu/2026/12/09/first-step-toward-customized-proteins-enzymes",
+   "title": "A first step toward ‘customized’ proteins, enzymes",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-12-09T17:55:55+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "description": "A new Yale study shows that targeted changes at the interface between two protein subunits can fundamentally change the way an enzyme is regulated, a finding that offers new approaches for pharmaceutical and biological research.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://news.yale.edu/sites/default/files/styles/opengraph_image/public/2026-12/YN-AdobeStock_496131302.jpg?h=03155992&itok=etT1O0az",
+   "paragraphs": [
+    "Yale chemists have discovered a way to re-route communication signals within an enzyme, altering both the efficiency and functionality of that enzyme, a finding that offers a new approach for customizing proteins with specific functions that are desirable for pharmaceutical and biological research.",
+    "Enzymes are biological molecules — usually proteins — that operate as catalysts for the rate at which chemical reactions occur inside a living organism. Enzymes break down foods, ward off bacteria, heal wounds, and clot blood, for example.",
+    "Imidazole glycerol phosphate synthase is an enzyme involved in the biosynthesis of histidine, a key nutritional amino acid. Histidine is important to a variety of biological functions, from allergy responses to the formation of blood cells.",
+    "“We are moving beyond understanding how enzymes function and toward learning how to program their function,” said Victor Batista, the John Gamble Kirkwood Professor of Chemistry in Yale’s Faculty of Arts and Sciences, member of the Yale Energy Sciences Institute on Yale’s West Campus, and co-corresponding author of a new study in the journal Proceedings of the National Academy of Sciences.",
+    "Enzymes are biological molecules — usually proteins — that operate as catalysts in determining the rate at which chemical reactions occur inside a living organism. For instance, enzymes break down foods, ward off bacteria, heal wounds, and clot blood.",
+    "But it has been difficult to understand how signals from one part of an enzyme travel to another and achieve a desired effect. This process is known as “allostery.”",
+    "The new study found that targeted changes at the interface between two protein subunits within the enzyme can fundamentally alter the way that enzyme is regulated.",
+    "“It was surprising to us how multiple network pathways behave with such significant differences in modulating function,” said J. Patrick Loria, a professor of chemistry and of molecular biophysics and biochemistry in FAS, and the study’s other co-corresponding author. “This suggests that the possibilities to fine-tune enzyme allostery are enormous.”",
+    "For the study, the researchers focused on an enzyme known as imidazole glycerol phosphate synthase ( IGPS ), which is involved in the biosynthesis of histidine, a key nutritional amino acid. Histidine is important to a variety of biological functions, from allergy responses to the formation of blood cells.",
+    "In IGPS, regulatory signals travel more than 25 angstroms (2.5 nanometers, or about 2.5 billionths of a meter) from one protein subunit to another. Combining nuclear magnetic resonance ( NMR) spectroscopy, enzyme kinetics experiments, and molecular dynamics simulations, the researchers identified two amino acids that play distinct roles in guiding IGPS signals."
+   ],
+   "lede": "A new Yale study shows that targeted changes at the interface between two protein subunits can fundamentally change the way an enzyme is regulated, a finding that offers new approaches for pharmaceutical and biological research.",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "url": "https://www.caltech.edu/about/news/lipid-tail-shape-determines-how-fats-affect-cellular-stress",
+   "title": "Lipid Tail Shape Determines How Fats Affect Cellular Stress",
+   "source": "Caltech",
+   "desk": "news",
+   "published": "2026-12-09T16:45:00+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "description": "Researchers in Johannes Morstein's lab synthesized lipids to elucidate the role of healthy fats in reducing cellular stress.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://caltech-prod.resources.caltech.edu/main/images/Morstein_Johannes-Saturatied-Fats-Car.fcd27aad.width-600.jpg",
+   "paragraphs": [
+    "The dietary fats we consume can have a large effect on our health, providing essential energy and support for various functions, while also contributing to obesity, cardiovascular disease, and metabolic conditions. But not all fats—a type of lipid—are created equal: Saturated fats, like those found in red meat and whole dairy products, tend to have negative effects on health, while unsaturated fats, from sources like olive oil, fish, and nuts, have been shown to reduce cardiovascular disease incidents in clinical studies.",
+    "Saturated lipids are known to cause cellular stress and toxicity (known as lipotoxicity) because they can make cellular membranes more rigid. Until now, it was believed that unsaturated fats reverse the effects of saturated fats predominantly by helping to push them into fat storage depots and out of cellular membranes. But researchers at Caltech have revealed new mechanistic insights that offer another explanation for how an unsaturated fat can offset the effects of saturated fats: a \"kink\" in the tail of unsaturated fats that keeps membranes fluid, mitigating the cell membrane stiffness caused by their saturated counterparts.",
+    "\"This work addresses a fundamental problem that affects everyone, which is how our diet impacts us,\" says Johannes Morstein, assistant professor of chemistry and chemical engineering and corresponding author on a paper about the work published December 8 in the Journal of the American Chemical Society. \"We saw that the structure of the lipid tail is critical, and we believe that this affects the packing and fluidity of the membranes in our cells, particularly at the endoplasmic reticulum, a specialized compartment in human cells.\"",
+    "The Morstein lab investigates lipids, a broad range of fatty or waxy organic compounds that are both made by the body and found in many natural food products. While there are likely as many different types of lipids as genes in our cells, researchers still know comparably little about their cellular functions, Morstein says.",
+    "\"The fact that our cells expend so much energy into making thousands of different types of lipid molecules suggests that they are important,\" he notes. \"This project generated a new chemical approach to explore different effects of fatty acids, one of the simplest type of lipid that is mostly taken up from our diets.\"",
+    "To study the function of a \"kink\" in the lipid tail, Morstein's lab synthesized a series of fatty acid analogs with varying geometries. This novel approach allowed the team to recreate the lipoprotective effects of oleic acid (the most abundant fatty acid in olive oil) with fatty acids that had a similar bent shape.",
+    "\"Frankly, we were quite surprised that we were able to recapitulate the effects of oleic acid with artificial fatty acids—and all that we did is lock in this chain bend angle,\" says Logan Tenney, a postdoctoral scholar research associate in chemistry and co-lead author of the paper. \"But it was a big challenge to develop assays with high enough sensitivity to detect biophysical changes in cellular membranes and be able to quantify the lipoprotective effects.\""
+   ],
+   "lede": "Researchers in Johannes Morstein's lab synthesized lipids to elucidate the role of healthy fats in reducing cellular stress.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Lab study"
+  },
+  {
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "source": "MIT",
+   "desk": "news",
+   "published": "2026-12-09T16:25:00+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Research",
+    "Algorithms",
+    "Machine learning",
+    "Artificial intelligence",
+    "Depression",
+    "Mental health",
+    "Disease",
+    "Health care"
+   ],
+   "description": "A new AI model can detect antidepressant use from a single night of breathing data. It could potentially enable passive at-home monitoring to flag missed medication before symptoms return.",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Taking a pill each day sounds simple. For someone living with depression, it can be anything but. The illness can drain motivation, disrupt memory, and make everyday routines difficult — including the routine intended to help them recover.",
+    "Roughly half of people with major depression are no longer taking their medication as prescribed within six months of starting. Some struggle with side effects; others feel better and question whether treatment is still necessary. Stopping prematurely can increase the risk of relapse, and a severe return of depression can bring debilitating symptoms and even suicidal thoughts. Yet recognizing a lapse often depends on patients remembering and reporting the very routine they are struggling to maintain.",
+    "Now researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) have developed an AI model that could help close that gap. In an open-access paper published Dec. 1 in Nature Biomedical Engineering, they report that their system can detect signs of antidepressant use from breathing during sleep, which could help clinicians recognize changes in treatment without adding another task to a patient’s day. Breathing is recorded by a contactless sensor that sits in the bedroom, using wireless signals to monitor breathing during sleep. The patient doesn't have to log anything, open an app, or remember to do anything at all.",
+    "The new approach builds on a well-known observation: Antidepressants change how people sleep, including their patterns of brain activity and when they enter rapid eye movement (REM), the dream-heavy stage of sleep. Those changes are usually measured with EEG, which records brain activity through electrodes on the scalp — impractical to wear at home night after night. So the team trained its model to do something more ambitious: reconstruct patterns of brain activity from breathing alone.",
+    "During training, the model was given breathing and EEG recordings collected at the same time, and it learned to predict brain activity from breathing. The researchers then trained a second component to use what the model had learned to detect antidepressant use. Once trained, the model needs nothing but breathing, which the contactless sensor captures by tracking the subtle rise and fall of a person's chest using radio waves.",
+    "The researchers then put the model to the test, examining whether breathing alone could reveal changes in antidepressant use. In the team's in-home dataset, where some participants were monitored nightly for a year or more, the model tracked real changes in treatment over time.",
+    "“We ran the model on every single night and could see a very clear trend,” says Ali Mirzazadeh, MIT PhD student in electrical engineering and computer science, CSAIL affiliate, and lead author on the project. “Someone starting an antidepressant went from low to high model score. Someone stopping showed a gradual taper. Someone who wasn't taking their medication consistently rose and fell. For one participant with detailed dosing records, about four consecutive nights of data were enough to reliably detect a change in dose.”"
+   ],
+   "lede": "A new AI model can detect antidepressant use from a single night of breathing data. It could potentially enable passive at-home monitoring to flag missed medication before symptoms return.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
+   "title": "How a soil microbe defends itself in a toxin-filled environment",
+   "source": "MIT",
+   "desk": "news",
+   "published": "2026-12-09T16:00:00+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Bacteria",
+    "Microbes",
+    "Plants",
+    "Antibiotics",
+    "Evolution",
+    "Ecology",
+    "Proteins",
+    "Disease"
+   ],
+   "description": "MIT researchers discovered a molecular pump used by a root microbe that makes it resistant to a common antimicrobial compound made by plants. The findings add to scientists’ understanding of not only plant but also human microbiomes and even our immune response to certain pathogens.",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-RootAntibiotics-01-press.jpg?itok=Zv3Bn9jJ",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a Creative Commons Attribution Non-Commercial No Derivatives license. You may not alter the images provided, other than to crop them to size. A credit line must be used when reproducing images; if one is not provided below, credit the images to \"MIT.\"",
+    "The same evolutionary processes occurring in our gut microbiome are also raging at the plant root, where soil microbes try to adapt to and survive an onslaught of molecules being produced by other bacteria and plants.",
+    "But exactly how bacteria defend against toxins and coexist with the organisms producing them is an ongoing question. The answer holds lessons for understanding not only plant but also human microbiomes and even our immune response to certain pathogens.",
+    "Now MIT researchers have discovered a molecular pump used by a root microbe that makes it resistant to a common antimicrobial compound made by plants. In a paper published in the journal Current Biology, the researchers showed the pump increases the microbe’s ability to colonize antibiotic-producing plants.",
+    "Such pumps, which are proteins that expel toxins from the cell, are commonly found in antibiotic-resistant bacteria that infect humans, but unlike those proteins, this pump system showed an unusual ability to recognize small differences in the same family of molecules and to selectively protect against specific ones.",
+    "“The big surprise was how specific this system was,” says first author and MIT postdoc David Giacalone. “It didn’t even respond to synthetic versions of the same toxic compound. Through a series of experiments, we also show that this occurs in the environment. We started with isolates in the lab and then translated our findings to bacteria found in nature. We discovered that this pump system helps microbes colonize the roots of plants by protecting against a very specific form of a toxin.”",
+    "Joining Giacalone on the paper are MIT postdoc Paula Cárdenas-Hernández, MIT undergraduate researcher Vanessa An, and senior author Darcy McRose, an assistant professor in MIT’s Department of Civil and Environmental Engineering.",
+    "Each plant is home to billions of microbes that grow in the soil around the plant root in an area known as the rhizosphere. Those microbes and the plant are constantly producing molecules that can be toxic to their neighbors. Recently, scientists have started to shed light on how microbes develop defense systems to protect themselves from certain toxins. The microbial community in every gram of soil is thus the result of constant microbial battles, which researchers are just beginning to understand.",
+    "“We understand that plants can make certain compounds, and those compounds influence the growth of different groups of microbes,” McRose says. “That was seen in a lot of plant systems, but the molecular mechanisms microbes use to respond were rarely known.”",
+    "To shed light on that behavior, the researchers looked at a soil microbe named Pseudomonas synxantha, which has been found on a variety of plant species and is known to offer benefits to plants including protection from certain diseases. Specifically, the researchers analyzed Pseudomonas synxantha’s response to coumarins, a type of antimicrobial metabolite made by most non-grass plants."
+   ],
+   "lede": "MIT researchers discovered a molecular pump used by a root microbe that makes it resistant to a common antimicrobial compound made by plants.",
+   "tags": [
+    "environment"
+   ]
+  },
+  {
+   "url": "https://news.yale.edu/2026/12/09/goodnight-moon-lunar-gravity-may-be-affecting-your-sleep",
+   "title": "Goodnight moon: Lunar gravity may be affecting your sleep",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-12-09T13:00:00+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "description": "A new Yale study suggests that sleep timing in humans and other primates is affected by the moon. This connection is not linked to moonlight, as long as been suspected, but by lunar gravity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://news.yale.edu/sites/default/files/styles/opengraph_image/public/2026-12/YN-NASA-art002e009287~large.jpg?h=03155992&itok=xMSzvvmq",
+   "paragraphs": [
+    "Subtle gravitational forces exerted by the moon and sun affect people’s sleep patterns, according to a new study coauthored by Yale anthropologist Eduardo Fernandez-Duque.",
+    "Scientists have long debated lunar influence on human sleep cycles; a common assumption was that the primary environmental cue synchronizing lunar cycles with sleep timing in humans and non-human primates was moonlight. The new findings indicate that lunar gravity is the more important factor.",
+    "The moon’s influence on human sleep has long been debated, with moonlight assumed as the primary synchronizing cue. A new study shows that sleep timing in humans and non-human primates is instead synchronized with the gravitational forces exerted by the Moon and Sun.",
+    "While sleeping, animals temporarily suspend behaviors that are essential for survival and reproduction. Consequently, animals have evolved to optimize the timing of sleep by synchronizing it with predictable environmental cycles, such as the phases of the moon.",
+    "For the study, the researchers collected sleep data from human populations in urban and rural areas as well as from a group of captive titi monkeys. They found that the onset of sleep was consistently delayed around periods of peak gravitational deviation during the lunar cycle, independent of exposure to light. The effect was stronger in urban areas, where artificial outdoor lighting often affects nighttime darkness, suggesting that gravity may become the dominant lunar cue when moonlight is absent.",
+    "“Our findings suggest that subtle astrophysical cycles shape human biology,” said Fernandez Duque, a professor of anthropology in Yale’s Faculty of Arts and Sciences. “This has potential implications for our circadian rhythms, sleep health, and the evolutionary history of biological timing in primates.”",
+    "The study was published in the journal Proceedings of the National Academy of Sciences. Guadalupe Rodríguez Ferrante, a postdoctoral scholar at the University of Washington, is the lead author. David B. Wood, who recently earned a Ph.D. in anthropology at Yale’s Graduate School of Arts and Sciences, contributed expertise on titi monkeys.",
+    "Our findings suggest that subtle astrophysical cycles shape human biology. This has potential implications for our circadian rhythms, sleep health, and the evolutionary history of biological timing in primates.",
+    "While sleeping, animals temporarily suspend behaviors that are essential for survival and reproduction. Consequently, species have evolved to optimize the timing of sleep by synchronizing it with predictable environmental cycles, such as the phases of the moon, the researchers explained.",
+    "Moonlight has long been considered a leading candidate as the primary synchronizing cue. However, it is not always reliably visible in light-polluted urban environments. And prior research has shown that humans experience delayed and shorter sleep cycles around both the full and new moons, when moonlight levels are at their highest and lowest, respectively, the researchers noted."
+   ],
+   "lede": "A new Yale study suggests that sleep timing in humans and other primates is affected by the moon. This connection is not linked to moonlight, as long as been suspected, but by lunar gravity.",
+   "tags": [
+    "sleep"
+   ],
+   "evidence": "Animal study"
+  },
   {
    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
    "title": "Designing deep-learning models that require less memory and power when deployed",
@@ -307,6 +464,27 @@
    "lede": "Researchers at UC Berkeley’s College of Environmental Design are harnessing computer vision, neural networks, and computational design for energy resilience, accessibility, and climate adaptation.",
    "tags": [
     "brain"
+   ]
+  },
+  {
+   "url": "https://news.umich.edu/from-tool-to-teammate-human-ai-collaboration-boosts-performance-and-innovation-study-finds/",
+   "title": "From tool to teammate: Human-AI collaboration boosts performance and innovation, study finds",
+   "source": "University of Michigan",
+   "desk": "news",
+   "published": "2026-12-07T14:39:03+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Business & Economy",
+    "News Releases",
+    "Science & Technology",
+    "Artificial Intelligence",
+    "businesses"
+   ],
+   "description": "When co-workers collaborate, there are clear benefits: Performance increases, expertise is shared across disparate disciplines and job satisfaction goes up.",
+   "ftries": 1,
+   "lede": "When co-workers collaborate, there are clear benefits: Performance increases, expertise is shared across disparate disciplines and job satisfaction goes up.",
+   "tags": [
+    "money_ai"
    ]
   },
   {
@@ -583,6 +761,28 @@
    ]
   },
   {
+   "url": "https://news.umich.edu/caffeine-comeback-teens-turn-again-to-energy-drinks/",
+   "title": "Caffeine comeback: Teens turn again to energy drinks",
+   "source": "University of Michigan",
+   "desk": "news",
+   "published": "2026-12-03T15:45:44+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Education & Society",
+    "Health",
+    "News Releases",
+    "anxiety",
+    "health",
+    "teens"
+   ],
+   "description": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
+   "ftries": 1,
+   "lede": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2V3d01wMEs4WmFiSTRkdVBTX3huREZEM3I5b2ZuNHpaMFlHbzR2dkVqZkVqN1liQ3NWR3Ftd0czWXdBTlllVWJ5UHBhdmp0SWtucF9veXVwRl8xUWtocXRKSUdSck1KSmFNZG1qekQwckUxck1wSGJQRmFiV3RNeVV4dnZNeVRyU2lmdU5tY3p6ME43OVRncklIRQ?oc=5",
    "title": "Ethical Considerations In Marketing & Regulation of Dietary Supplements",
    "source": "Columbia",
@@ -787,6 +987,29 @@
    "evidence": "Human study"
   },
   {
+   "url": "https://news.umich.edu/driving-a-more-equitable-transition-to-evs/",
+   "title": "Driving a more equitable transition to EVs",
+   "source": "University of Michigan",
+   "desk": "news",
+   "published": "2026-12-02T16:06:10+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Education & Society",
+    "Environment",
+    "News Releases",
+    "electric vehicles",
+    "environment",
+    "environmental justice",
+    "equity"
+   ],
+   "description": "Research led by the University of Michigan is amplifying voices of community leaders, automotive workers and public health advocates to help make the next step in evolving our transportation system without repeating past harms.",
+   "ftries": 1,
+   "lede": "Research led by the University of Michigan is amplifying voices of community leaders, automotive workers and public health advocates to help make the next step in evolving our transportation system without repeating past harms.",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3I3SGhPUHp5QVBkd1p0dW1vcnMxaXNIQ0RXd1JDSjdpdjl0dUVVQTFmNWxjb0tHVTlVdHdLbzFsOWp6WDVFVHJ3emdKdW9lTTE1UUpKSnlyT3NjaDBCNHlSdXNqRHZTMnpZaFhsSjA1cDQ1dG9ybzRPZlJzbTh2c3c3QzlYQ25N?oc=5",
    "title": "UCL trial prompts rollout of new NHS cancer test",
    "source": "University College London",
@@ -827,6 +1050,30 @@
    "tags": [
     "longevity"
    ]
+  },
+  {
+   "url": "https://news.umich.edu/how-warming-temperatures-impact-immune-systemsincluding-ours/",
+   "title": "How warming temperatures impact immune systems—including ours",
+   "source": "University of Michigan",
+   "desk": "news",
+   "published": "2026-12-01T19:21:19+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Environment",
+    "Health",
+    "News Releases",
+    "Videos",
+    "anthropology",
+    "climate change",
+    "immune"
+   ],
+   "description": "Climate change may expose humans and other organisms to temperatures hotter than their immune systems evolved to tolerate, causing people to experience increased risk of inflammatory and infectious diseases.",
+   "ftries": 1,
+   "lede": "Climate change may expose humans and other organisms to temperatures hotter than their immune systems evolved to tolerate, causing people to experience increased risk of inflammatory and infectious diseases.",
+   "tags": [
+    "longevity"
+   ],
+   "evidence": "Human study"
   },
   {
    "url": "https://www.ucsf.edu/news/2026/12/433021/teens-autism-might-be-more-risk-problematic-video-gaming",
@@ -1129,6 +1376,27 @@
    "fetched": true,
    "tags": [
     "longevity"
+   ]
+  },
+  {
+   "url": "https://news.umich.edu/engage-ai-summaries-of-annual-reports-boost-investors-interest-and-participation-study-finds/",
+   "title": "Engage! AI summaries of annual reports boost investors’ interest and participation, study finds",
+   "source": "University of Michigan",
+   "desk": "news",
+   "published": "2026-11-30T14:31:34+00:00",
+   "seen": "2026-12-10T04:14:42+00:00",
+   "cats": [
+    "Business & Economy",
+    "Education & Society",
+    "News Releases",
+    "Artificial Intelligence",
+    "communication"
+   ],
+   "description": "Can providing a summary of a long annual report make investors engage more deeply with the content—not simply skim a shorter version?",
+   "ftries": 1,
+   "lede": "Can providing a summary of a long annual report make investors engage more deeply with the content—not simply skim a shorter version?",
+   "tags": [
+    "money_ai"
    ]
   },
   {
@@ -3804,6 +4072,7 @@
   "https://jackson.yale.edu/news/catalyzing-changemaking-new-haven-nonprofit-collaborates-yales-social-innovation-initiative",
   "https://jackson.yale.edu/news/yale-research-cooperation-bosnia-and-herzegovina-travels-united-nations-sarajevo-and-tuzla",
   "https://journalism.berkeley.edu/media-literacy-seminar-bolden/",
+  "https://ls.berkeley.edu/news/could-landmark-supreme-court-case-end-assault-weapons-bans-california-and-other-states",
   "https://medicine.yale.edu/childstudy/news-article/fathers-for-change-strengthens-families/",
   "https://medicine.yale.edu/childstudy/news-article/intellectual-disability-legal-question/",
   "https://medicine.yale.edu/internal-medicine/news-article/faculty-inclusion-work-in-academic-medicine/",
@@ -3815,6 +4084,8 @@
   "https://news.berkeley.edu/2026/12/02/this-groundbreaking-satellite-aims-to-map-the-entire-uv-sky-berkeley-scientists-are-building-it/",
   "https://news.berkeley.edu/2026/12/03/at-a-time-of-historic-risk-uc-berkeleys-edley-center-is-backstopping-democracy/",
   "https://news.berkeley.edu/2026/12/07/how-do-earthquakes-affect-bart-uc-berkeley-researchers-shook-a-rail-car-to-see/",
+  "https://news.berkeley.edu/2026/12/09/a-new-history-of-civil-war-cotton-smuggling-finds-parallels-to-today/",
+  "https://news.berkeley.edu/2026/12/09/the-time-is-ripe-for-a-new-type-of-gravitational-wave-detector-space-based-atomic-clocks/",
   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdW9OZkdGNjFvRzU0OEVYUEdYSGFMSm1QVmhrRDVCSnNPRE5FNlA2YmFtZk5ITjdCamlsWERwVWpKeVQ4QVlIeGUwNU1WTkU5WkJHWVhfTVlIQkJZSXQxNHRER3RqSS1XZGpIanZpdFVXMUgzMGNTUjl2ODk1NmZMNWJrRkRuMTNWVGhpRnlCOFhxQy1JU0VnT1ktdFZVai1JWGl0bHZKdEM3Zjk3Vy1JcEppLVk4NVBCRTViUGpnQk9HTVEtTURGbUtsbmJ4NXJyei16ZGJndDlidTdkWXd4ellWTUNta2ZsTk8zZkdvRkFzTW9jTktWNw?oc=5",
   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcVNySC1vanZQZGEwaVNXdjF3NExWVEdudXhfYmpSUEZIUmhvbU9ZaHg4UjVYdGxhZW56enBZdnBnclgyZFhhQ3IxR2szanNlV0ZmTTFIR2hKUzFkX3RVQlg1RTFJcEFrNHpYLWpSekFnU2ZaT1BnT283RDA1ZVp3UHdYLVp4dFhsNGpaZk9rU0VQNHVnQ3pPM2dOZDJoMTVTZzRrZURKejc5bDhLNERRV1JtNFRLYXEwcTBtMDI2bVZfU1phM2pydjhxTWFKUk9wTHFwa3JJTFJiM283ZEhtVVgwRWlrM3dXV0dkOFhHWUt5WDgxSkt1eE1R?oc=5",
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNelM1NUVnWmR4WERMZm5vU2wwdTJvUXVhTFl3VTNOc0E2c1Q1aWFYVWotSU5ud3VXTjlhakxaZ0xYNHNET0ljZXg2dGJycm4tbDAxbUFJMlVLTGt3R3Jud0JKR3lZS3E0ZVBaQUp2REJaRHJER3BsVGRHMmNYMGpIUG9OZWJxdjAtOXBqdGs2VGxHNFFaemNlbExDd3VuVXllRTRfdXBfSi01WGNqS2tuVXB3dVloSzZROG82R3BCMzk0OVFGRzRMOTJWanJucFEw?oc=5",
@@ -3897,6 +4168,7 @@
   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc0E3VWtTY1M0emVxVWFZckJVU3pRelFHeExETTBELW5xOHM4YTh2NHVMdWdlcHNhdmhOUG15ZkZhNmRWVzFJTjhibUhIdzhjTi1GNFl3alVMNENRN2ZJQ2NGRzdQMl80OTdZZFRmVVExT0FwSncxNmZZdnBhNVhKUHFzMFlhTi1yU191VUhsTy1iTWoydGN5VjhtZDhkenZSWm9pc3U4THc1cmVSSTJrRW13a1FzbTFfdm4zLUZpUm9DRVcwTDRtb3hkc2xEOEIzdDdTN3Z4U3JCaGJ1WFpSR19takswNVNnVVV3UXJXYmg?oc=5",
   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT0FKUTNpRERrOERxRk01ZFRQNGtOQXpfdTRFUEFzQ09lYjZ5Ti1wbDRSMlNYZjYtaExlOUVvcWhUWTF4VlNQQnloQ2FlRU5la1FzQjVTV3RFZklqRVkzOU8tLWlDdTlsUl9RNEkxVll3S3MyejFsM0ViUWNpemtZb2JyVG0ydnpiUGFxV3daRXk4R0hucFZOZk5QeGdMc2hiOUhkMzdHUWFIVU5PQ2tqT3FrbUNwaW5CUjY0cHpkSERuRkhNeWtRM1k1Q0E4RDg1VkRCYnMyZVFLbWZ3MlpDd0VNOVp0MWdZYjV1dm0yRG4?oc=5",
   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHJ4TUdCWDlQY1p4Z2Y1clFYaTZsSzhDNENNa295OFRVWGJJS0tQSEhHb05hX1RYMGtkQnBwbW9tcmwzY1lvZ3hham5jV3B6UTdqZUFWb1lyaDNrSlFNbWFITHhYRkh4ZC1XWG5fOFJXaEY2b0JyQjBnNXQ0a3B1WVNUTV9nY24yVl80eXlrRUU4cmU2c0QtZUhlWkU5cTlYTUlRNGN3d1pUMjRTeU1GbzFERE5RZUgtU05PSm01eTBhMlFsZmJOU1hjSXQ4cEVlZEp0VzlIQXBBRW5RaEdMaXR0NllqVTBBU05kbHFvM1FqQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcWpobXdQZXRCZzROdEhoN2ZheFBvQkYyZTlqQ09vWVRqa3NDalRyR0dtZ2VMUUg3V2xfZ2pHNTM3YVEyaU1FdWdPdm1yamRXN0pYTnUwM3VTQjlKZUNENl9BbXQ3Tm42Mk10cmdXdTFqNEtQY3QydFV3c2h5czVPWmotWWM3VHBWUldwQkNydXV4b2cxUXhUWHFfdXJ4M2JtYnliYlFPUDFIUUEzSnRlQU9fTmJVZXNmdlBjRXNpTW95UnhOREF6ZWpSVS1LWjJkOFdtVUZqWlducUJlbk1tWnQ5R0J5TXN0eGhpSGZzdXNTdw?oc=5",
   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQWVHSTU0cWJBZ1BlVTBtcnJjeWUyQzBiTnd0WUo3aU5RVWh4bVRQTlU2bHA1TVNVUjZ4cXhJdmlxNTI3SzY0R18wbjhhNDF0aFU2dXZ3bFZMcGlJMEZZVGd0YVdCREoyWl8wQWJlSnlxLVdUT2dpQVk0SUVBRGVURFp4MnJTUUFDN045YU5ndHBPQXpvXy1wRWlvSUJNRGRuNUFNUTY3SmEtcS12eHJGUnVNR2JqbnMzc1JiTFJnYUZCVXVNb2pCMTJCSXN4ZVVmeFV1LWxIVzYwdlhXemhMVE9walQ0dnJtdzNINU5vdmh6dw?oc=5",
   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbXZSU0FOYlpLbXV2Yi1QVW8ySWZwS0xST0RBa210QW1kWmdZSFZSem1TbHI5UVg2bmNTT295S1pvTjZpN01WWm9iQ3JqaUEwTXowck9xbjYzd25YSGxmTzdZZG04T3ktX0xfVjRhdWxEMzM4eXoweDRseGcyS0pfZ3k1SzdXTEZRMnFtU3pwUm9IZ0k4UEZUWHV0dHpIWEp2eS1wZzdrWUExQW1SUGQ3TU9lcExXQ2x0ZWgycV9JbEN6N0c1TVJzZUk3SktwOUw3azIxSklKemx5cVpPaFZUMmVzLURBdndXakNRbFhfblEzZw?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa1JPLWhBVlQwblpoM0ljSWJJRUdhVXdFM3hLZEhtRHZiMkx1ZnFmVUxwWm5uQU42cHI1bC1qbEJ5QUctZ3d5U21TLXdNM1dvOWFKM280dlBINlFmU0c4SXI1VkpaenphUWhzM25RMWFEalR1RVZ5OE5rX3dGdTBzdVVnRFh4bVd6Tkd2Z3EyV2Vqa2dEY2pnWC1LYTI1N0UtcUVoYzViRXVITHVTdnl1Wm1LLVJjdk5zQW1iR25tVjZpT3kzYkxWaERxaVVWWHlLemUwd1NOQnpiVENxX3N2ZUtYaEtmRC02WEhrZllIb01RSEk?oc=5",
@@ -3907,6 +4179,7 @@
   "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMXVNdWE4UXZCMVhsTHlqOTNIR0d2dXFHczdVdENwd1FyZXRWenJFQzZqdkExNjRRX1hTdFIyT2NqUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lekRjNGdBSE1CbE10N2FlR2RDXzVjd2F0THFUc0hTWVJhU0NqMVZ6bHp5U3psQzl2dzdLaGxYYXBER3h6N1o4?oc=5",
   "https://news.google.com/rss/articles/CBMiREFVX3lxTFBma1BneFJKcUJOb1ZSU2RtcF9hazB0YW11aE96ZU9XWVFKNEhlSzFheUhhRDh6UFNoY0hROVNUZkxIb3M2?oc=5",
+  "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aYWcyRWhuZWZ4bUVWa01ENjBFMWVDVWpGUUp5LVlhSWc5WUlveXBrNVN3ZTZRU1M1X2lwMUl6TTl6VUh0SFE?oc=5",
   "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rZlRMbHF6dnh3TnlOS094ajRlN1Bpajl2TlV0eEhyWHN1anNZSTRRRXU5MjZITDRnU2VndUJlUVRsMGl4czRYUEZ3?oc=5",
   "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nb0FnSDdVbFI0em0wS3I2UUlwZHpxdU5aeEhpdVVsLUJFeHc2WElwMGpTb0laaFVaXzdCX09JR3ZBb3NEQ0NQc1VUTWc?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FMld0dUc3UDE3MzBxOUl0S2lNTjkxMjBTWWpyUWd3al8wNkozNnU3OHRKa2VnRDBXRS04cFNYY1Y0aGlYVUcxR2E0NElZUQ?oc=5",
@@ -4073,6 +4346,7 @@
   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQ1pxTTlvNGdHMmNzYlFwTmhIV1lybkQ0YnFRZEV5SUNsRkxfX1QzUWs4OWNsYkI4ZDdKb1JfN0daekphOHlkbGJmejBLR3EwWXdyMng5V0R4V0o0Ymd5SEY4WVJhdy1WMUp4Uw?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcU51dk5IbXlSdTdiZ0pBUDk1by14QmpxLTROVl9FOWYwN2VSMFVvNHdzRWJtVm9FQ0tIREY3SXh2bUh5Mzd6TGNQbHdaSTJ2Rjhadm44MU5xbzNrd2thSDlkcjRrejhnM255M0xR?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sa3l3RmFZMHZlZFZWMWJ6a1pTUWxEbGZvLWNkcVB5dHkzcVlDZXpQWmw1MVhpNkZwa0hwOHViMmhjZEw1NzFWc3h5WVhjZkFDT1ZzbGlHeW1xbzNHSVhBNUZYbzZuTHlfTUg4dDhB?oc=5",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wRXRSSkZDM2JZejhPbGdWbFItQl9reEo5U2ljQ2tPRWw2RUJHSEk5eG5hMkR5U0paVTM1eWZ3R1ktUllNbGhPNjZYUXhiUEE5REh2cWJHVDBIOU81REViaVlEV2pHUU4wcGxRNTh3?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rTnBCY3JvQktjRGQ3RU9TX1R0Y3JFQ2tVMm1kYmZ6SXZXaFloWlA4OU1kNGdxcDFjQVg1bENpbjFFb01nSVY2RnZNTkIyc0ZkQXlST0FpYnhHeE5rUmg5UTRQdGprYURxS3JDSDB3?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOOFRUSjR5ektIUkwzS21zLTBVNGRfdVAycTV0Umd4WDBQMVdadDZhYkpYVmd5a3NOR1VMUk9DSGl0U2E1MVd3QzB2Y1hhTWxDU2U4c09rX3VzQ3FscDNkZV8za0swc0w1MTRINjZR?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaZzFibkEzREtaTHJTNXE5bDVNWW10Y3VNdTc0Y3RxN3dHR3JiYTB4aFA5dVlETzNELUJoLTY4cXhZXy0wYm03VXNZeDRrM0J4LVVBaXpjb3EyZGJEVHZHekUyNkJpSldhdDdpTVdR?oc=5",
@@ -4170,6 +4444,7 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjFYdnE2Z0FlaTZOTURvVUM2a2NDYjlpTk9wTWF6VDV0TFNPVlpoa3JvdWNnNVhkYnptblV4LXMxRGc0UXdUTG4yMnRBdDRlWmVLM3dzU3ZkTU5FUkpNTUNFTlNrYWx3dlRseXNlc296V3B5TjBNYXVZb0FVUHlrUkxn?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0w1M09reVJmeFBmV2FQdG85UG90MmIyMXI2WmZBU3ZmYTZqVFZ4aGFJSDdXNnNvWk9nZW5RNmNjbk9nQmRvcG1yZXA5azJ4THMxR2g2VkhqdElQZXctbFB1VFVHcVVfQ3k3S25HV2pIOUt2SEhhdVgzOVdHaVZBdHh3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTm9TTzJvR2VEeTY0RmtwTV9kQUdmbE9BQm9BdG5pLXMwSFU3TjFCYlFFbDVxTU0zM0xrMTQ5cnhrVHFiZnBLWFpLVHllOVdsRHhzWEFwWkxFbTltU052S0hiYlVaMkVGdmY5UFlBbUlzRnZEQ3RLR0FhYnl1Mk5VMnVB?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnEwRjVDaGM2UVJ2NTJOSWdMelAtSUNvbjB5WndKMTRxUlNDektKUC1OTjRXNjgxTjFEaUlKT09LY3Y1anhoMk96aktnenlWM2ptYkxQSkNSWkFhVlh0V3hpTDhhTW9jRFdZTUlRajZzUnItQTdwZHIycFRXbXJSR0h3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmtfN1AwcmtBVG9qOXJidG02WElNbE9IaFJMMHR0c29LbGV5RDRUa3ZnTF9ndmRDek9MbWhZZGdaUFpjWWNTeHV4dURHcTJYclNqbnBjNl8zYWY2QzRTRlVwTTRXak9FYWtxLTNCNUozVXFiWm8tRzNJTGZhWmNVZjZ3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaXRfSlRUSVRmSHgzaHNFTFJFWWlZSmRyNmpOb0tmYld6aGNJM2NONnd3cHQzRTlxNl9KS011WmVReDhrUVR4U3pvS0h0MXR4bTFhUUgxcmxwc200enBBM3M5dEJDTldkY3JsUmRTaUZ3U09iQWxNQTNuaDA2Mmwwd1JR?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHpvQ092RWcyQ3VtTHlqWkZaZVdUemQ3RFc2ZnNPeDhtN3lVUGZZa3ZJbmtUcmJCUmd3X0JrVGtqWXRTbmdOak5TSnBjcW43Nzd0cGtyODFHYVVyS3BVckptbDVDVG9vdXZWalpkVnk2SXBXV05Jal9QNlRpWl9VZ3Z3?oc=5",
@@ -4233,6 +4508,7 @@
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNanBEdDk5SnFmUGtJRmM1N0FBcUpZN24tYVZmSFpLUzhtZzRlU252LWRaQU90ZGE4TXpJc3VrUkM4ZmVqVEJHWFVEVzVxSWVGTXhFcHBrY180ZjhsT05xSjFKU1E1bTQ5Q1BkdGhVOHUxQ0FxSE9YaVdlY0cyTzY3TW54RGNHNTFYSnc?oc=5",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmVlRzgzZTJtZThGN3NOS2hRTWJqTmJvZ0ZLT2g3TGkwazRmNFIwb2JFWWY4MC04NGF2bG1yUWNiRms0N2E2eW9FMFhVdy1ObXZ2blNjMFp6T0ZEaXIxdURkOGVtYUpod2V4UU1MRktpMGkxdWR3c1ZtVnJ1N3JVOEk0MEoyVEhET1E?oc=5",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR21BUVFZSUVTU0RDazctUlZGM0JNa3FRSzdtS0trNC1JRFpub3M1QjdiSlctOU1iWWpreFV6bDdjNzVpTTNBcnVFSDMwekpSd2dQdlRYcXZTZmw1T09NWjlaV3JfWVRpNXhGSndud1RPeklabVMtQjhNQjJ6NVB4b29qRVNRZWQ5VVE?oc=5",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeU1lMjZCYzhnNWlYU3NWUzBLaEx1VHd4Q05FTmFGUzh6TV9RZ016WkpyRWV4N0gyMGhFeENZX2hRMUc2OEE2VFdZYThiMHZPdTI2aGxCVnBzeTdBMWZTdG5EZ0gyVERLZkx4cTZqRmpMcFgyQkM5M3NsUzQwaU5nMExlbkNiWGUydEE?oc=5",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1JUd0FuUVUyZlUzMzRoY1VaUl9KdThxOGhHUjNzaEJBLW5yTnk0aUFfb0dFcnF2bG1UenBTSVlXLURGVDAzQXV2SkpkcnQ2TGFyMFhENmh3Y1o1UXU0SWpNSDJISzFGSlJSQXFsUHNhTVFiaUxQZG9OV2luODl2Q2w3akFxXy05eHc?oc=5",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3UzZWU1Y2w0TGVwZlkxN2ZSSDVlY1J6RWpMSzVRa294TVJkc1FuOXBtb0ZWcllGaGNtc0dZVDBiXzBTYndlSUVONEIxU2IxR3RpYnFILThyZDlSUWxNb2xXZDFib0Nxcy1zSENrZjFnUEdwSXZlWFRJeC04ZU1oWDJSa2NhZkFCc1E?oc=5",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVBpV3haTTRUT282ZENlWXJudDZhTGExaENzUlo3YlRpTy04T1FwSmZ2ck9ZQVlPaGtaWXd6NTdMVXN6QWtDUW0zZGstbWxzbEJOampPOHFMSzFLRktzWElOdzgxY3dvb1RQMHNtTXFtNFFPS1AtWEZFTDFuNE44TWtfMnZIZGtzT1E?oc=5",
@@ -4259,6 +4535,7 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXJ6LTZGRS1LZ0xoQW44RXlXRlloTkFFY1A2WGJ0bjB5Z1VWd2wtQnlTbE52MDNpTlJZMjhPVTRMVjI0azlTQTYxTDVqS3FONkxOMUxUWWg4S0pWa2ZPREN3Y0N1bzF4VlloeEhNQmdZbEFOUC1SMERROVhfWmhyWGxkXzZPWHptSUcyTQ?oc=5",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLU9zcG5EeS1kN1c1Z3dyS2xjX2FKQ3BqSmVUbWluQ2FqbXg5d21ORGxYT3NSbzNoanlWV2tnRGpJdzlRb1RTeEFEOGM1SFd6RXB3cm41aG52M09haWE5NGthU2xmX2ozZGJxV2pUVl9jeDdIZ0tyakMwT0ZMdV9LOGNsVXFWRUYtTlRTWg?oc=5",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVQ2N0gyalh0RFY5bmVGR0hEbVhsSkxQZUZ4RGVfR3h1TDZRZEdnbktlVmNXc3dJYmxvTVUwR1FHc0hRNUYtYzZOZU1rTzdBbFFWRTZUb1BZQnR2dWNadGJRRkdlV1VfV29Sd2gwUkw1bG5FYTVtSEZha1o3cUlYV3ExU0t5cnJYTG9hbA?oc=5",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmFCcXFnRjRSdjBWM19RNHNXM0QwVzRXWUhsQlctUlpLeVNVQXRoMUlOeE90eXFjVlJObFVfME9KTGhHZFNqLWY2RnBKOGVPeDVZQzlKWDdzdTJmazdPaDQwNGlBZ2ZiUGN2ejBZMVRiVXdtMVE1dUxjWGhqbEp2Vy01TVE2R20tVF9MVg?oc=5",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3BuS1JKM2lHMGprWTY3XzZxbkZ3ZUt1RG55a05ySmg1RzFqR1FsTkJxVWItbFJ3U213QUdqbGJObUJ2Zk5NbTllNmUxc1NheXZWNUhvemhkclBERURrOHlsaTV1NFlSS0w5OVZFZ0N3VTFKNFNGWlN5dC1keU9hTzhrY3NpS01nZm1mYg?oc=5",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnFYeFEtOHlIdHJ5d25hWmhFYWhTRDhjMWd6NGV4UmVSeXdTb2xPaTVCNlhZRUhBSXZBblVtdFhRNXZXSll0LW5LOWhNV2ZNbktDYnJacW0yS1pJUjdGYmNFMEhMUTVxTWlfNHNVSzhhcjdhSHFUd3d1d2hVeWUydGpfakZQaTZKd21vUg?oc=5",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ253YlROSWJfZDRkUWh1dFNCM0hLSTlsN2dxRUZJMDRBeWpDSVA5WGp1SkgwemFoeWhhZDBqVHpJaVM4czg4c19QdkkxTUZsZzJFWlNCNDJ2V1RGYWV4d0czem1UcEJ6c0xkVHZacVlzZ2dkZFJtWnNPTTN3bThoQ1ZJRHFXX0xPTnhtYnRB?oc=5",
@@ -4374,7 +4651,9 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSldlWi1BSGJPaVVIaEhKNzlDSHRBeTNOd0l4dktYR2pMNkRoN1VTRXhCOUFfSnFIWmttZjZHeWw1bFVEMkFxandKZjZhaFNaZEpxUnF3amFLRzJJNU1EUzY2TG5ZR2NVbWVuakQ1ZGd5YXNvUW1ELVlyakY1aVNVNDRId0pfd2pEZmM0SExSUDQ2bUtDcEZxUg?oc=5",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3FhSEpvN0M5aWxibHdYdjdjMHR4eEhHT1FKbi1wTlZVS3BsS1JmdkgyTTJJc0Rxdk1XUUtWOGFFMGhBWlo5c3BmTTJuV3NOODhXM2Z3VUFZUGx4dzRHelcwSzRkWEJQOFVGRFl3U1diZXRGZHVaQzc0T1IwRmhLQng1cFdPVHpPQVh3UFpzSHhJbDhlZm0tcA?oc=5",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUFJenB3SGZkdmF1SE5zWG9LTkJEZnBXVFI5NGUtYkE1MEJvY0toMUN0U0FjOU1nRGZiMUQ1T2V5Ujk2Nkx0SUg2U1RnWHliZ0Utb084blQyTEp6M0REY2xEQ0dCLVl2NzljVmNIV1V0alN1NWxFbUo4QlRXbDNOWURsLUF2MWlGWmNwT3FLd09FbjBxUGhRVQ?oc=5",
+  "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWmtULW1ha0s4REZoeG5iblU5d0g5aTcwZnlUOFVMcTNxRk9wNmpSRF84eHZOVENSYmU2ZjZTTHEyRWlmRTVUM0xfZ2ZKV2pJRm1ubUxjWDhkaEp0ZzRjNUlUSXJVbzBuRldleEdYN0o5cXBuLWRlc1NlcmNwMWFJWDlrbGJmRGJ4NEdPeXMxeGl5aUs1LVI2NFdZZFAzVkd4Z1I0R0tHZUEwN0J0aDQ3M1d5enFHbDFVcUFxVnVLcHUtMDZDVERBWWFMWldqWFRDa2JHcF93MnAyV3h2eVBwVzAzU0lyYzJ6b2txMFVXSXRndG1tRjlMdG1na2wtV2JEVVMtdjY4NWhOUnZFYUZZMDFuLTM0bXhp?oc=5",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaE4xcWxtaGRuOWd5dzRPNVVYUDQwWlZMOUF2X2JqMDljeFRoRE5lblJMVU5qX2t4OUJyZEVQblctenlmRlJsRF9HcjJmck9kd0hfMlhsWWxBSDlfYS1YR2tSQmI4c2VZZmxEVEdLZXNoVUhDM1ZhZG4waks5S1lJUmpieUlmQXpIT2FGemI2MDd6dGZ1Q2RiLUtn?oc=5",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0FwTmwxMEd2bC1vbkNZRVRSQlRxU0tZSzh6bnBTNzY5a21QelQzY3FBNWJfNTdhOW1Bc1RCVFBTVGNMVGJnMmtPQ2R6Q24zRG96VzFuRTNraTRoWWZHaWdGV1BxWnF3VmJ2dTZIR1hEelZzUjdSMzAtM1FoUE9DS2I3Ykd4SWo4bkg2emo4Y1VfTld2NkplN09B?oc=5",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NLZERSeTRqdmRWMmhzSkh0cHFSNHFIQUpEc2Q2NDJPS1ZyZmxfNU4wNTlxSEsyVWRCSWRDQlpEZFNzT3QtY3ZLS21td0ZfVUFHMDIycldhcDhyMDhURXNQYkxhOFc5ZDVOYTM1LTVJUnlSd09VSllteW5xU3lUaVhlWU5LR1Uwd1VxSmlDeGhqdF92djZiUFdB?oc=5",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2dzbDA0UV8zNkxQTWIxbW9OTE1wcW4xZmVLUmtITGhXUzR6WDNZclNPdVVPYWZibE85SmJDMnVSdURPSW1WbGJoRmhDM2dnMUNwVTV5RWdvQllHRHAza3VYX1dodHVQU0hhRGthWXlmQjZMTkNMVlV0VHBuYnBVSUlzb1FBZXBjQ0lMcDlyYWI4OUpXNk5CTnF3?oc=5",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUFKdFRTZlUxUTlLQVA5c2ZHa18yX3FJOUZwVmpuX3dsSEhFa1VsRjZzU3hCR0RkbDNabHVnOC1YZmRTZHRXb2hSdTdSSUx3Q3NnQW9uczhQNWdqSTRNYmdGSDhBSjRabE9DZVhNZnZUTlNtd1dkRC1LVjJhUFhodmVkcF9hMVpHNWdEUTdOenFYRlM2V090aXp3?oc=5",
@@ -4406,6 +4685,7 @@
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQWV9VdURTYVQ5allDemdpOWpWLVBRY2dQNTQ5UlUzQk9sRTcxT0psSXJ3cFl6dVdjTThXQ1YxNFF5ajY4M21sZUZhZVhfTkNZOHV6NUZyOXJCcEVJWE1nN0JkcGh2bENmN1lUN3RySmdQanFlVnJya3htX1QtMTh2SEpYcDBJWldGMEdjQTRQSnVKUGZHc0RJNWtUU3Zudw?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQakRlTWpwdlpVejRRVUlUVVJQZXl0dEprbG8xV0hlUGpJcE5OMzVJc1U3TUpQLTFJeWZCbmJncDZIdXRuQUpsZ0dGcG84d250SDA4TUUxZVhqTTM2VTBGMW5LaEdaSW5yLWc3TmVKX2N4dU1hTVFoME1HUEdlRFVOOWxqUXA1TlhEcDVKZGpYR1FXeGhFeWJQMEJydnMzZw?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2NmOGRaVGt1UU5XS2xKZEZKVmdvTHlrVzVVQXdjRXNqNWcwSWZQM3Nyc2ZxLV9tcHB5dHJLZUh2N1hfUXVJdlhSU0xNNzJBVDNITWdMMHlDTFhKbl9xYmV2ODgyMG5PcW9WR3Vpby16VjQ2VGR6RjIyXzNqakwtMXFEZ3J4eXFfdmVwZGxmdDIxWHZ1UnFJTUJGTGFMWEk?oc=5",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUw4LTdwakRmbjkyQ2twRGQ1SEJoaGpTZnZTbUR6ZlJac01hN3BjaWt3MHN3ZTB0akUyLWY0WDNoMTNleXl5Szc0YnBqMDhqQ1N4c2liRjFZVTQ2SzFGYXc2ZVNqLVRPRXdLUEw5Nl95YVJTaEZqMV9RbnZ3Wmpfa3VWQ0lMZ0VMZ0VzUWppX3hlUG05WHFTUHBoSkxMWVE?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVRhZWZQbWg4TllGbVp5OUZDd0hWeS04MHdRd2tmOVFibG9aTU5CS2hfWjV4dC1iQllRdXc4RVNtN21feC1BYkxJeEd6aERkWmtyMU9NZjk4Nzdzc2lybXVKQ3VRTWRkeWZYdmVQeGZUMlpFeUhDWW9sWkNpX0ppck4td0R3LUZYbVpPV1JWNkY1bXhMQ3ZJZHNMNkJRNkU?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDJMWl9YTlNOQ2ZnaGJzNi1jTU41U3JqQlI0bE5FdGotOWRob2hiamYtb18tMWRuejNEZ3pjWTM1LVloNk5WdHk5Ym5oZHpJemxQal9RR0tVamxfc3RLeUtldThFTDMtX2R5OE9YQjhMbGpPRC1qc0s2VmJNYlY0U0NpRUdaVkJlSHU2VGIxNlNRVmdkdWpUZnJaVmp4Y0E?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGQtQXcwb2V5YXlEa01GMVBVLUlkbTgwbUxXakJtS25DbUh0bWlsemw0NjRZTkpFQnBoU1BWRDRvZ0ZRSGJJYWU4aVljMFZSOG8zbjQ3NkM5ekltQzZCSU5hVnlaNlU0LV9KVnJfcGF2endXRTd0U0FLRnVKcHJvWFJhcTVpQzVjN2xRajNhOUxJTGg1UjlRUWZlRHNlb1k?oc=5",
@@ -4509,11 +4789,13 @@
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXAtUjdsS0N0RjgtZTlGMWUtQzhnYjl6MGFCTTZINndpN2pYX05PLUdXU0N2LW5ud3EzWjN4Y2RFbGJVd19HZWN6SU1hM3NTcnlrTkY2MzhWSzFBY3dFb0dfLWQ0NlRqbE9QMDRMcldRYnF1ZGJTU0p1QUhiRHRPSkNFb3B0QVhnZTNmdm1FYUJUY2NRMGdmMVFWdjBwcGNpdXM4eEdyY0FHVzg?oc=5",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWllEcmxlSHFGZE5fRVhwNGZCQzdwcWR0dHJiT0dab1FNdmE5cWVTX0dtX2tNeEZMRi05cHFCLVZnY3NfQ1dzNGtQLWNHS0FwTWVhTkx0czQ4UmFjck1sQkFvbDMzUVlIWTVvZjNNQmVVbUpUOVBCaHBOVG9mbWVHQ0dzX2UzdExFTEZPVTNHdkpHZ2VMZEFrdE51ZnY4NXZSODNsb1FkMW9UQk0?oc=5",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEZZYlpZaUU3NlBWQWNVOE5NRzNXc3FLbHBZZlo3THBseW9SNnUyUW9pRVN5YlJMS0d1c1otSTFPOXRteUd0R3hmWkppQnRWbldjZG1ubjU2c210MnZrMEJPM25hMHRVRnJieWlMVU5BY0V3SEFqTldSS2xhdVQyOERUVXpFZEJ6blpCZWJ3OUQ1YWxVcThIMldTbWVUSGZRbmMwZEw2alJWdVE?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVl9WNVpIbUNwbEZhU01vUm1GOUhmdlZWa3VvN0o5QVpkcGFadm9WNWQ5b1owckxzR0RyX012WUdMS0dBRXFHd3B1Vmk4dlkyTkttajFpSl9rNmFWWWRjWXNPVUJNZlh5TFRLQTZzckFtSWY1c2MwZU1rUDVMWmJiU1M0VGhTeDlYa3FOS2NpZFdRbERjRW5ycHkzRDhQMVlDYmNJM25YVmpTX2M?oc=5",
   "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQjlCOTdnNDJoaXAxUzZadWtCSlBiY3RHVEE1T0Yzek16WW54dnpjNTg5Z2JaQ2d6blU4Mzg2U25pM21kX0VEazVDMk9nM1d0TGlXcHh4NjIwSklFblVkUTlHWkRsa0N4OWZTNld4OHZpS3ZUaUxKRFlCemRQdVVsV0o3alB3dzl0bFpheUtYazMwakg5WEt6OUpYS0t3QVhaZ3lLaU1CZC0wR0lBel9CREJYdlRROE9BbmVTV0xvZXhZTmNLd08wbmU1RHhSbHZBZl92ZFpmRGZIRG9sbXNVeGYwV3Iwb0lzTFFtcVppc0kwa0tMV1RGS2ZFUDkyQmZjdUFyTVh0OHZTVkIyam9fdkc5MXZhakxRU2YwN1pzTXA2QnlRZkduNnYtRQ?oc=5",
   "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOR1E2TmdUMTBERm5BcXNycDFkZ293Uy1vTTQ4T285WG05WlRIZ0hXZXhiNE1sYkljQkFFWUdSaVN0MV9jMHMxdkF1Rk1zOXI1SzB3Y0w4cWk3TjRMU1dqdkJVc3pGS2daVVB6QXpQVWhwSnB4aE1tZ29HZTNXWm9fM2p6WkFTSDdoSUNSc004RXR2M21CQVR3b0M2SzlMQ2s3S0lfV2piNy1xcnc2cmJEbzJyQmZqa1JXLWd0RXZORHowdFhBZ0VJd3FZREZELVJZMzRIMjVxemNXa0hrd3dDT1laUDhkdkhzNU9ubmdNNWV1UE5LWjRmZWR3ZmhxMTBmUTBZdXNZaEdnT1NFZ1VrRF9IZkZic0ZBVm4xZG9PRk1mZkE5TnRRTU0yRVRZTVoyU3l0c290TFBCVkUxUGgxc01GTEU1akVTR3Y1RWp6ay1ycXR0WFk4bGdSMmZITHpXV2JzakRhSVRVNWx3UTI0UE9wVTFWb3RvazNqYk1nUnRRZkxMSURLU29xTHZ1UkR1cXlFUWtPcE5EN2NTc1hZYmhqLXM1dzM1dzhIUHV0eV9rWXlJNllUUHB2RkFjWFFJT0NyaHRLQlgyQUZNQWV5VUJEOWpSMTFmOFBrQ1ZRN2d1clhTbFZReEVTMUtjd0VRWUQwTnpUZkUyN0dyOW1Pc1ZxallGWmF1ZGVoWHp6djlrLUI0R2F6MTUta0VfN1Jvd1BvVkFMdmRHZms?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUZDYnJCR1lyZTNZRWNVOUpRZWFTY3RvTmlkNDZ5UFFCUGZlSGRVQ2J5bkc0aUNLd084SXFHbXRwT0JXdHhGWHhzOTI2SWhqWmJ3MHNBejNvcTFCdmJfVFN3YzQtaG9yRGMyUlJ4a2lseXZfMTRHY2V4ODdSNTVqSzBjNVZGTV9GamxpUkN5YmxnUDRyUi15NkhDYVQ4eGJfakhXWEtDT050NTFS?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVRKNG9ZSGpIV3BaVFpmcVVoWFNzV2QwdDkxVVpCZXU1MVFJc3RWX2FoOWJrLU9YdDZhdUl2VU1EWGpKZlFpTjlZQkc4cFdZZkVaMGQ2TnoybUxsMW9LYm9zNlFLV3NiLU8yVlo2NjJseWFhSFh1Ri04TXJwbjdGMTh3cGJNdGZNeVdfU3FSNl9kblozdWdjQ1hQQUs3aWpwWXRSSjZSZEU0QktZ?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalVVLUdYdktWN2NFZ1dQNW1XeVJVRnZWWUVJdkJRMXZuU2ZZWGtqVzliLWlPYmZHSnQ4eDJ2U0lROVJmZE1ucVZIbWNDdy04YXFZX2xDa2ZzdWFrR2RmVEFfUUhqYjFwSXFtTkV2SjUwSVZKSVc3c3NrT2wxYUJ3WHJ2YTdWMUpQemhUdXBaRTZQTEJVdnZtV3FYYV9RTzMxT3BRQ0lXVEJsdWtF?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSWJnLUNVNldGQ2tZTGdCM2JyM1B4V1hYVTYxdzl5VG5ya3RkU0pDMWJ6eTB0UmdPSllXZTdJS1JWWjdaVmZadkd6QTR1N09uY1BXZlJmSll4ZlFHVDFldDZBVzlzckNlX0o0VGNvdmxUdzlXU2VJR3htWmpEMWlFNzFiYU1BSThnMXhmSkdXNnNMVFVaUjMtMjd4UEZJSTRkMnMxWXY1NkxNUFdz?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXl3WnNVM0Y5c0g1VEgtQWRFMlMzcXdYazhQc09zZDFnQnF2TVBkbWZWSlZXdmtXT3U5Mmpsa1QtLVdCSHR6eUdMeVlQc3dYWU5DdGdHQXFnZURMZkdRWU5qT3M2ejFLLVE4Tmw4SHJlN2toSTB5WjlOamRuS2x6M3ZNa0JmUkR2elZqOUV3azROelNyTFhhQTJqdGZJaEpQWkUwaGk0U3d0UXZ6?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlg3cDlVY2JTemFYV2VMdkptUWFaZnhNdTc4XzllSFpvZVBFV3ktSE1VcWtGT2RLekUtNU9IaTRrU2I5a2hkVUNCQWhqUXlIc1J5OTlJcm00VFZGVUFKWjdQTUhvaUpPeDBTMlZDWHE2TF9qMDZsRk15THpTamszcEpCcHY0WmNfUkUtSDhmTF9iQ1hhYnpfUjR2QkhKUjVjTEdDSUhlcURMeEZmanc?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlpwT0dsMzB3cEFsbklKZFBTWjhFcVl2Rkt3STBMQkdTdEVGS3NSSldyVkpBMGtUSnVZcVhYWGJhb0paaVZPN25FaUJJckRUQnJmM1BvRUdIcUJQbnlDb0Mwa0NXRkNPUGFVcVN4UFI0MzBHUU9pTmJfR1JZTFdDQ0FDSWdiZFJ2Yk4yLVlYMDVQNF9hNk1RY3FwWnZZTVdkLTZnV1o4VHJEOURDX0E?oc=5",
@@ -4579,6 +4861,7 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3RyQmdwNGFFMzFnUzVUckNpU05wQ0pOeEwxWm1HT3VpWDI5aWJ0RXZ5NV93Rm54MkhvQ2x0a1FDNXo3c0JvbDkybHJiMVlNSnZJYnczT0U3Q01rXzRXZXpzdEtQWWdVbzRCNFdPRDZ2aHdkQzFtUHo4RXF0LWs0aTRXSFRwTExBNURjQW51VVk5ZUN4MS1lVE5kLV9fbFZhbXRVdDA2TnI3Z0x0YkEtVmp1RmI?oc=5",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNERES1hqOWgwS2RYdTBHeFBLYTVSb1lzV3cwbGQ5RWNNU0kxQWs3OWFYRzgyRnJfekRxYzloLXJoNnZnRk1TdkRJaWhKeWdWVW1PZjQ1SWliX2FRSUFwMTY3bk1NcnNvQm5EWUpQbGo5aEVsT2tULXlVU08wMDVxRml6ZVVsY256R2pLU2lINUZMbTRud2w3TjF5QUtJc1FmNkJlVnBWQkw5Rzc5V1IzWlE1bTE?oc=5",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXozcXFzSmQ2V2Ixc1FNZnNJNjZtU3ZWcmY5VnNndEx2Y21NRTgtQXFCN1JONVBMY1BtUTBTbDIwa3RRbGRDMFBwbnJPdWJWeFZLcXFoUVZBREZCSEN3MnJwWWhWaFpsaFNJZVpXWmlxaEh0NFFEMDJfSGVzcHpyRk55NnhOUGhhcXg1QWd0ZENzeTdVS3phRVJTTWppTmo1Tlc0YjBtR3dpOS1kbk01Ujd3X2o?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUxBWkJfT0Zic3NmTFRLcHNtSlVSYkRuVjlIRGdXYU5fUkt2b0lIU0dDcUNpWndfQWhFZ0h5akpQNC1fYkxaVnZzOXQ1UV9zZnhOdWltOElvUXZoSmlZN0F0NjBrMVg3em9PY2M4SnZmeTR4TjN4b0xVaHEtbVVwc29xblloQ3Bzb0FVcTI5VHV4OThhbU9INUh6SHNueHVsbUNMOFE4Ty1JSnNZRHFram9LT0c?oc=5",
   "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV1gzMTZWWGk3TlRxUEZFeHpOOTZaLVFTSEpmVFdaNmt1RVBhUnVGOWlPbmdUMkUzN0xWS0xwYkxJcFJmaEdxdHFEMVBNTEpIYzJWV0ZweUxXaFlaSTc5Y19NbFZ6WndhLUlXUUFUbmZaVlNHbGJTUmc2WUJzR3dHOGNBSEpMTU8wMVdsVXBoUXFrd29wX2NyT1FXdlNNMnlFX01ZcUwwZE11LTZKUXFEWUs5MXk4bHdIRUFlV3otaDlwNjhDRVpQdVl3N0kyVnRLTG50UThyaHNCemN3QTZrcnotaGRsVEkwaGFydk5yd1BMSXNtOGNWaUJhMlRUZkJmZS1rbmJoTzhONS1BTE9lWm9UTEhsekFDUnRpMldUbFFKLVBVU280UE02WFg5M2RsVHNibw?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGhkQ1kwcFhQc2dCVjZ1OTFpNTc3cXhGSGFUT3RIN3R5QlpOWkk5U2RwUTYwRmdzOHYzMDg2Qy1aMFVrenJaZHRUTXlOUXMwYUx3dEdfSy1xTFF6WENka05oSFVpSDBkMEdxTFdLSG9ha1hHTHNWSmQtZ0h1VG9kSU9PVWZRV25FbDdQbjlWUWwwN2hhaThpejdlMkFuR1dlbTJOYms5M0Nmc3RKTlhDUjhEd0JaUQ?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjQyakxOaU45azV2OFdjVWhRWkFEc3VFdk1ucUVrQVh2M3VibWRiQ1AtRk5KSFYtNUlpdnNVTGUxMkZHQkVaOGdVOVBrUmFpMlpTVXdxNGZBV05zdFB3TXhZWF9mR1k5b3dJSzlZMlVPOW9zMm9zVjl1ejJ2Z29tbTJYZDQ5X0NOa25qWEU0cjVGNUg4VGgxdzU1VmFJVm5TeUJpeGZ3OUx3bDVTZ1ZKLXlRT29aUQ?oc=5",
@@ -4660,6 +4943,7 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmhzN1JRRFlVdTJObHk1R1Q3Z2puN0lBTExHc2xlVUZEQ2xPdnFUbW9STkttcExWQ1VFWjRPMEJkZGZKTDhqYlY5VE9Bb1BidWVrZVN4a24tSFZVYkVZVkFibmVKaE52VnpDUlBKNTJ4TWJNRFRVRXVaNnNFMW1lUmNTNm9LNzEyZ2ZZcC1zWER6cnd2eFl2TV9RZnFNMlFhQ2JJY2VuS2FvWEVmX25OTE43VDVybnl1dlBVQU1LQQ?oc=5",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3Rzelo0N2Q1ZUd4SkFKUFVxQXEta0RmQ0Rqd3VvR1dyUHBEZVdiUGRCak5EN1dHQk5RNHlvQ0JNcWlaQndvbUpIQWh1cXN1U3hCaW41N21uRHZySHVERUpDYmdjMHNYblhweHp2TmlPTENSNFFEa3BUZmFSUnU4NFhZeGc0S000TVV1OE5mNThUREh1bVhmUlZuelA0WllCekZ3YzlQMFdDMVRIRm8zaWFDUlI4VGdNaVBlSDZDdw?oc=5",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFdXczl1eFh0VV94dE15cXVCM25MbFcyWlJQMi01X0pXekZEZ3ZfaGppMXZxT3BJbHlSd2VuUkxtOXRIMmdfdmVZcWFjYXMxU1lwTldTMjJKZ3ptdWhtQ1pTNkdXbkVXR1UwRHVqT2NhN1JEdHJGb1F6Ykg2WlRGa3ZCSWpTbUpRdHR1eFMwWElZdzVrMlBuQXZ6ZGhQRUVIUngxRHhzc2hUa1hqZGh4bGQwcUFxNnU0NjJJVGxDUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjc2a2NjbUJoUlR3YXlMMm5rR25CcjI5VjBxc0lRMWVBeHZBTUdQdnhBOVhQYmxEbFFrUFFXd0hXNTdCNWhnZG9ETXhfRFhQeVdDNTM3SXpWbHpwd0swZFVqNkx6dHdSUEZXbmpQUk1XVGkzZE85alJMME1YeTVtb24xWFFrSFprREEtbVhiTG1DWHdtUjQ0bHJRMGNFRExwcERaaGlVT3R4b1BLLTRmZkM1WXE4MTRqUHc1UTJNOA?oc=5",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1hxLWlMSk11MEFCakp4SnpHNDVvYkJqS3pWZUg5OXd2cHhEMWhHQlRJTURVLThkNERoZ0VZSENrT2VmOHo5Qm9MdFdLb3Zsc0pYTWJlSldMVVk3WHdJRTRvbEw4VlBCWEhhN28wM0JvMW9YUWtzX0w4RHdsTFNOS1kyZEdVcGl5VXF1ZC1ZYUwycXl5azR5WWFQdFNpZnZDbkN0a281Nzg0cmVFbXJIY2pDcnFLcnNjXzN3M0p0UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYW1rZTdPc0JGdWluUllPaEwxdW5oeGFoZmlkMXRkOHZBWjFOcjI4MGs2dnUweUxyc2NaVjdVcFplXzI3R2cwUDF0Z3Z5dUF0MnFYNXhHX3dUb19oVm9XUi15QUpsb2RqV19PdVQydjNGc00tSGVmdDdoWVJsdXVKZW1yTThEMGtYM25aVVY5dmtib3JUMnpldmlwREhBQ25EMm1PdkhwQ3laRjhreEtfTXNXeDlEMXBIQ0pKbFRzQjU?oc=5",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDBQZGNaZzl2OUt4TXJ6cXJJUndFc09qQjN2UHVNZnpBSmZRN0UwclVwUVVLZGI3dzlpOUl5VzlIT3JaSlFoY24wRzVUM0FvUXFPYmpEQ1hiUmlPTWQ3ZVFPd2JzUnNjY3JaSWVtMm5xdzZZSjNCZnVBTEF6cDZfdTNzWnZmZmw5WmRMMGdCV2dGOWxUWFhTd2JQTHBKUnQyNjN4U1NJcVV3czBDYWl4ZXJGRU5NRHF1dm1jRHVCdFg?oc=5",
@@ -4710,6 +4994,7 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDNjR3RmU3huNVk1cWV4UHd2aHdFQUk5MEoxM3hSalFzZ0k5OXlUTEtBNHBiWXphNHVmSk8zdlVONThHaU5SeUw2cG1temN0YlNXREdFUE5WZnNpc0VWOGpKNWgzZEFfSUJtRWtlcllURFdqSXJwVHpCMi1XTG55LTQ0UTZObDdpQWdsRi1CdS1CVS1oZ2Y2dnZCY3dlQ0RCOVF2Z3JyX1A1clFKTkdxUUl4WVdJWEs4cFZVTTJhalZFeHc3ZVZn?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzd2azlxaG5mTlJqQXlKU2s5bDJGUFMyczVHNmUyUVpOejlSd05BSTc1czR6QXc4RnQ0TDhNcG9OTk5kX3FVb3pNQk53UG5xTmRreDVrYnoxSUt6Y0RDSzBKZERPSDZDRmlKdW41d2YwS0R2bVdsdGpNTk03ak5UTEFqU2E4ZUlza0RGUUdrYndUZGJlOENTeTZLcTFOZ2I1YkxnMGVJSE8yQTloWUFTZUphMi1ZODBZekxiTklDbTZOSzZmWUw4?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1ZMaHFjejVvRUtENlgtV3g2cHgwOU1DRFFEYzZCeURaRHljYlpiQk9aNzhDSUNEVUpjLS1xbmhkVEhsYlc4LWpJSzNnOGdZaFNvRFdQdXFVZGd6bkMtLTRSYmhZWXNnVC1RREJ6YkF0LUhhanVUVWpjdk9zZ3IwM0hCX216cFA1OGRaMTh6Q2hLUWxfUi1QSnFjTVF2MGl2WFllaDBTSUFpMmVtbEdPeEU5UldRb1k4MzN0UWl1dmdkTG5WSnN1MQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdk1Dc0ZyZW5KVWtrdkxsc3hNbFYta1N1eDlSVldhWUR0bzlEVEZYN19uUEE5aHZySVJWTUJnUUI3Z1hKWm45cnRSeUNVTWJGNlplM3lJaVc2YXl4M1lXbE1PNFBKSVo2Z0xmUEJQaHBOTFh0MWJQbS11bVFIMkpUTFRkc1pFRjZnVXhpYmQ3bHloZ252QU5SbFBocmtBMTBCS1lERVNEUGc2R1k3aUpIazNlY3ZhQVhGVV9RU1hLdlh1NzkzZEsySg?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeTVZVlFLd040OU9vbkhBS2FDMlVJSDZ1TjhZWEJOVWxFMjRwV0wtYmozdTVQN1J4c0p0Vmd0N1pabGlWb1J1S0tzczRvWXoxanFJaTZTQVRNV1dqSmR3eVA1N0NKQ3dEQWtSOG1jYWVhbm9LbldPLTVITzZXR0FNOTV1MGMzWGh1RkpXcHJPSTdHS1NlMUVCUU1rRnV2eUo3bG1HYmk1RXktbWc2UzFJNWpFTVp3VXBlQU55SnEwanBOSXpBSktHWg?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVlNrTWF6NlNMS2l4OG8tMUo3cXo5M21wSUJneHdPOFRTcm5RWnY5Y282SExTeDIzRy02eW13elQ0TnphYUFaU1VCaU1qWGVTVHhnV25YaGd2SXEzcjRPRlhuUmRLLWxER3E5cEtYaTZ3b3pZOWlQRE00M2swZXVLekNDd21rc2JyQ3cyMzBrRkFlTkFhOEI5bHN4c1BXT0FBNEQ3MkYtb01DMjdybXlKX0hzNU52Q25vMHR5aVg4Y2VRNlE3YU53eA?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWkJ3V3J2QktWRVozQ05hd29tREJhWl9ZU3pRY2ZpZV9lOFVncGtqeVd4QXE1cGpyeTFCZ3E5NkZCdWxUUUwwMmNockRpSUVGek5DTHU4aS1UV3N0YUpiM0tZTzMwcmc2d0R4MVRrZE43R3JmTFdzNjVobnd5bmltc0RON2Y3V0NqTXJ3eEV4MVVUR05yMFZXMmpSQm51QWZpNy1zbTBRV1RhdnVtWVhKeGxIZkU5MHFHQVFhLVdXVDhob2JEM1ZzXw?oc=5",
@@ -4789,6 +5074,7 @@
   "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
   "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
   "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+  "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
   "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
   "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
   "https://news.mit.edu/2026/new-system-gives-users-more-control-over-online-experience-1029",
@@ -4816,6 +5102,7 @@
   "https://news.umich.edu/chimpanzees-at-war-u-m-researcher-finds-hope-for-humanity/",
   "https://news.umich.edu/cleaner-brick-kilns-cut-pollution-but-gains-did-not-reach-workers-u-m-research-finds/",
   "https://news.umich.edu/education-on-the-ballot-u-m-experts-available/",
+  "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring/",
   "https://news.umich.edu/five-u-m-researchers-named-american-physical-society-fellows/",
   "https://news.umich.edu/its-not-just-the-heat-its-the-humidity-examining-the-impact-of-intensifying-humid-heat-on-pregnancies/",
   "https://news.umich.edu/michigan-minds-the-rural-healthcare-blame-game/",
@@ -4824,6 +5111,10 @@
   "https://news.umich.edu/new-research-gauges-community-immunity-to-valley-fever-as-fungal-infection-cases-increase/",
   "https://news.umich.edu/optimizing-ai-energy-consumption-throughout-its-entire-lifecycle/",
   "https://news.umich.edu/u-m-to-improve-pedestrian-vehicle-safety-at-intersections-with-5-66m-from-usdot/",
+  "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2/",
+  "https://news.umich.edu/what-muslim-electoral-gains-reveal-about-islamophobia-political-representation/",
+  "https://news.umich.edu/why-self-driving-cars-arent-everywhere-yet/",
+  "https://news.umich.edu/why-space-data-centers-cant-fuel-the-ai-boom/",
   "https://news.yale.edu/2026/11/18/opening-doors-field-research-and-yale",
   "https://news.yale.edu/2026/11/23/wolbachia-mosquito-bug-could-change-everything",
   "https://news.yale.edu/2026/11/24/unified-framework-carbon-dioxide-removal-ocean-view",
@@ -4831,9 +5122,12 @@
   "https://news.yale.edu/2026/11/30/yale-course-offers-insights-mystery-sharks-and-slow-steady-pursuit-science",
   "https://news.yale.edu/2026/12/01/shark-tales-yale-class-takes-sea",
   "https://news.yale.edu/2026/12/08/tree-life-some-branches-might-be-impossible-untangle",
+  "https://news.yale.edu/2026/12/09/asteroids-thought-have-brought-water-earth-cooked-their-own-carbon",
+  "https://news.yale.edu/2026/12/09/stone-tools-and-10-ton-carcass-ancient-butchering-offers-clues-early-hominin-cooperation",
   "https://newsroom.ucla.edu/in-the-news/ai-may-have-solved-a-167-year-old-math-mystery-but-understanding-the-proof-is-another-challenge-and-more-ucla-media",
   "https://newsroom.ucla.edu/in-the-news/how-much-is-ai-contributing-to-climate-change",
   "https://newsroom.ucla.edu/in-the-news/is-gen-z-facing-a-dating-recession",
+  "https://newsroom.ucla.edu/in-the-news/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts-and-more-ucla-media",
   "https://newsroom.ucla.edu/in-the-news/los-angeles-is-trying-to-solve-flooding-by-capturing-more-rainwater-underground-and-more-ucla-media",
   "https://newsroom.ucla.edu/in-the-news/mathematicians-develop-their-own-ai-tools-amid-concerns-over-commercial-models-and-more-ucla-media",
   "https://newsroom.ucla.edu/releases/2026-ucla-scholars-highly-cited-researchers",
@@ -4892,6 +5186,8 @@
   "https://www.cam.ac.uk/research/news/force-ai-firms-to-reveal-training-data-creative-industries-tell-uk-government-report",
   "https://www.cam.ac.uk/research/news/global-collections-to-drive-new-research-on-health-and-wellbeing",
   "https://www.cam.ac.uk/research/news/new-uk-hub-launches-to-advance-next-generation-human-disease-models",
+  "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
+  "https://www.cam.ac.uk/research/news/simply-restoring-biodiversity-wont-make-ecosystems-healthier-say-researchers",
   "https://www.cam.ac.uk/research/news/winter-sea-ice-loss-may-be-underestimated-according-to-ancient-clues-from-a-warmer-arctic",
   "https://www.law.berkeley.edu/podcast-episode/saira-mohamed-what-a-country-owes-its-soldiers-human-rights-book/",
   "https://www.ucsf.edu/bio/kevin-kimbrough",
