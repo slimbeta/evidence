@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:15:57+00:00",
+ "updated": "2026-12-17T18:30:21+00:00",
  "briefing": {
   "headline": "Diet, heart health and cancer",
   "period": "Dec 11–17",
@@ -44,6 +44,34 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://newsroom.ucla.edu/releases/liver-enriched-immune-cells-show-early-promise-cancer",
+   "title": "Liver-enriched immune cells show early promise against liver cancer, UCLA study finds",
+   "source": "UCLA",
+   "desk": "news",
+   "published": "2026-12-17T17:05:00+00:00",
+   "seen": "2026-12-17T18:30:21+00:00",
+   "description": "Researchers identified a kind of immune cell that may be able to attack both the cancer cells and the tumor-protecting immune cells.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://s3.amazonaws.com/cms.ipressroom.com/173/files/202611/6b22d9422cfac20d369c162f_MAIT+featured+image6/MAIT+featured+image6_mid.jpg",
+   "paragraphs": [
+    "Liver cancer is one of the deadliest cancers worldwide, and while immunotherapies have transformed care for several other cancers, responses in liver cancer patients have been inconsistent and often limited. Part of the challenge is the tumor's surroundings: Tumors can recruit certain immune cells and reprogram them to protect the cancer rather than attack it.",
+    "Now, UCLA researchers have identified a kind of immune cell that may be able to attack both the cancer cells and the tumor-protecting immune cells. In a study published in Cancer Immunology Research, the team focused on mucosal-associated invariant T cells, or MAIT cells, a type of T cell especially abundant in the liver.",
+    "In cell culture and mouse studies, MAIT cells carrying a protein called CD56 on their surface were better at killing liver cancer cells than MAIT cells without it. In lab experiments using patient tumor samples, these CD56-positive cells were also better at reducing tumor-associated macrophages, immune cells that help tumors suppress immune attacks.",
+    "\"Scientists are only beginning to explore MAIT cells and their potential as a cancer therapy,\" said co-senior author Lili Yang, a professor of microbiology, immunology and molecular genetics and a member of the UCLA Broad Stem Cell Research Center, the UCLA Health Jonsson Comprehensive Cancer Center and the Parker Institute for Cancer Immunotherapy Center at UCLA. \"With this study, we've found a promising starting point for developing a MAIT cell therapy for liver cancer.\"",
+    "Unlike most T cells, which each recognize a different target, all MAIT cells recognize the same molecule, MR1. MR1 sits on the surface of liver tumor cells and on the immune cells that protect them, so MAIT cells can attack both.",
+    "\"Their targeting capabilities, along with their large numbers in the liver, are what drove us to think about how to leverage MAIT cells to treat liver cancer,” said co-senior author Yanruide (Charlie) Li, a postdoctoral scholar in the Yang lab.",
+    "But what MAIT cells do inside liver tumors has been unclear. Some studies have suggested the cells become exhausted and stop attacking cancer, while others have suggested that they keep working. One possibility is that MAIT cells aren't all alike.",
+    "The team focused on CD56, a protein best known as a marker of natural killer cells, immune cells that rapidly kill tumor cells and virus-infected cells. Some MAIT cells carry CD56 and some don't, and the researchers set out to determine whether those that do are better at fighting cancer.",
+    "Beyond their enhanced ability to kill cancer cells, the CD56-positive MAIT cells demonstrated another important capability in the patient tumor experiments. Those samples contained tumor-associated macrophages, the recruited immune cells that protect the cancer. CD56-positive MAIT cells were better at reducing the number of these macrophages, while largely sparing T cells, B cells and granulocytes. The likely reason is MR1: The macrophages carry a lot of it, and most other immune cells carry very little."
+   ],
+   "lede": "Researchers identified a kind of immune cell that may be able to attack both the cancer cells and the tumor-protecting immune cells.",
+   "tags": [
+    "longevity"
+   ],
+   "evidence": "Animal study"
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa082N1ptak0zYlc3WXNkVjNCRnJsOEVrX2NTUVU5N1ZtVXQ4bWJWZW9PMkVlcTV5VTRaeGVVMXZNZ01Jc3NaRFBsV2tUQXpmQ01meGpWbG4tdS1xUGFUWk9hdS1GODlIcVBpSHIzbjB6SmplQTlXUnpJOGpTWXFQWW9ZelloMkpKYU9LRC0zZll0QVFudmpxLVpvX3I0dHU2cHFaTnE2UWJEcTBESE9LOV9XYjJpUkRsREtyck9XNkg5SG9Qamxtdlh4NUlkZWJoNnVsa0cxX3VHYUYzQVNPakxNTjBiNWthQy0wTVJ4REx6WFlXaGxUMmNjejNFbVZT?oc=5",
    "title": "U of T Nursing researchers explore decision regret among women who receive rapid genetic testing after breast cancer diagnosis",
@@ -4790,6 +4818,7 @@
   "https://insights.som.yale.edu/insights/could-old-tech-be-the-secret-to-smarter-cities",
   "https://insights.som.yale.edu/insights/is-anthropic-worth-125-trillion",
   "https://insights.som.yale.edu/insights/what-we-gain-when-we-pause-to-give-thanks",
+  "https://insights.som.yale.edu/insights/when-the-uk-required-gender-pay-gap-disclosure-some-companies-reported-mathematically",
   "https://insights.som.yale.edu/podcasts/lessons-from-the-yale-school-of-management/turning-social-enterprises-into-social",
   "https://isps.yale.edu/news/2026-11-18-how-yale-students-used-data-to-forecast-the-2026-midterm-elections",
   "https://jackson.yale.edu/news/catalyzing-changemaking-new-haven-nonprofit-collaborates-yales-social-innovation-initiative",
@@ -5048,6 +5077,7 @@
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKb21kNVlRZVpaRzBTbk1lVktRc0xLLXFMTjB3TGZqRTBHRmpQd0xoOWRtbmhXSWVuZ3Y4c1kxV2F2Vk9XZzdOZUFwdHdabldGTUFmWkNMV3VRdXVwTnA4?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KSF83dHQ1UTZ4TEZfOWZLWUc2dDIxOHlkeS13VEthajRiVG5XSUt5QjhKQXU5V2lSX2NfZW1nY2FMSE94V0szcHhmUWFlSWRPenVjenE2ekxJOWRW?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53ekUxWFV4WkdIQk5yNmNNbXRHVlMzSTZ1T2tGUlZ6UXVNVzJfQTRhRlViUnZNdGhyVDQyNlR6N2xNbVlBSUVaZ19xNlR1QVcyekdTQmlkUW1aVnhB?oc=5",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UcVAwMUZKc2NVYTZERUNidUFjaEVxaTNwMzNBMDZfc2ZvY0U3SUZndnZXeGpZLXVJN1lyQjFDTEFHUENkZ3I0REZxcG16WWRrVTJJakVZZmhxZXJz?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUVhhS1MxUml6cGNfM3VpVjQtbzhvcWtERFRWNVFqVk1RWTV5RTBqMWZLMjltX2NzTmJkaktCcTFJV1B3ZksxVnBiLUZMcXlEZzlsSUxRR05SVUxh?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lTVl2ZHBXVlU4dEhzUmE3M2dLcGNDMUhJd2luMHpsQ2lPZm4xU0o2cjhsUUdleGpRNG8zUGVJRGM2SUlJMXNSbzBfR01jN2JmaWtMNTluVnIxME5U?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85QXdyUzJKQktYVlNOcDVZTzFiVElCdHAzeXA0VkhvNFpVY20zMWlqWjloQzFVU0hzQnVjQ3NEV0RmZ3dxQmlVSXg1T0xnNmZXdE8yVjcwOU1zd2FI?oc=5",
@@ -5075,6 +5105,7 @@
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wNkhSNUM3Wi1IRXFVclpUOFZEMjJkcDF2NEU5U1VMRV82WnlVS2pnclVnSUFqcnQtZnNlcjRfWnZXS0FBV01uM3V4TVBlV0hxYy0zbG14VGlESFdXTHc?oc=5",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmMnhMMTd5YVBQcEViV2ZBZ1N1QUhPRTJRMGlDdUs0Y2h5UGZhbWEtVjdMWm0wdGhvNVdzMTlsdEN3b2ZZdnlQSy1HTWlNVEwxb3dBZzNGWmZYdnVZNXc?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Uc29wdVBIX1lyOHZ0MVhCa2xORVkwSTRsakd0cVJrVWRLRmIteGFrSGVtckdwcG1USU9pYVJJVWZJNDZEY2RmREp0QzJ2cWsxNUJua3p6WTlfLVpFd3ZTdGpzYw?oc=5",
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82c2I0NndBbWR2ZEVXWEZGamMtcklkdVpYUXdpbTVCRnVydlI2QzZqb0JZMmRuMXpBRHo1a3RXakRuSjFJYkhQOWluY1I4YjRlM3FGN25UazFnemQySUNQWHAwWQ?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lX2dUNEVfRW5hX3NZZFgyc0pXZjM1TnhYNUJOTDZHZzFTRDJPUHhSYmVjWk55d181aXlCbjl0VTVXb3hiZEU4YlR0SGltMnpkREROYkM2Tl9tMUU1ZGZjNHR5dw?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtbDdDMlZMWHBYVFM2ajZqNl9ueG95bkdWdTdfaGpYaC1oakxCaFA3SVlsU0p6S082bzF1T0NhY1JtTGhZOTh3bjZKRHNqekEzb2EyRWo4aGx0Njk3VURicDNkRQ?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuX3RiRkVfZE1Wck5hZFZ6S2VSLWJseVJtclQtMTJqYTFUeDAxS3lTRlV6SnpCanVJb3ZPaTJVcV9kQzhyRVdFRmZKcnF3X3NIWGtaVThiNG5fN1ZEcEFGcklfUQ?oc=5",
@@ -5313,6 +5344,7 @@
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeDRiTmU4TnQwY1d1Nm02NWFpTnptcVNDQktuM3U3R09XTnZnMk9iQ3F1SUVfUjNVczNKRW1aT1N3ZGZ2V1FkMERlQ19tQW9vNWQzblg5aE44ek1JS0ZGREJCeTZkVzVSSVk0ZHFOMGN3S2JpS1dXRE42OFRxcml3cHJEck0?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWI0eks0TE84dVIzd3NQMm14R25OV18tc2FwRjFka1ZWZ2Q2Mlg2eW13a18ta2tkd0k3SFJRSVdyeWZyU3lWcmNhZ2t4ZHcxSjVBd1RYNUlVZHhPUHo0MDI3MXNpT2F1RWdFSUE3amFXR0hwTjRSSFZRVUZ6a082UTFzSjQ?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1lxeXpjQUZ6WTFyZXRya0l5WkxjYlhtTFhkSi1GOTgwOUNJd1dSdzhCOUxvMG9HSC10UVFmWkEwbEo5YkRqLVh0ZnRHSG41cU1WUFhTWms1T1dONWNRZWVDUHBHSlBkQmVydjFXV2gxcXlyT0o0UzRKaF9jWmx0WWFLcnY?oc=5",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaFhsRTdONV92dGFxRGlDY2ZKVk9WdEVpVmJZQ2VfUFNuTUJ6WUdTUGJNeFJoQ09HV2dZNEZjdVcwWGZuSFJjeU9seDhpLUM5eEJwTldtcTZSNHJGVU54RENqblhvUGRVYlNlY05PZ0Z4dEJHMVI2a25ibG9kSk43LXM2SEg?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2xCMW95eTJzYkJFSmxYNVdiRHBYZWN5a3FQZWxjV1dmNHpBMEV0OTM3VDB0QmplbEFSMkkwT3Zadzc0ZUItblJHcmcyYmN5aktsZ1dYS0dDXzJ6MFo3OGU3NFIteFhpbklHSVd5b3JMa3pFbWxENE1JdUNVNmd2OWt1QVk?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3BaazJYNGY4RTJEbGNVVFREYnFWcW5VaXZhQzFnUngxQkhHTXhyQWtCeEEtR19FX1hSVmFjV3g3b0VWclJMUnBWb2FySGtKZURaTkhWcEx5eFc0TzFSUUxfMVZiNENPWC1LZHp2UHZRdFBXZUo0R3U1MnZzZEcwTHdEaXA?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWF9ZU1ZsOVBFSk9wMm1IUTVOaDNvYXlyMnNOck40akpIVVVTcUtWelhDQ2NHOVU5OHJ6S1pfc0hqcE5HUTRfVDVORFJFbTNkVHR1VTYzMklTRm1zeURJdGlpYllCRkFnNlF4OW0wQ0FrYmVrVDlaTTZ0cFZNVFV2bHdURGs?oc=5",
@@ -5495,6 +5527,7 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlAxa2xKU0ZwbnVRU0lwTWV4cjZtZllOYzhLeHZfWjhGQ3Y5TmwtUmlUOGxDUmtoWUE0VktidUpSaWRTMURkYXBOcmJDWkZXM1FTT3BDSjJXNl9JZFhCSmZWdlpfZTRodTVoWTNKYmpZd0pBWXpKdXZuUnN2c1JyLVdCMHBIcmdkdzdYWWVsTVIxOWc?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHVBdkNjS051UEtTRmJqZXFwTGFQNmp1UzE3MVBtbnJMVWNJZEUxbGFJaVhSc3dXOVdpMkEzOEZqRFItMTBKRjJuVmtVYjBpTzNzWUNTOUpvMXpmeVBQdXZKSmhXSDgzeDRvWkFsXzEtVXNaV05WWXdtRW5fZTFHcFlCRWQ4SjhmTjQtQWkyUnZHbUU?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdUNkJyVlN3RnpfdTNrakd2MnZhVVFCbVBKMmtraUE4MktMR3M5S2NDREthaHZzY052bklOR19UT3REQXBvRDdudkFUaV82OG80UEtzMnVidXNZOVh4V3haSnVhWFM0anhPT3EyVE9mM1NKSHpQTWNHMjcxLTVYNVNtTkZBS19tM0xDa2cwYmpERkE?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTN2WTNJbG5KTzBEcFhyZ0lQX1NVS2pYeUN0TE83NUVUeUpLTDR1VVUtTnpBcjhlWW5XWG9fM0tsMHVpRmFQUVF0a2JCVjJRT2d3bTk3OVV1NG5GeXBESGVydVpXWkJJZkJaaTMzUVVpR0lzSkhlS1J3aU9fQ1hMX2FIa2c3MFJDWFBTVVVyT2lnSkU?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFV4NGc2OHZEU2FGRTBjN3A5MXJzMW5sdUxHSmlpRFoxeG9wblZFR3Ztc0pfNktRSnRJMmtvLTVqRjY5V2R1bklIaFF3STZ3Q0JXMWFMTHBtU0RROUdMeXFFa2VUQUVzRk05X2MzQjdJREkxMTBIVGtBSkkwOUpvbWNGVHFNck9PRUtUX29uejBPNmc?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnF4Y3JhQXVrUFg5U25NTlMzMDdJTm9pN2JLNk80RzlHV2xtT242T0ItX0ptX0pkYnBrMzZ5anBOb1Frc2RxQl9hUjlhU3oxc01pekdUWDRVbjlPMGxTRFdTV0VLcmMxTjgtTEh1TDQ1QXUxaGVjdklJWWk1emNuOEQ0RXdpekhROEpPOGJ0SkhqT00?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkpBdURqS203U050TWg0VkNCMTNsTGw2VUs3ejdKMzBpQzY5aGJkbTA1TmcwclJ0eDRMV1M0NmJVTEdWZ08zUHpkVU5hN3RiQVd5dERBeGVMekt0WDU1NUdYTjUtaGN1a3hUR1lfMEZlc18xTjVONkJlOW1pQlB2eHZRd3JISm5PZi1YQTVOanYzSm8?oc=5",
@@ -5573,6 +5606,7 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEJVMlhGUVdCX3pmNUE5ZmpDRUZNUjIybVZvWGVrZG00RnZoa0JsSDdaMTB0VXNpd2ZkNXdsdFV1dUZSTGZKc1VhWlFZTjhSNWdwckhINmJPb2RISHF4TWpIQTVVdk9wa0tZU09XRXZCZnhHM2lxRU9Ubm4zWlpVZHJ5ZlMzWVVhNS1jQ1I3czBEMDMxYlVBNkU0TlA?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGRDWnB4Smc5OF9RM3MyUmxuakJ2dWRHbUF5T1lkUVBYMmo1dUZoQUlrdkhUeTVTVHZNamtmQzVrcUlrbEd2M3owOTl0LVlHNVRHd0V5MVpJakxqREVWSUxMdkJxcFAyQWY4dFQxcWZnbkJ4Y3hQYi13ZTQ4TWZ6Nk9FY01vUXpvM19zMmlRMFA0bGIyRVNCYlR3X01Tdw?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWlhNFpnOFhodzdxeUNDVEctQXZXdktOS3hPV3dyY3ZrMnlsa1BnTzJaSm5ZRzUycE11X180Vk1SVDJ4NHZpQkhOUEVST3VPWnJ2bmlsei1LNUQ3MmJEOGc2QUcybnVPSDBpaEtLRGJ1V0dNMk9pOEw5TGVsZnhZZTZEQ2dsdXFpcGNmTWJScXdDU2RiVW5DN1R5OXJDQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNejUwMXB6UmVjaDkyelRaQkdMaGVQOXBmeVBOVEk4T2VULThGSTNIblRRODlQUzBCS3c3TWktRWt0ZHg3eFpIbGg5SGt6Mmh0aHpiQUZPU1d0T2YzdzJHM2RjSXZOcGhKU0syekVXTHNZWDRtWDRweWJ6dkhVaTNVMnBKek9DWGhNdGdQbllSeWJRZUl3enc2Yng2UU0xZw?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOUS1BNTAxQUF0VTFZM09hUDh4MHd6WXNzSk5yM1RaNG5hSlprUHhZTFBvZ3JTanFaYlU0a0lxRHlKQ29VSFZaYURWdlVoM1hINWR6REV2RkV5RzRsQ2pNM2ZLOVB6OHNqYlNvSFBPLWVqeC1qSW1FMlptc1Y1ZENBajlYRmRFN25NNTFaZkFKVXZfQ1VOdTRTaEFwSE8xQQ?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmxYbkpLWnVrRERVbFllZUxYd3J4RUdVUWo4QmgyRHdfbkNZbG1Oa2xfUUdrYThfUUdrdnZWZWF1T01CNkJhM0RFQm0xbG52S240OXgySEl4SkZ4MVBxRktBeXVjNTQ5dGhuQXRmTFRuTzZwMmtCOFRRVnNKZGZBNm9wdXpMLTgwQTRWazdNYzhRaURsQTNBdWNWWk5xQQ?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXBTVG53ekhfWFFXbS0wVGt0X3ZLdkQzcGlMYk5ucmdzalpoZ29GRTlFclo1Y1BtcEx5bDNmZGwyQmZnazFKS1YwQ3VZM3E2Wjd4eHlITE5Xb3VMNVBUS2xJTEtBaXQxSlNvaWxUY1Z3YkFJcFNabE1rYlpWMmtBREI1ZHBVYWRGb05jNUVkeWNmLVBCNHFqdHp1OXZnQQ?oc=5",
@@ -5863,6 +5897,7 @@
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORG10RkNsdmkxSkxkTWt6UzRtOWN3UlB4RFB3ZGZHVzUtNFFRMDBNZWxCaEc4dzNaZ0lBbG56YVE1T1BvSDhYXzNlbF9yNFRuNlBwRTFlc3RKQ2Jrai1JVkY5ZXctSFR6YVZzTksyTnFncnU0NjllX1VaM2o2Z2xTT00yN3E5M2dUanF3T0FaTWlNenE3U2pGZW9jYXhhNmhzejJ6dDZVbWJyOFpoNHQxeTNZTjd6MDZGZ3k4?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVY3MDZrY1lCTmoyVWctWmRud0RtaGl5S2U4VzdDRlQyVF9YQmlndS1sVzhaRlU3RVl2alVjNkcwQ3k1SzhrcHlLc1dwM2o5WmVja3RleWNER0VtVThoUkNZNUI2bTdhVHY1MWpNMG9TTGpDVW5LcTctTUhfN0hzMHJrd2RxcnBzQ2cwcTI3Y2hjT29qSjd2LWJVTFFZNzJoTEl3ZU1FbHJta1RERENpRUlrRnVlSGNubUZn?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmpnNGh3dExXLUxCTEpyeUQ2dzRZS2ZxR3ByMmN4RFM1UHFtTk13aU1ocTBJQVQyWmZ5TE9EUTJLWVViX1YzVURBZ0Nab2NQWnJ6dld3MVpCSmFFMll6Z05uWFdPZHBnZHo1eDJrLW5xZEwtdkE0OVhJV0RjNzVJVFNVM0ZGNzF1VEg0dUNnVjVxdk52Yk1NZ0VnSDJsUG9iakY2UkFNU0ZhM0RtOUNxaWhvd0dvSmZDaUlB?oc=5",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUTRmSG4tUDFZSW9ZSnZtcGFWS3BFallIck5IZkxvOFUwTkRtWmFuaUpPWFVKcnlhWnhPa09TdlhrY3FHR1RPOXdpd1RkM3k4azRqNmpuNW4xSXo5WUprMWRjbERqU2d5Tl9MVFFOeWppM0FENXRhN0gyV2RzNnZpTDM0eHhHN1EtYVpMSkFJMEdya2FUaUEzV3U1UUFwSHhKTVBuSGxNamZpdmhCSmdxTW9JdEl2b0t0YzJB?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1FqLTdPREJUWWx1ckg4U3FUWjlBNDhCX3c4R3hpUGpCcUJWZUl1WXlfdmJzR0hHNFRuRG43a2Y5TEpueDNjTWhBbkcyOWgtZzhlZ0ZLX2tWN3dIUDFvakxJaGdjTkk4OFJkVGJjZFV4OUhYa0Z1LURiR2w5TDEtMHFWUmE3TXVWVWNoWWZnY0ZVekJyR0JEakIxTngtLUhsSkV1LUtFQ2xESVkyLUp4LWZ6MjVreHR0N2RB?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzJBN2VKZ2RiRS1QQTFmQmNXUHdQb1dmcHlqTmNvWEw4Q3FwUEE5M3V3SzgtSUFscGdfODdNSnZXN2NJRFFsaDB2VmpWSTdEdGJPa2RueHFYX1JxbHMzbzRWTUpzUjhpalpZX0YwUDd2RE5ZTC1kdWRQMkhlTGJjVHZSRE9WNXlnTkRHM3czajRGOUlIOUZUcDlIQ0c4dzIyTnVxTUw2dUdIUDlRWGhVZndOYTVfaFNsbWZZ?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3RXcnAyeGUwQXRWZ202Q3VCdmNGbEhWLW1XY3UzSVdOX3BlWDk2Nm83aUxITGYxREt5a3FfQlJtMVl2U1ZPTGh1djY4SlNudzlnX2h4T2FZQ1dJYUczQlFkSXVPMTB3M3lLTmRXZm1LVFlaUG5Zd1l6Snlsa2pIb2V6X0NFaDc2bU9BMktYLWhlX1pFS25NQm1aa0ptLWJDdThNcVljVlZLZHZMU3kxUFhYUmlqNDZFMEJr?oc=5",
@@ -6124,6 +6159,7 @@
   "https://newsroom.ucla.edu/releases/ucla-engineers-ai-stopping-road-collisions-before-they-happen",
   "https://newsroom.ucla.edu/releases/ucla-prosper-institute-fosters-interdisciplinary-research-global-good",
   "https://newsroom.ucla.edu/releases/ucla-teen-survey-gen-z-gen-alpha-2026",
+  "https://newsroom.ucla.edu/stories/2026-reflections-what-a-year-to-be-a-bruin",
   "https://newsroom.ucla.edu/stories/art-thinking-glocally-faculty-projects-international-education-week",
   "https://newsroom.ucla.edu/stories/how-wildfire-smoke-damages-airways",
   "https://newsroom.ucla.edu/stories/lives-of-consequence-bidding-farewell-to-bruins-we-lost-in-2026",
