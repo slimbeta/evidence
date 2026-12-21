@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-21T09:05:45+00:00",
+ "updated": "2026-12-21T19:04:59+00:00",
  "briefing": {
-  "headline": "Diet, cancer and metabolic health",
-  "period": "Dec 14–20",
-  "made": "2026-12-20T13:26:32+00:00",
+  "headline": "Cancer, diet and metabolic health",
+  "period": "Dec 15–21",
+  "made": "2026-12-21T19:04:59+00:00",
   "bullets": [
-   {
-    "text": "Ovarian cancer is the deadliest gynecologic cancer in the United States, causing over 12,000 deaths each year.",
-    "source": "Yale",
-    "url": "https://medicine.yale.edu/news-article/targeted-chemotherapy-for-treatment-resistant-ovarian-cancer/",
-    "theme": "diet"
-   },
    {
     "text": "Research brief: The experimental therapy slowed ovarian tumor growth and extended survival in mice even when key cancer targets were absent.",
     "source": "UCLA",
     "url": "https://newsroom.ucla.edu/releases/scientists-engineer-ready-to-use-t-cells-recognize-solid-tumors-3-ways",
     "theme": "cancer"
+   },
+   {
+    "text": "Ovarian cancer is the deadliest gynecologic cancer in the United States, causing over 12,000 deaths each year.",
+    "source": "Yale",
+    "url": "https://medicine.yale.edu/news-article/targeted-chemotherapy-for-treatment-resistant-ovarian-cancer/",
+    "theme": "diet"
    },
    {
     "text": "Mass General, Med School researcher says use of treatments together reduces ER visits, hospital admissions.",
@@ -24,26 +24,121 @@
     "theme": "metabolic health"
    },
    {
-    "text": "Why does cancer rarely spread to the heart? Researchers develop organ-on-a-chip platform to investigate",
-    "source": "University of Toronto",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJrdEtublhzVU1OZjhyZ3RvV2UzdTJveTBkSHo2QmYwN1E2WmFnamZ2LTFiZGw2aWRCQjhvbjR2M1RsVkVoTmhkX3ZlUHYzRlRfUTJBWGZ0NXJuU1ZFbzBLMFFUVkNMU0phbndtcVo2bzlmN2N4WmVCMHRBa3BxdFRhYmM5a3FwMjM0ZUVQUExBYVpEOTNYaE5jMVJDazd6UVlTT1hBU0JVMko5QXpQbmlCMmhPbWM?oc=5",
-    "theme": "heart health"
-   },
-   {
     "text": "Initial development of the lewy body dementia – domain rating scale: a disease-specific outcome measure",
     "source": "University College London",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zdkJ4b2dTM1k5bngwR1V5SlNIQTZEV2dFRWRFZTgwT0tlNXkwS0REdUpaaURtUkc2RXJQRnB3V1Z3VWVvVUx6TGw2RUFZOW5LdE9XQmJUdUc0UQ?oc=5",
     "theme": "dementia"
    },
    {
-    "text": "KI researchers investigate whether prenatal antidepressant exposure affects later treatment response",
-    "source": "Karolinska Institutet",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1V0TFJpclp3cjU0MmFaMVZkYVktY3Y4UUlVU19feGVMNmxvV2hiOVVOa2V3ZEZ1MkQzZFFyODFEU2NCcGg1NS1va0paQWlhQk9mNmVoX3hjeGhxQmM2NHgxWkFkV0h4OV8zN1hqVmZtNGVIc3dURGg3LWtSc2EyNkl6eUJGNzgyWktSSy1GNWxnVTF2eWdVaUk1a0FjbE81N1RQTU1lSkNPbFZ0ekVKbVV0UVRnM1RhaDgw?oc=5",
-    "theme": "mental health"
+    "text": "Why does cancer rarely spread to the heart? Researchers develop organ-on-a-chip platform to investigate",
+    "source": "University of Toronto",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJrdEtublhzVU1OZjhyZ3RvV2UzdTJveTBkSHo2QmYwN1E2WmFnamZ2LTFiZGw2aWRCQjhvbjR2M1RsVkVoTmhkX3ZlUHYzRlRfUTJBWGZ0NXJuU1ZFbzBLMFFUVkNMU0phbndtcVo2bzlmN2N4WmVCMHRBa3BxdFRhYmM5a3FwMjM0ZUVQUExBYVpEOTNYaE5jMVJDazd6UVlTT1hBU0JVMko5QXpQbmlCMmhPbWM?oc=5",
+    "theme": "heart health"
+   },
+   {
+    "text": "The mental side of menopause needs more attention, poll of Generation X women over 50 suggests",
+    "source": "University of Michigan",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUllbjlKbVZCUWR0WG5ndEpCMDl1TTRWdUNxeFo1eDVRMTB3blc1R25USF90YWhsN3F5N0pPU1VOMzZqVVNoYjE4Q3lEck9YWldfT1pNdnFjOU9kRFAzRU10ZFBfVVlrVUhwcVNEWURucVdxUjdMdlRDNjQ2Sk5LSGJpLUNhcnYwcGN2blJEUzlsYnA0SURYTEN1RzRIaHdlU0VZeEZZcTYtRHRaVFpRMWlJVUJRc3ROWk5sVUt3OFhfWG1BRFE?oc=5",
+    "theme": "hormones"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.yale.edu/2026/12/21/yale-researchers-develop-new-tool-menopause-treatment-recommendations",
+   "title": "Yale researchers develop new tool for menopause treatment recommendations",
+   "source": "Yale",
+   "desk": "news",
+   "published": "2026-12-21T18:04:10+00:00",
+   "seen": "2026-12-21T19:04:59+00:00",
+   "description": "The Menopause Medical Eligibility Criteria tool guides individualized, evidence-based care for the treatment of vasomotor symptoms, more commonly known as hot flashes and night sweats.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://news.yale.edu/sites/default/files/styles/opengraph_image/public/2026-12/YN-AdobeStock_1372384942.jpg?h=ad829c5f&itok=XmHc71Wo",
+   "paragraphs": [
+    "A few years ago, Yale gynecologist Mary Jane Minkin was at the annual meeting of the Menopause Society, an organization of health care professionals working to improve the health of women during the menopause transition and beyond. Over dinner, she was chatting with some friends, and one of them asked her, “Mary Jane, do you ever think about doing a MEC for menopausal therapies?”",
+    "A Medical Eligibility Criteria offers evidence-based clinical guidelines — for instance, the MEC for Contraceptive Use, which provides recommendations on the safety of various birth control methods for women with specific health conditions or personal or physiological characteristics.",
+    "Minkin said she dreamed about creating such a resource for menopausal therapies all the time. Her friend turned to her and said, “Let’s do it.”",
+    "Menopausal vasomotor symptoms ( VMS ), like hot flashes and night sweats, are among the most common and disruptive symptoms experienced during menopause.",
+    "For many people, hormone therapy ( HT) remains the gold standard of treatment. But it’s not suitable for all people, including those with a history of hormone-sensitive cancers or significant cardiovascular risk. There’s growing interest in nonhormone therapies ( NHT) for moderate-to-severe VMS, especially in primary care settings where most postmenopausal symptom management takes place. NHT include both on-label and off-label prescription therapies, as well as over-the-counter medications and herbal products. Although guidance exists for the appropriate use of HT, clinicians have little structured guidance for the use of NHT in treating VMS in the United States.",
+    "In a new study, Minkin and a group of colleagues offer a new Menopause Medical Eligibility Criteria (MenoMEC) tool they’ve developed to guide individualized, evidence-based care for the treatment of vasomotor symptoms, more commonly known as hot flashes and night sweats.",
+    "“All clinicians who deal with women with menopausal hot flashes should be able to reference this if they have any questions about medical management for these women,” said Minkin, clinical professor in the Department of Obstetrics, Gynecology, and Reproductive Sciences at Yale School of Medicine ( YSM) and lead author of the study.",
+    "Menopausal vasomotor symptoms ( VMS ), like hot flashes and night sweats, are among the most common and disruptive symptoms experienced during menopause. For many people, hormone therapy ( HT) remains the gold standard of treatment.",
+    "But it’s not suitable for all people, including those with a history of hormone-sensitive cancers or significant cardiovascular risk. There’s growing interest in nonhormone therapies ( NHT) for moderate-to-severe VMS, especially in primary care settings where most postmenopausal symptom management takes place. NHT s include both on-label and off-label prescription therapies, as well as over-the-counter medications and herbal products.",
+    "Among these are newer medications (which are called “neurokinin receptor antagonists”) that were designed specifically to treat hot flashes for women who cannot take estrogen; they do not have a lot of the potential side effects of the other, off-label medications such as gabapentin or SSRI antidepressants, which are sometimes used to treat menopause symptoms. Although guidance exists for the appropriate use of HT, clinicians have little structured guidance for the use of NHT in treating VMS in the United States."
+   ],
+   "lede": "The Menopause Medical Eligibility Criteria tool guides individualized, evidence-based care for the treatment of vasomotor symptoms, more commonly known as hot flashes and night sweats.",
+   "tags": [
+    "hormones"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "source": "MIT",
+   "desk": "news",
+   "published": "2026-12-21T10:00:00+00:00",
+   "seen": "2026-12-21T19:04:59+00:00",
+   "cats": [
+    "Research",
+    "Brain and cognitive sciences",
+    "Neuroscience",
+    "Machine learning",
+    "McGovern Institute",
+    "School of Science",
+    "National Institutes of Health (NIH)"
+   ],
+   "description": "When conditions make it difficult to perceive sensory inputs, the brain is able to accurately calculate its own uncertainty in interpreting those inputs, according to a study by MIT researchers.",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a Creative Commons Attribution Non-Commercial No Derivatives license. You may not alter the images provided, other than to crop them to size. A credit line must be used when reproducing images; if one is not provided below, credit the images to \"MIT.\"",
+    "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy.",
+    "Beeping smoke detectors are particularly difficult because the sound contains just one frequency. If you have multiple detectors in your house, it can be hard to tell right away where the sound is coming from.",
+    "Similarly, it may be hard to identify a friend across a dimly lit room. Scientists have long known that sensory perception is often imprecise in cases like these, and that people have some awareness of when their perceptions may not be accurate. However, until recently, they haven’t had a good way to quantitatively model this phenomenon. Now, a study from MIT uses a new model of perceptual uncertainty to show that when conditions make it difficult to perceive sensory inputs, the brain is able to accurately calculate its own uncertainty.",
+    "After building a neural network that can perform tasks such as sound localization and rate its own confidence in its predictions, the researchers found that humans rated their own confidence in their perceptions in a very similar way.",
+    "“The fact that there’s this fairly tight alignment between the model judgments and humans suggests that humans are actually pretty good at estimating uncertainty. We didn’t know that before, because prior to this, there was no way to say what the uncertainty judgment should be in any rich, real-world setting,” says Josh McDermott, a professor of brain and cognitive sciences at MIT, a member of MIT’s McGovern Institute for Brain Research, and the senior author of the study.",
+    "Lakshmi Govindarajan, a Yang Computational Neuroscience Fellow at the K. Lisa Yang ICoN Center, is the lead author of the study, which appears today in Nature Human Behavior.",
+    "Over the past decade, scientists have built neural networks that can simulate human performance on tasks such as object recognition or sound localization.",
+    "“For most aspects of perception, the best way to build a good model is by training a neural network to take in sensory input and output estimates of the relevant variable, be it the identity of an object, or the location of a sound, or the words that somebody is saying,” McDermott says. “That’s the best way to build models that capture both the behavior of humans and also some of the things that are going on in the brain.”",
+    "However, those neural networks are usually designed so that they generate just one answer, without including any estimate of uncertainty."
+   ],
+   "lede": "When conditions make it difficult to perceive sensory inputs, the brain is able to accurately calculate its own uncertainty in interpreting those inputs, according to a study by MIT researchers.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
+  {
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "title": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds",
+   "source": "University of Cambridge",
+   "desk": "news",
+   "published": "2026-12-21T10:00:00+00:00",
+   "seen": "2026-12-21T19:04:59+00:00",
+   "description": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
+   "paragraphs": [
+    "Researchers at the University of Cambridge had more than 100 participants wear a 3D-printed robotic thumb, and found the brain could quickly interpret touch signals coming through it – even though the robotic thumb contains no touch sensors and participants were all beginners at wearing the device. Instead, the brain relied on sensory signals naturally transmitted through the contact between the robotic thumb and the wearer's hand.",
+    "Study participants took part in different tasks, such as telling different materials apart while blindfolded, or picking up and moving objects of different sizes and shapes. After a week of training, functional magnetic resource imaging (fMRI) scans showed the brain treated the robotic thumb more like a real finger, incorporating it into its map of the body.",
+    "Prosthetics and other artificial limbs are usually assumed to be disconnected from the body’s sense of touch, but the Cambridge-led study suggests this isn’t the case. The results, reported in the journal Nature Communications, could have important implications for prosthetics and brain-computer interfaces.",
+    "“It was surprising to see just how quickly people could make sense of the information coming through the Third Thumb. They were completely new to using it, but almost straightaway they could tell us things about what they were touching,” said first author Dr Lucy Dowdall, from Cambridge's Mind and Brain Institute.",
+    "Our brains hold a map of the body in an area known as the somatosensory cortex, with different regions corresponding to different body parts. These maps are responsible for processing sensory information, such as touch, temperature and pain, as well as body position.",
+    "Dowdall and her colleagues investigated whether indirect feedback – like when we bump into something with a ring or how we feel the ground through our shoes – could be incorporated into these maps while wearing the Third Thumb.",
+    "The Third Thumb was designed by Dani Clode, a designer and collaborator working with Professor Tamar Makin’s lab. It is an extra robotic thumb worn on the opposite side of the palm to the biological thumb and controlled by a pressure sensor placed under each big toe or foot.",
+    "Study participants were split into different groups. Some sat blindfolded and judged pairs of objects through the Thumb alone — telling apart materials by how squishy they were, or textures by how coarse they felt. Others went through a series of judgement tasks on the timing of vibrations felt through the Thumb versus their real fingers.",
+    "A separate group went through seven days of hands-on training, using the Thumb alongside their real fingers to pick up and move objects of different shapes and sizes, both in supervised sessions and at home in daily life. A control group did not wear the Third Thumb, but instead spent the same week learning to play the piano, to rule out that any brain changes were just down to a week of intensive hand practice rather than something specific to the robotic thumb."
+   ],
+   "lede": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
+   "tags": [
+    "brain"
+   ],
+   "evidence": "Human study"
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84T1ZMSmpvOEowSlhUVkZlVWhkVzlwLVpsOGl1Z08wd2x4QmY5cFNHaGQyeTM1bXN0TTJzNENRUDhYNmx4UGFESWlJby02Y1hMMDZDNzkwbGdnV3c?oc=5",
    "title": "Pragmatic gynecologic cancer clinical trials: statements and roadmap from the GCIG Chicago Brainstorming Meeting",
@@ -2720,6 +2815,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZemRUblRRbTdCUHFOazRwNlJSRmIzUm5GOTNWMkpBNkVTdTVhaVJzY2ZfdXRtdVJYX1E5ZFNPSnVTZTVqd3gweENIUUpjbEQzMGVNVUZlTG8zNFE?oc=5",
+   "title": "ADHD or Sleep Deprivation? Chinese Teachers’ Interpretation of Overlapping Classroom Behaviors",
+   "source": "University College London",
+   "desk": "news",
+   "published": "2026-11-24T05:40:59+00:00",
+   "seen": "2026-12-21T19:04:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "brain",
+    "sleep"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkNMTVZKZTZ5M0ZLSW9hUXRwU09xYlh2b242QmRkSEJLUzd6OE9sMERucXRid2U2SmlXd29vNHJsQlVwc3dTTzR1Qkp3ejVfNDhSblNOOFExM281Uk9vV29jSVBCaWdFU3VNaEdzejVKRTg4RkpkbkRiT21GTFo1SC15X0R0UnRUVWhzb0ZNTG1oZWhCQXowdTBkZw?oc=5",
    "title": "Healthy volunteers needed for skin research study",
    "source": "Johns Hopkins",
@@ -5225,6 +5335,7 @@
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQenAtUmQ5SEZEVjJmdENOd2Z0U2czTWJ0MUw1c3pOUnUxbkZyS0puZ1NiQUh5bGNQRVAybC1XcENLaEZlRUpTTExOci0wNzEwUmpnNzFJU01IMEJnR2lEenNIbC1WVnNBQk1IYXh0TVNEN0gweG5sR3RHUkNPenBHdEZMc0tKbjFOaVdsczBiOGlSRGNvUUJfQjZxSWcyVmo1c2l6MW5XMFAtYjJrV2VzWG10N09wSE1mNGpRbmJzbDJKOW5ocW0xbW9KMlZ6VkR6dVpuRmMxNFJwTUdOd2I4cUVwOFdiMTNtRVBEeA?oc=5",
   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFlXbl9ZM1pRM3NvamJuTU4tbm1OWk04Ti1kN3hhRGJNdmpkMldBSFp5cGdKZjJBaExKVE94VGcyNkFxVjVMOGNwRGNXQ1BFU2hOMTZ5cy0zME1vY1lDN2ZITHZjdVdMUTRkbm13TVdJNWNEWVlXN1UtRm1CdjdDeWkwZElUNlVfY2NvYnVsc1FsN09iRXVucVdZbm9qS3EwSzhaOUV2TU5aOVFSWFBIRnRLeVFPZHdSS3A1cXJyMVNRekFMMTJkZHI2bndpWDg4c2ZMV0k0czFyd2VDc09xd2FDUXhNbTM3NlgxY3BB?oc=5",
   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzk3RWdBZFpleGUzRmNiNDZNcjJ4REpqelF0djV5T05SUDNia21fbHZVdHdVSnFCNG1XaFNfd1BoczRSZjJEUUNOOC1XM1dVYkpwRHA2eVhXdzNkQkhIOTJpdExkUDEtV1U1UmJwdko4ck1WWmxFVm8zelpGdVdCMkl2NndFMU5SczJGc1hfM3Z3REVkV2Q2b2dlZmc5ekdWeE9SNlhaRjIyWlhPNFhWa0VZRk55b2w0VENzdEozNkpUUFpDMlNQY3l1NlRlSVkzXzJIdWtELU9qQnpRUG9RZUhnei1QSUYweU9hY3VB?oc=5",
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUmw2UVBEQzVwTm9nMG9oTC1lbTN4dG5qRkdtSzNjbHZzYk14bGF2SzVOUlhpbVBKSlVPODU0NjdHVmJsdEhuMmFiRExDYnZHeUxlNzAxV3A5WENaYlEtNUQ1TFpCa3JuNFBIN2M3WnM4YnQ0NGRPcGVCRDBMdWp6Rk9CTllUSjZ0SkRWYklyaFdRZmRfRnRBWHpPUWFuTWd3dVdhNVk1X0pkMllkMzZmbGoteVVZa3p6T2gzLVNZS0pKb01GSEloNm9Pa2lJZTFhZHA1bHh4MGVtRFdmX0dsV21oa0s2enZsaXRVeW9tZw?oc=5",
   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWVdhUlg0c3h5TjBaQnVkNHFhZUloLWI4VGtDaERpc2hhUk9QWWJpZHhlNEZvYjN5MUZMa2gyYkNjckRWbVdRbUlfVkp5SGVwVlVNbTFmc2FDU0JqTkd4SHBZSWRyR253RzlJTU5sZmluV3ZTejcyVjkwV2liN2J1UnRabER0SGFjZndZM2ZlRm5RdzZITDVIV0tFNmhhOE43RWpYaERWdHJ0aHRBOHpSNFlSQjRvUjJCbWVhT0Jvblk4YWVKMjFYUWdyQU0wNVp2RWRRSXVzWTQxbnllSE9pejNGcXdTcV8zR1g4LVFtOA?oc=5",
   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSnpNVWpIWnB4aGNORkl0cFM5UWxhZnRHNnl5djZ3amx3WGp0aFZLWF8yN0VReHdUa19pYTVGYmZ5ckU4Sk5zTEE5TEFUc3VYUFoxME9ZRUp4TWZBNmRSWENlNDlxVXNPTS1uZTQtcGU2QmtzNWJsejBrVWdWQ09oWEt2NWs2Wjc2V1dXQUoyOWN0ektWdWR2SEE4Q0xRbDVaSFpKd1VCcFFqRllqaDcwYTRlV0NBa2U4VXBkdW9pUk9FbFRLYzNDSkpMbmQ1aHNLby12SnVPWGtrVjd6Yld2MkRxeTZkcEpYMkRxTUNkbw?oc=5",
   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWDlUbUhiVFhYNEdKRi1EbG1sWTBhajJ2Tk5YZWI0d1JBOURHaDFEV2lKc1gxd0xKUWxwX1Zob2Jxb05RZlJna2c3QzRCYWM3aVdFR3lwbU1PN2NpdW9PdW9maFJEczgzREJILUs1SFd1dWgtQzkyV0R1NHBLTXVoQW9pOExzcUpwcFpwSWxMMWY4Z0ljY1FNSjhpOU5RbDk3a2tHMFhFNjNFVUZRcDRVVXcxb09qRnRTQlBJejE2Y1hYa1RTZnliN0hGNTEzX2Fsb1VjcmVVcjNGUXBLVzFVcEoxRWZhaEJ4WFNXa1RjQQ?oc=5",
@@ -5269,6 +5380,8 @@
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zVEJOVU5FYXJ0OU5peTZNSXIwYVF4Q3NlN2xBcGtBZ1VTcDdWdWdRSHQyMEphaTQyZV9tMEU1RTZmOEZfZDFXMVVrMmQ4aXQ4?oc=5",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mcXpHWmZsUVlsUmVaNjlxZExfZGx6YzIyNzlzTzVLMkgyQUF5YUJfTlJjTTl5U3l5c29XN2tqTm1SSTlwVkg2LTNqLXBNQWN0?oc=5",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XajViRzU0cm5UV0ZaMnFyc3V5Zm9KM2lrdFZHbGQ4enVyMkRCQWNnRE02c2d5WmMxYkRydlZROU1tbHBIZ1NZNFBQYlFfcEs1aVE?oc=5",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kbDBkSHM1eGlpUWpfaVI4OEN0bHJzb0pLR0tOX0RDVXRqZks0bkFJclJBd3VTRjRNLWxBeGZIaWk1TDN1SDAwaGhsbW9ZbzIxNGc?oc=5",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UNnZiQ19IZDZjd0E4LWYwbFdkNlItRk9FMFpsWFRtcU5CeTRDQkRoOE1qOUh0c0h4eG9HNzA4OEJFWE1tX2NsZmtRWmx1Y05pc2c?oc=5",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2c2p5dkZBdERKMU5Sd1lkbWRHWTBuV0NlWFJOOVd2V3ZYM1A3OFNuQ0VHU2w3dzZIRnJkbDRBWS1qdHBRTjRMTk5aNmVSUTQ2TlE?oc=5",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUWEwzNDNhTXBIbC1aZk9sOEZYaDlXY0JkWE5RNG41YXdLSlhJa2o5d210MTFUc3lhbjd6dnNRcjZWZGtDa3A4RXlTdUlYNlU2Ymc?oc=5",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Gczh5cUdYVTBQNEItMkJmOUtIMVpOMHJoZ0gwWFlEVzhQOVZWN2V6RWJSTUtMOVo2dVM1YXhDRmp5NXJtdGtLR25NeG43SjRCRmNOZHEwVQ?oc=5",
@@ -5405,20 +5518,24 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVDY2Qlgxb3MtaWtvSmNsNU9Hal9tWVdydnE5RUJRWkZzaGZ0OFV3YkhfeXBxWWpLUmM5ZFlzbnA4TmMxbzJJdmRHaFo2UFVLZ2NERkUtR3Zmdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Mdno2NDlkUUJ2QmFqQzlHVFpGVzhrRnI5Y0JpQzRLOEwtSHlVdUZxZ2pXTzlwS0FWRDdWS3FYZWFXRUdyNjY2bVNqTVdxU1JiNkJVMC1jekhFZw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NRG1yOHo5cDhqTEpsb3lfSDlyaWNEWjBTWUtOUGtKUHF2WlFqU1R4TUFwMlRqa211bkgtempkZnFTVWxCWms0Wm9Yc05zcXJrODhQN01sOWNsdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PMTdyWnVmTVFzZGdYMDRNUlVqcXFxVmlEZnVVNEpERGs4aEN2TVhfUUtxN1pXR0ozcFc1dkd0TUFXdGtpalI2NkQ5dks0QVFEZmFtMDFmSnF4QQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SM1ZSMmkzZnpQY05uT2FKU005YVJ3aVhSX292TVlsV0FqNnRveXd2OVVwelBQR0pGTUZpbzU0Q09oTnJfMjFSNmVMYXo2dC0wQTVTYW80aU0wUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZRTJqNk1DdjZWNEhFajFSNDByeWMwN2xwQW1MY29QMXBTNVdoNUVtTF9MVFpzX25OMFJXRF8yMUlobk1TMG1URVplME9UeTl6Ujh6RkhZTXQxdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZUtkY0l1MVJyd1Y4c0JKd1BJQ3dJYkJPRklubzJXcUtUNnQ5VlFnbTlKZW03QTZlM0VxVlU1S1ZXSVlGazhxZ3M2WFlqVDM1eF9zTjg0QWJUdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVkppaVlEUlp6S3p3T2laYThsbVpCaWJ0TFRHLVFGaGJfaDFOdGtaQmFpWFpOajJYREh0b2YzQUxZd3AzMS1hQzJkbHYwa2lvR1lCUWR2Umw3dw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdnVZWEh3RlF3RUtZZzRnWllzR2ZCRWV5eGV6V1J5NzZORWlTX0lEMnZpMngxTGpYWktjNGozTW1fWi1TcTliVnBUNmp5QWJyd0JQWTBwRUNJQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81VXljMTA5SF9GWlplUTM2cTlZaEZKUF96U3JFN1c3cDhRTWJYVHZnQXlFaWxrNkxZTDhBcFloUS1oZzNfUmV5M0NzeTNXRnp1THNHUkJEbExodw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92N1JYUEY3di1fbTQxZEs4eVI2OXMyYXpxb2k0WXdxLWVCZUlfdVA2OUd6RmlmaVdibS0xQ05FampRTG90MUhCc1dPTzhyaEotNDVPYmZ4WUZJQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93c3luSTVNaGFjdUg0SUdONU5PdzhvY2RTS0NlTTlhUk1aazMydUdfakZFZDAydmN6U2hFQWdyY3cxbDNWNnAwTFlvMTV5RFg5RW54dHBMS3hLQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BLXdYZUtoV0MteHJSQXhjNkg1OW5kb0tuUGpobHh2cnpTUk13Sng1OUxBbC1mZV9UYklPUXM0V1k0a0lDZHR0a1RCTnlJZE9heUVxUlpHV2NtUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZ2YtY1VXaXR0QXI3anZNQnZXQTE1VGZXQTRVV3lUakZxSUdiTk1xSVVVekN5cE5KbExGMkFEeXBqZ2ZtN01RcFhBcTRBb1VoRGtwRHAyc0xYUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUFJoZU1TY2JGRF9xUlpmc3lwRXVNa2NScDJDeDlUejZIdDQ2RlZvelRfa1I5TUlzUUY1emZUZHlCY2xvbVRPRjVMUXZXT3k3dnRmeGwzdGM1Zw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aR3pxTjR0MVRTbXZJM3dkdmVvblV3S3YyZU80N2xYMW96S0xGUmltQ01DWDVKU25LeVJPTDZnY0piaVF6QmlaendBYzlTdElTVUZlTUlscUQzdw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jbnN3UlJ6ZVNJUnplZ0kwa3IxVEl1a0ZVR3h1ZHhabG1uTlZVYlpyaFAxbTl3TzNMOWZXX3l3ek96MDVjaVlhR09vNmRaTXJHQ0ZTT2g1SEhWQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uSERiSzR6QmNvMlhwY2l4cHNOcm5nQkJfb1kxd3VYWUhMY0ljazdUblVuenRuLTNhbnZ4QnBoWmNNZVJ2ckRSbzRINWVMU0dxTjJhazVYLTQ1Zw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vY1hOSjVDYklrSmFvTXNhb3lsSDhmZEJITmpocW90c2tUUkQ0d056bEI3bkMtanNpNkxlWGQta3NUVWZrOVlrWlJiSkV2b3FEd3RXM3Vlci1SZw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2ZkJnTUprSmhHSUdwQ25DYWZNcXVybkV1NlUxX0hzTXBoejhBbnVsSGFsZlJVakh0N0t5bWNfYllYUWpRT0NWNEh0Yk5KNXRNRTBSd0ctQURhdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtZU9IWHBvSzM2Z3ZySnAtUlZOQTNab0hXWFFZaG9QS29tYkF3Wnl6aEZDNGtwc3BTdk5ZVFAyUXNZX2dqWFJEQ3hiSjlmY2NHb216N09OOGhWZw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwUHp6Uk0ycEtZSms2QXo4d0NHLVlTcFRPaGc3VlFnaG9LTXNQY3lfQ3BBdDVSUnBvQm4zZzRhSFpNU2tjM3pteWFyRm4tRDhKczF3M1VKRFZ4dw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTHo1azJ5SFpCYUQ4MDZlRjdabTJVckw5VkpjdktULTJOYzVfV1RySUdiZzlDQXlsZ1ZfYTB0bFR1ejN6NVl0YUc3TUNCcEJfVFJfM1dVeXhldw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbVBtQWt4QzJCRFlRVTJCQ2xCUUdyNTI3ckpBNVA3SVd6X0p2X3N5bmdPT1UzU2dMVkNQcUxnWVlHcnIxajhtX3VQN2lHRjMtVG9hUHd5elMzZw?oc=5",
@@ -5427,6 +5544,7 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGN0cxbzVMRW8tYlQ0MmQ1OUJhSHBoZ3hxS3BocEl2SWI4UXVmSGpKWG1PelhCeG9Wa2ZLcllyVDRoclVzOVM2bUt6UHRSdWxZdkhjZ2pjdExZQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPd0FHVDNDNzVGdzJwdmI4RzN5Nml4N1I1UjhEak5GTlVyWmVvXzB3cENrcG9oZGt2ZGZDcV84M2ZfWGNWUVJ3WktZWUU3N3M2aXUxSGVoeWZPUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXc1FMd0ZZeTUyZmlOUTJZbV8tWWlVTGFYTmdUSGFsekFOV3NoNFVLWXNNUjNYMFd2MkJDaTFaaEVvamtXUU1Lc3MzZHlTTEwxTFVHVkVhY1dIdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsQTA1QVBQSGhZNThCSFJXMTMtT3hoNjh0dXhVajhUSHk0dDlLYy1iRk9YbC11Q2xRMmJibFVFUHJiZ0VfTWZhbElnSmUyQXctZHExcVl3djA2dw?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwNHVLMjV2NU1VUXdrTjVYcjJuZkZzbGlrRzd1REdUMTBRbWh0Wk45UGdwLWNTVnZMbGhwd294bE1pSjBJYU9rdGRpTXpCRVp5YjhmNVdwLXNhUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwRkdhOElJQTRlbmQ0cWhKdURpVkd1WjdfU3FLNFhaTWFyOVdfeTYwbkdXdjVJaEwyNWREU05KRGgzV0c2X1dqaFhMVC13TnhIeDgyWUJPTVkyZw?oc=5",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11bDFNQ25taDJNN0dyX1FzX1Z0dlpDU1B0Z3JnU2RkY1B1cXlQTkNzcU90cXB4V21UaHhHTl9pZ2V5aVY3aVVQbW1QcFRaa05RcndLVTlDZGV2dkZJOGZZ?oc=5",
@@ -5487,6 +5605,7 @@
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2c1l6RVU5VWktWlNJQmRaYm5CVkN3bXBBck04SGQ4OER1R0RCR1gycXpINWNNblN0NTZ4YjFWd182X1A2Qmx0OE9ya1FsUDdPMVJPSzNXcHZILVZmUkprSg?oc=5",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBubTBMREhiX0IxVFpjTFVCek9IQlExRkNoY2ZDdTlSMDdEQmhYU293c1NrYm9PSVNJMzdUcEpuMXZIekplUzJteXM1cEJFMkQ4bUptNXJMazdmWWM4eFZLVw?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zQmMxUDdtUnVQLW05enNnSkxLWWtHS3otYzRaUmJBQ0cyUVhKajVpeEhJSGI5Wm5JZVp4b2dUSFVNNTVVSU40YlhXMUwxeVg5UEwzR0M2R2ZVTS1lT055MVZn?oc=5",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12aTFJRlZlcWdqS0tENTJzanBEMUFZQWNzc1lQS2kwci1CRFRQVUcwbXVXNkNWbkphZWlid0FlRTNkVkFjZ1hQcU5sb3VVQjRnNnMzZHZJeFhGLUF1UmRDLTR3?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NQzR4RDJXM1Z0c1NTYjNXTjVweHlQdS1lRTRJT3VDNjhjMlZObUZCSml6M1VleEs2X3ZDRWFLUGRWUWRNbHZIQ0VfUTBEOHdEdHdGQUZrRzNMUHE1UUlFQkRB?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ST3JDZVdidnJLai1QeWNwbHRRX0RrVk1mdk1xMGFqZ3c0OG1OUm1NekVxUU5sN0tSaFR2akwzYkpPR01zT3R5Ykw1WHNCS1g5b2VrN1IwbHdjWGxkVUlya1lR?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNElCb1E1ZEpDQUN6bnlndUtrN2JjMmhyS0lDVG96Sk5hNVZHa2xKUWVLYkxkWC1KVU9RYnpMUWNETHc1V2loQm92LWhFTW91MmdBWkZIUmJ6aTBabk9mTXVn?oc=5",
@@ -5556,9 +5675,11 @@
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvRnRKUUtIYy12S21PU29fSzFxZUxfcGFpamVCQkxEc0xEbWs5OURKTWJabEV5a1pyZ3Q5ZENxcTVQdnA0ZmlsRjdzZFZjWGNtRkpIdW5GMDhNbWJhTG94d0Q0TVh6UjdQR1Jn?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdWhuVUM4c09tNU0tVFZDc1JqWEh1UHhkWlhFeXhFZ0Zob1cwbEs5eEN0emdrM2ZXYlJQVXBxUjlhbnBMY3NDVERPcy1WRndyYVhWaU04dmV1MnRWY1ljTzdZSWVjcEJS?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13V0ZvNmdfYlBoMzM4dEpCdF9WWTJDc09QT29LTW5ySHJ1ZUNQdWRxamF2Zjlsd1pWV1dVUDh2ZFZrZFhiUlU3T2w2dFhEd2dUNEl5cDBOenh1S3YzTmw5ejNGV01EQThQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iSDRaems1OUhhdWdzRFBybDBHY3VPay1fYUg0ZE5TLUhfQ2d6VkJoSWNxSnRaRXcxdkZsMnZ0R0pFcEJKRnNybHEzR1BsdzZMM0NoUHh1ZktVdGJIU0d2dmxIaDZySWVy?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wV1VGbDhWNTlzNHhLaXdMS0l5eWtHMk1qaU9vakFkSTVuUHpPamZjMHF0NFF5cE5fX3h5QzJUR2t4MHZpS2lSdFIyTmFQVjhhTDllcVVGUE5IWm1adFFlQzd6QWh2SnZy?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVmZXVjdyRGVDYm9oRHZIWkpOR2d1Ri1DZ2xaMEtnaFlNaXpId3VQVGhnWjZKUWFKVVRxcG12U29ZWG04X3dlUDV4WE9NbmhmMWFqOHlhQWlmS0sxcHNsY05WcVM4dHBo?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLTVPRHl5aGdHcjh4eDJadmNMSWhja28tZkZIMmp6S1VVYVBKNUkwZTV1QWhEa2dfZDFwa2l5LU9ud05xRElEYTJyaDVBQzRwRkl1OFhxYmRrYU96eHpoZC1mQUdNaV9Q?oc=5",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UeVE4RUk1MFRrY1hzWTNtbkJfUlRjSHRJOGFBMkNVQWVTUm5WYll1c2lDaVZPaDdFbVZJcG91OEsxZ0dWQlJnQjFDTWl4cTJ0TTdsVzRJZEFfeTFDZElrME04N3NSVlQy?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZkFjMVZVZUFleGttOTZIOU9PcGV0N1J6OFVsdWFTNGNuN3VjUFNuT2RYRWxkQy1MRUNWdmJVRGtDQU1tb205aFZ1a2pHbzVyNFB6MHpBbnp4VmtGbS1Nd0pyR0dhMURy?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qUUJQZTFKZDFWZVJhaENndS05RnBmRVpHR0N6T2FwQ2l5LV9MZ1IzSmxmS2pOdnNfbzYyQzA1NVc4ZE1YOGZHcENGV19wWTU3UWs5RHEwd0xwd182aE5kSDRGaGl6dVpE?oc=5",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRXdaRlBOTnk5eFpyYmJsVVdlMlIwem4wb1JGdVFHdjU2aWZtT0FTMEEyTjk5bDlhb2FuSDd3SlV0TG8yRnZCcjBnNmtIZlNxNk1mejZhUTZaZkdGU3c3dmN4ZnJBYnVY?oc=5",
@@ -5623,8 +5744,10 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBadEZjZnBPUFJlYmlFd0wxbzNjSUxfNkZIOU9zblduRUpiSGtIeVdRWW5ycl9qdXJGYUg0dERxZ2xscThLd29xTVYzbWEtdlZBUF9tMzNBeV9DR1Q2dFZGbzFZNklrVG9PZmktaHVrenNNUQ?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBiTVppYmVIREFzaTZHR2RER0VFOE9pWjZPSW5nWnlqZTdyb2NBV1dlQlE0RDNyRHdwMG5wTzNuTWt1X2tqcm56cDY3OVlWNVpYTEhGNGpKMThCa2ZOZWNVTWpCTWFoZjJXODIwb3NTM3BIQQ?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTFByM3VQaTRHeWxhckZSblc1RDhRX1hjRXF1bWNhTHlIX01KQmVPdzloOTJlLW94V1FUaU9qVHRTeDI2VWFrZkJtNDhGb2RpNFNBRGYyU0lkb0Vtd01hODZ3WnZqZkwxNkRMc0E0SjRsSHI5Zw?oc=5",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yaHNkU21UTDJYY3E1M3ZGQWVqSmd6Zk5XVF94ZVFYY3QyODk3VGxfZWJxa3MtWFVQQTVBazU2RkZGcjY4TS1KbjBwTHVaT0F4N1N0b01mNTdfSFpHbFBwS0tzcDBFejZRc0x0aE95ZlRmUFNRU0c0?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE15djBJTjAzNHduZFRLZjVxNzBUV3RFTnl1eEVEN1VhUG55SGE0RDBRMWdoV3pXWGNCa3VRLUZoQV9zUlh5MmczaEJTZWNLMW84RFhjMkEzbkRNYmRiX05XbU1WWndKU3hRbW9LdnBsNHJCZ2ZQODdF?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1URFBmOGk1TVFzT2NwRi1kQWZkaTFQZjRJZDFpaDVkdjNrQU9Xd3RkMFpwcWxkeWVveDNUZDRkc1dIVUVVRW1fVW51WFdnV1VMZHI2dUVJS20wT0F1djViYmIzWjRvN056eC1aYnlCSld6amR1RHZZ?oc=5",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rT0J3alZ5S3dpYm5pZWZ4akJ6bEcybDRKdVUwLXVxS01Bd3kxVEdNSUJJdUU0bEdfM1lIalljUm43N2hlR0p3MzZiVHRiXzZqYlR0UUM0Rm9JaHNDMk1zcFVsU1N3c2pUUnZlMjJkMWFyZE9Id0o4?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE40Mk0zdjdoZG55Vmc0RWJqN3g3a0RuSktaV0lTOEZvV0toZnFzblo5QVhuei1zX3dJMU9RbE1fSS1LME5sNEV3VVdtWF9qZEIwRWFaX0I3d0J6NE85WWJIQTUwT09QUXlScWZaWnFSa3pnd2dfYVVB?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE53dVZKVVlEaFVJQ3FtcGVKeWJGYkhEc29JajdqOVA1WWptNzhYWUNsLURnYWx2S0stR3lxVElrRmI2SE9QOEhfdmhSa09nMGdXUnNzQ1kzSl95TTRxVEpmd0VYYWtqNXQ5V0tNTGwyYkxsOGE3MVhv?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEpQdEo2OHZ3RFFWZHd0dTllZExMZktSblk0aTlGRTBvY1d6bGtHejZ4cWhvWjFqTjNBY0phRVIxZWRqTUJpNnhnSU9WSHVhX3pZYjdOMDR0b1FmSHd3SUJvckgtcjBLTTNoNnNabWVTUmJaOFJR?oc=5",
@@ -5678,6 +5801,7 @@
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6RmVFcXpvRDBJX25EUXBjUHdFaTYzdl9ZeVBjNGQxRmtQOVE0VnNzMnB6a2tUYTgwQ0FiRHNycG85SXNmWXRHaTlkSUF4UW91Nkt5VGdfZEtaUmJnMlJJcUJpaHhrV3JRd01KOTZpM0pBZVJqZDBCb0Fn?oc=5",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRUTNhQ3ZJcTBCbDdxRWo4S0JYQXVEWUpPelZUcmVCejVxdW11dlBHVERsQVR4R3BPSUxxN3lqSzBZY2NNaGJ4ZUVkVExEWkJ0eDRuSkwxZHJRZnNIREpNalhmdG05anlPQ28tRmVoWHZjLXFTN0pGRnlB?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mR09UZUh2Mmt0TndFMC1LUFpPU0tFeDl5OFFOM0dVd1paNExGLWhlWWhyTFM5Q0UyYmxLeUhhNnBNdHNBdEVEd0N1VFREcjhJU3BjaENMY1FSZHFCek5Xa2hJaFNHUy1CR0E3UHU1X0dGOXBZX0NCNTJKYmZiVTg?oc=5",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RVURzWGVRQ0lhZU9ibDZfMlBHZE5oMnY3M1JqekJyQjVjY01WeVBJLUpsREpuVGViUUY4dGIyS0F0RTZKal9EdGNxd05WeDVsYzRTcDhkR3J5YmV3QXRBN3RBVEJkWHFaNzJ4SGxOQVZtNUZfVEpoQ1JqdEdpeFE?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbHBoaEVUNEtJVzFLbVNnbFR0eFZDMjBqTTlMaG43ZzNxRS1pVzZ6WXlJMDExMTNjZ1BVQXVJTDk2WGgyVTg5c0YwLVdMLXpkNGVMNUdXV3RpR29hZDJKelowVlhpQms2WlFEcDNkNVhMeEFVMThZX0R2b3gyVkE?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jZnNDbTRkYVlsT2QzNUpCOUhnQVlTZHJiUUhtSk5XdjlEOXBGZ1UtSGVhRENtYXVKMFVWVEE3d2ROZzVVYklhTl9oQjIzblZtalNLbTNCUFVrTzBwZG0tSFhHREtTTjM1eWFaTVFyUlNlNWRRcDlKc0x2d0FZRWM?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVXM0V0FNdXZVQkk1VVBRTWhaaEFkMnYxZHc5UjgyaThFRC1GQk11VGphQjVLVExPRkV4R193NF9DMXVnOV9ZR3YyMWhJZ3p4S2gwb3FQUlc1bXZ5Z2VrWlFjNFZRVzRLazdDVnMxZWtSNWotQ0JSaUpTc0ozXzg?oc=5",
@@ -5749,6 +5873,7 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWRPQjRlTW9iYzNRLWNqYVBoX2RwMU44Zm5Nak8ySHgyeEZSUFhJS25lNjhEdDFoekhJeXdpRXNjMWRqSHpsZ0o5b1hKN18yTjlIZTg0LTNYOGEwM2dOVWlXNFpOcmlwWnJqei1wOWUzaEZoT3pYeTgtcnZNSDJELXJ3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMERHOUZWWWRhYTA0X2stMlhMTHZzY3laeEI2dGxrZkVaelk4emlPck95ME5mcWdUY3lIT1loeVdRMHMyUjZSaXFPNmkzcUphb2tEQkhTWkU2eENDZzJpV09qamtpVDYxOUJKeGQyVmZwUXJhNl9PWWU5c0dHTTdfQWZB?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmtfN1AwcmtBVG9qOXJidG02WElNbE9IaFJMMHR0c29LbGV5RDRUa3ZnTF9ndmRDek9MbWhZZGdaUFpjWWNTeHV4dURHcTJYclNqbnBjNl8zYWY2QzRTRlVwTTRXak9FYWtxLTNCNUozVXFiWm8tRzNJTGZhWmNVZjZ3?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU19yQ3pwS0s1ZENRSGQ1V2twMlJFWnR3czJEYi14ZHdJelhnZ1NVWUJLV05WOUV5bG5fQVBzS1kzU21sNlVLN2ZsdzRZOXZRNURnWHROTGo3MGMyNUFuNGdpU08zTkxQeGVJSFdKMzNsMkxPSk1sTXNYalJGa2d1SkJB?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHdRZElNYTBIdm0zR2RTVnBtM2Rmc1gtc0hhQmp1V1dQLW03Z0M1cGhqb0xyQ1g3NnBMVExlOW1BZnZZWnVPOEZWQ0szZ1Jxbk0yV1FKN2Zad3BmMVZyWXVtWWxNR2pCZkdYUVZyOUhRbElKN0RuTU9nV205elY2LWRR?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1BoX2NCNndNcWs2RlVTZ2RUWm1QaTFrak93RnRYUlJqQ0tCVlV5RW56MmRvS2xqU0xwZUdmc1FIX3o4U05xOERXbmljY1dfdm9obmV0LXJGbC0xTWVjb1hIQ3pZRWpaRElpeDdBM3JJVWR4RTQtaFM4cWlaZzRXVHJ3?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVDNmX05SUFlVUXp4dElaeTE1NjVKN2dtc2JjNFlEVXdERGE3QXpwSFBkekROTHFJUWtWSnVYeGNCS3IyYnBSM01sMk9lX3dVWXpZMzJVbVpQWXFMM1ZsYWV1NUV6d055YW9vYXZNOFZPM3FnTGF1Rkl5QkpqYjBNQ2t3?oc=5",
@@ -5788,6 +5913,7 @@
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWF9ZU1ZsOVBFSk9wMm1IUTVOaDNvYXlyMnNOck40akpIVVVTcUtWelhDQ2NHOVU5OHJ6S1pfc0hqcE5HUTRfVDVORFJFbTNkVHR1VTYzMklTRm1zeURJdGlpYllCRkFnNlF4OW0wQ0FrYmVrVDlaTTZ0cFZNVFV2bHdURGs?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQckl5Yk1KQ0tVTGIydjFfd21wLUpjcVBMd1JsZVRYRy1MM1pYS2JTa2UyaTA5SkppLW5hV1ktNW42cUNmaUlkWWtlamtmM3NBSTQtMG5iXzh0T3k5dDNhYjB5WEFsVUo0X2JndU9HdEEzczRmVzN4TklqU0ljakJ1YkpYdGY?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3JqQ3pGZm5ReTJ2OGg3VjlIU1dwVXBCQmJZeXRuc05PeVhZdW5sN3dNSEVvZGlXN1NpY21EMElvcUpxY3VVVld4bWVxV3pWU1hfUFpiRy1fd2ZHWXYzc0VyeHBySjVfc2p6UkZGb0FtV1A5ZVlKZGN6c1dtTWJYU0lIOEg?oc=5",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHphSkhKaS0zM1UwZTM1SnB2ZTNEUVMzOFNBaWVTMEFwY190aENZdU1PZk90T1doNVBGSU1RRkV1UjZQYkp6azdKRGtDOTFXenE3S0pLeElRSHhvejRVd1ZBM2xJMU5vME04NkJoeDF4Zzk4OWxneEVLSnM4b2ZuTFhKSVc?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNam1KVDFmbVdhYVB5aDlMY2RyaUpjZjRUMHdKcDdRUnF2SXlQaVkxQ2ZmNi1FUl8zQnlfQUJRcEFnOHJDNm4yV3U1ajFTeWNNSFFHTDI1TEI3LU9RWTh3T192bXZEVzhQNkh4ZC1CUEdRb013NEtRM1dFM2xRYUNxV3VPOUwxUQ?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblZYM0ZtZFZHNDZpVFFLN3FOM0pHcVpFaEpfSjBTS3BkblNDYkdzT1dXbTcyQjlZVUNsUC1zaTZLVFZTdnNpeXI3M29ub29UNjZLel9fZm82ZEpvRGpVdVNnOV94QUpaVlB6RWdCMmdwXy13NmphdHlqbWtlcEtaNDlrVDhoQQ?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFBaTGd0a1lsNHZZNWI3YUFiMl9XeUhGWUZLbVRwQ0ltbjc0T3ZrVHhOcGFxcGc5RF9FM2x5SndsZ0RoWGZPQ2c2UGdJbHNWZ0hrLXlxOEF6OWdleUtjNENHa2lfdE1vREhEQm90M1hoNUV4REFpQU1pdmFlSnB3TjJfUUZ1dw?oc=5",
@@ -5801,6 +5927,7 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnVmS01ZekdLSFIxeHJjWjVaZzlHMzhxVVNWVnhrRVVKOVFqdXlZWHNCcVI5MTNBUHhqeGkwaWFPX3Zfd3N1VHRBWk5lQ0p4ZkRtQVNPbWgwRWw5bklnNndONkVLQkdvSHhsUkR1czRPRWZ4X2tDWmpXMDlpVVp2OHVHNF9QZw?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHE1cnBwRjhqNWtibE1zNU1mdDlaOVJ4dngwSUJBaXY0dFNxZkRQNTVBTjlRLUNWaEtCVERoSWJlNkUwaUFNTTZ5T0k3WWNTV3NlS1UtdnpNYzVyNUdMZzlpY0tRaWFjaFVhR1hOelFySnQ3azRUXzVJb0E4MUE3bnZWaFMwZw?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHQtdzZ4ekRDbjViNWlkbXpJMTdIRV9ldUlHZnE0WXZWUDE4SThiZDhCdVVRekk4TlpBa2NweDliOU52WDhRNC1GUGp2T3FIQjZ2cVdlcW1VTXhYVV9tWGhEQ0l2Wm1BTVFxS1E3YWg2SWp5Y1FhMkhmY3RkSlV5U0JYaWRndw?oc=5",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzFOSEtwbjh0M2h6cXFLSFlEUURMMW9XRDVyZjU0VGVudVdKSHpqZWhMSTJubWR4V2xrVTMxX2IzRV9LakNiTmJEUjBOcnhUa0daNnFHdjVYUnVoVGx2dENLbjBHdm9FeWUxd0hDNVVhVm9yOUxQQmRUNExWMFZzcHpQblowZw?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDMyUGFvVUxQb0EzRVdFUVd4Z2tyd1RXRHJ1QXk2RHRNTlZBQXBSZzF1LUZ2WS1xeUNaRngzWHNVTV9JWklKN0t1YmthMHA2MFVVVk5NNmF6RFBtTkIydmRIZmdTcDl0bWxCNjAwTFNtLXgtWldfcjFlZ2tBdDNUV1VYbGVFZw?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQazFXMUFwUVA0MUZJWXI1eUk3WWFjalJBelNMUXRVMEtzWHgyVUJZeXlaYlg2N2dyZEVMOUlvd3RFV1NOeWNRZEprVThNbXc4WWg0bXlmQ3RFRnZJZG5CbldmdGlFMVlWLXMwN19MM043Y3hQX0JUemFCM2NSelJBTkdjbjJTZw?oc=5",
   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZ1hGUEhZRnNuVEdiMEhUVkpnMmt0Qk5DMDhRRUg4M2JBTDBzTzkwcmxLQWt3Y21JNjMtMGY1M0RwNEx4VWxIbElDc3JJblZxSnk5TDhobzZmVll3XzBZNGZhQWFmeXNYQkQzN3VSM0ZhalNOSnpxdFotZms5dkhHYU5pMkZ2bDU0X1Z5ZUZhU2tNN2Nwd1ZTTl9EUWpvb1RUWjFwdWlBbGw2a0o0Mk1YeFRPOEZLUkhnbm9yRVJIQlkzX2h0cXNsdXZLc3g3cUYzQkdlVElSdlAzWUN6bVU2Q0NHd2pfLVNzNHlodjdseElGNTQ2bXpBa3N0cC1jTVNza2t3LTVR?oc=5",
@@ -5818,6 +5945,7 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRzRfRU9WTUxXak84TVRmSkFFQmJiZi1XbnVVZ1BmUHJSREM0Vm5YQ1h2MWRmNDkyemtsM1dWeVhBUVhOMk1sTTZ0bnV3aEJwRkstaG9INEd5aTNXZ1dYWFJMR29zcWtCa0xCN0JTVUt2MVJPby1hWnNxSDBHWHRhTWt3RDVBWjQ?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjRIZ3RsZXIxeGRiN1BaYkpvZ21HVUxWelotNWx4Nk5iRk40UnZTNHpqNDlJWGtrcS10d2hmaDlNVEFrTkhkYkVzQ3hTUjN5MnJ6enNzd0cwZEN5RlFYTEVnUzJVazlpZ0otdWNLN2ZTZVVPaXRrdUd2am9MNnpvSTd2dzNCT0E?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEFDamVWb3F4SFNBTVh1emM3el9VLWQ0ZWF0Ul9xS2dkQlJFeEMyRlZzUjRLTTJYMkt5UlBONG8tWjEzT1p3Q0xwUEFublFVRWN2WTktU1M2ampueHhHUzBaWHlCb3VaVVBmaGU4VHNuX2psS1UwT3hBTWhjeWpEZkpiQ1VyYXc?oc=5",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeHRPSHNBNVdWYXlVbUNrQzJKUXFzWFM1aktOUXFVRWFGTlZwYU1DN3NBcjJuVkpaNzZRVUFaZmdrdDJhXzNzZ2Z2dURod0ZNdFNFY3pSLTVhMVNpS1V6UjR5VDhLUXRSd1FEcFR3NnUyWmNGNmlLaWhOaXBPbE41UDgyeFJZQXM?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODNYRWlQZ2VnT0tub2tMbWNRX2prcXlibGZRbXFBUGtrR2haY29TeWJLbWJ0Q19qNGlRS0U1MnFkMkJ3cVBxYXVSallpZThQX3dxRmxsWl9iUF80eWpFWVBQMkZBQ19tUGlwRy1VQ1RiQlVFT0E3UFlRS08wTHY0Nzl3NjRFYzQ?oc=5",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWdBZndkTmhSZ3ZEN1B0d01zc0dSMDJ0WThNV284b1FHUXZwb29NYnJVZGh5a3o3MGFObnpwYXNSdDhFdWwyRWFDWmFFeXpBTEtKTmxaNjk1eUtPb1Z0V0szUUNpQ3Z6cUYtWlBxbUhmSWVUNUszN3diWllQeGdBTjViaE1RUW5a?oc=5",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE1aT3FMT0tKekRlU1BUUU1jcGtMaDlZLVk5eHRiTGhRRnNXWTl5UGsxaTZsaDZfclZPWGVJWC1EdWl2SnJUZGNFQzV0UkpFRHZ0U2k0TzVESzJTTFJJa3czcnhWemFLa1Qyc0RWUGQycDVULW9lU2M2Tk41TjctQUlaUUFaQmNh?oc=5",
@@ -6132,6 +6260,7 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDBVVEkwX2tiZGdaS0dhV2lzVlR1Znp5dDB4MWoxTThycXpjNDRhb1g2dEdfX25OLVZ1bG11MmJyaVY0ZzdhY1JzYU9LV2c2RTkyelRESkNPTXpPM3BXcEc2VzdMTGlheFNGRnpYNi1nSXBERFdHaVBXb1BISVYyV0lqSlRBdWl2UVhhTlVmaWQ5ZnB4R3RhNTFlT1FEYW9OelE?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTlEYXI1XzBlMnBnRnNwMDhjS2tWNEcyMUEzX1RnZ0x3bWl3b0JlRjV1WEtVNE1sNFJjODB3UHYzanV4WWg2M0xnOEdkankxWEpGU3FYWC1zYXlKb1RhRmpfWFpGYk92QjNPZ1JoZmFVR1dRX0JLZnF0Qm5FcmdjMXdiUlFxNkQwdFBPRHVJaDR5ZXJRb0VOV0VINlFlZGlXX1E?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVRxOVpNY2JCOEJzXzFsSGI0WWd5eU1aclFEei0tamVjVE5SbGptYTZoUWt1ZnF6a0ZKdlVaUzEzc0E4ZUtfTktkeC1vOGNMNkduaXFnQkowTG55X0RETG1iNDRicFIxbXoyWWFJQ2w3LTRHNGJ1Q3pGbU9CRHZsZXI2N25UaXp4THJhbEFycDZTd3VFeldYR2ItaWNaNFB6U2c?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0RYQlhkNDRNTkpqcmRxbl9ROWpVcVJxR1cwdWlQX091b09qZ2xTVEp1VUlWZlFvRElSWE1Vd1NZOXRvSHRXYUxWclRCbHM4eUcyYjRRWGJoSjM0SWh1Z1RXbUR3NkJNdnZzbVpTUlpheTJnTUt2NDZHaGcxbHhZdzJRRV9sWVBlWXBjR20xSU81dU0yUTRRZXh2c29SVjJpWEE?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTNnZkdYYlAyeWROSkE0NlpRWENNZ3lHLXhlcjJSdFd3RnVad3Z1MFJqR2FvZTFVbG5BQXZrYUxaVGM5eWlWVFBFR2VLWEZaVUFXMFJXQ3VPVHBMTi1Mdm9XbHlKZ2gzOTVmSTcyc2NmTDBSTXVpb0doa1J6VjlsV2trRGhfNGxnVkdEU1RlbUd5MjRJRDBIWU5zQlM2cHNOTkE?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcG9EckZSUDlwcW1jQ01LLWF3cHFNZlR4VkRxZkpYS3ZmTzIyWWFFblhfZW91eVF2MVpqMXVJU09qbUZxTjR0a3JUQV9MWG1md0E2WGRxVzNpM2ZzaFdLcndwU0h6cVhfS2ZZSG44aGotc3NRV3hCbDRzOHhWSkt6ZTQ2d213bTB1bVZndktPamtINFZFN0FxSTJ5dldBcGVEdXc?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckI0aVVMVk5WZDNJbFNrcWNFUWpvVzJaaFdmQ0x1M1pPTDhjX0dMMVJJYVE3Umx0ZlA2VXBDV1FFXzJyeUpQeGNsRjJPV1EwM1VBQllJNG1qMFhkNFVsNjVRcHdEZVFXTVE3SXRaajlmUzZwWnpoekJHckdQcjFJLVhTd001d3pCdWpiWDllZTdnSV8taUpONnRONHptQTl5VHc?oc=5",
@@ -6183,6 +6312,7 @@
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHVhaXhudV9hWWZnWXBieWpJenQ3M3U2Y1ZLWU1uNGNNb01LdjFiUlhDZ2hfNDltUWlETWZJck5TVzFJQ2E1TkpLYTZkNkdEWERFOXZ4U0kxbVp4WlFhM0RkcVlWUDZCbzY1VDg1NzNYb1RIU2pFREFfREFScFYxRHdqSVA0YmdfeVROM25qNXRQeHpyb1l6T2xFalVNeWVUR0Jvdw?oc=5",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmZ6VDBKeFNQLTRpcm4yNmdmVTVPX2lWa2pTRmVXUkhlSnc1T1MwM1A1VTNMLWkyV0lfSFVYR0pGMDZ2M2tFVU1rZFM3cEo0REpndlU0MXpwNVJRUWlVR3U3dUZybE9TUndMaVNIZk5NcTI1VERSNUZ5Ti16ZjRJS0FyYlY4QVFYck5kSjQ4alBBdFlLZlJ1ZTRKMEc1b0ZSNUtSOQ?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMUVkR0hGUG8zbk16YXY0VzhXeHZCS2N1OVk5dGF1NElaZUxGUVVCQWdpVjZlN2s1OGVuaHhQMEZDMXkxbV9fNFR6RFBScVRLZmxJblJfa0RzbGNVWk1tVzB4NlR1UHhnZjZNU1pnUC1UVUdGQ21keEJQMUhNRmR5dVhuamdlTzZIcE5adk43Qm4xYzEzc2t3LVNpTWgtT05fakdWbVJR?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVTSWJBRmdIVmhkSndqWERMeTFsai1Kb3dGTXI5c2FMNTc0eEc4SmtnTUp2RGNyWVNicE52aW8zNXN1VGFYTG8tMzRyMUZEOGVxSXNBalFIN1Z0bk5oWDBwdFB6THNJOHFWZlEtNDNrZFBWZlczS0ZDNEdCVlZ4TkducUJzN2hoTnkzZU40Ull0cEtsdWgtejYyc3VHYXV5XzVPMHJB?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkxiNFNqc09Rb1JNdjV1OHdPNHlCcmFkVXBoSEd0eW0ySzl2WjhWN1psMktIMlB6UDA5TFVOMmpIVWNrUDNWMldUb0hTbDJaVWItZkI4UjhXT0dSeTB1MW12cDV6aDdueFNHV3RzQWQ1ZkNUSFN6TEI3UTFGUlhPMXVqUm1tVWZEX2taUHJ0dm9velBzT0ZyUWp3eXMwenVodnpqaE1n?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWJKYW8ycl9ZZW5EVzJuRlJUUnVoc3JSdTRSTVU3OC15RERhbzhmOTZDY0NpOVdpTnhNQjZsSzdFTTJneGlNLVRTcXpZdi1TSE44THJ3TGVTRnZRZ1JwS25QSWtRLWJNMTBJbFNUOElCZUJsWXVyalZRWHdlamplNHBwQU8zYzYwTjd5SE1vbkZ4aTZZRFU1M2ZiLTJocnpFSXUtY0N3?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa2hKSjJzVU1ISExQTll4akVzczhBQXVpTXZfRHh6V1FQaldDTGNzN1Mxa0lyNHBFUWlxYWxfdkhRSHlodGx2WDFJN21VV0RKUVhITVB5ME9JM2VDVnR1SnhyZGtVbGJNQTVzeXl2Ynl3WHNtM2wyTFZBczBNZ2hyYmpGRzAwVlhPNC1iMzdwRzE5NTFKeXpEQ0duNnNGNjNfSWxLR1VR?oc=5",
@@ -6250,6 +6380,7 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXl3WnNVM0Y5c0g1VEgtQWRFMlMzcXdYazhQc09zZDFnQnF2TVBkbWZWSlZXdmtXT3U5Mmpsa1QtLVdCSHR6eUdMeVlQc3dYWU5DdGdHQXFnZURMZkdRWU5qT3M2ejFLLVE4Tmw4SHJlN2toSTB5WjlOamRuS2x6M3ZNa0JmUkR2elZqOUV3azROelNyTFhhQTJqdGZJaEpQWkUwaGk0U3d0UXZ6?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWRTQWg4c1p3a2FnU2Z1UXNSR3Q5dFMyWG1PaGMzMlFzNnpkcjc1Qkc1SlhScW8taElMSUZoZTlHRFZHWHpLOVhxeU1jbzRxSXFMa24ybFhRRk1vNUJOSFZCdThuaERFQ0I1U2VsUmNnNUJncXZvallYZTJTVkpWci1jVGFVOWQtVUE4b0xsTnA1UkppdlN1MDhFQTdfcEUtRmZsNzBSeWktRFly?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3lTQ2pNYkFwaE9lYXhYbDN3SVA0ZUNnYm56eHFxN0VPbFJJVXRZOHFyVmRZS0c5SGt6SmNBRmhOYXd3RlNZbWdxTV9rNHRVNXlPM3NxVGN2M2g3dDctYkdmTUFuaUZ5ZU5nTWNWc2hFcW5URkpmUEpwNG05MlM4Z0NDQXp4cEZNSy1kODNqaVBEbUtMWC1mZ2x6aFZjT2xHdmkyVUpScGNGSGJl?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlhkNGRZbHFlX0d4U19lTnJVT2Y1ZGFlTXg3SFVVREZabnNONmxaeVlsZ2lteEJ2T2RRUkpiM2hESTdFbk5WLWNCN2FfQkRxdU9kZ2I3TXV3dm5zN0NaNlFkUW9hR0RZMDQySzdWT25hbnNiZW8zMlAzVGljRVR2dkVaV1BCRDdEQlFEWXFwMk1TbkVQS3hsamdwaE91cGxqcV9yUllfUlNhbFdhaGc?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEtlZWxYd2NxY2N6QlJwMWthYkpuSmRLczFrZTh4b1N6ZVd3R2h1YUVnallXbWw1cDRlVURJVGFZUWFkZEFWdzRsZjV0cmlKaWVWSmg5MVBRVllCaVdpd0xCVkVFVmRObnN1QVVIelFrT1E5bC1ERXhWbktsaEZfZFdQTHduMkZtTFpKZ1RhaTNSMmNmLTlpeVUzWFdhV2g1a00wR0d0R3NqNk9TM0E?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlg3cDlVY2JTemFYV2VMdkptUWFaZnhNdTc4XzllSFpvZVBFV3ktSE1VcWtGT2RLekUtNU9IaTRrU2I5a2hkVUNCQWhqUXlIc1J5OTlJcm00VFZGVUFKWjdQTUhvaUpPeDBTMlZDWHE2TF9qMDZsRk15THpTamszcEpCcHY0WmNfUkUtSDhmTF9iQ1hhYnpfUjR2QkhKUjVjTEdDSUhlcURMeEZmanc?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlpwT0dsMzB3cEFsbklKZFBTWjhFcVl2Rkt3STBMQkdTdEVGS3NSSldyVkpBMGtUSnVZcVhYWGJhb0paaVZPN25FaUJJckRUQnJmM1BvRUdIcUJQbnlDb0Mwa0NXRkNPUGFVcVN4UFI0MzBHUU9pTmJfR1JZTFdDQ0FDSWdiZFJ2Yk4yLVlYMDVQNF9hNk1RY3FwWnZZTVdkLTZnV1o4VHJEOURDX0E?oc=5",
@@ -6540,6 +6671,7 @@
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkZvaDhmcDJMY0VnQUl6VzBuUGpNR1dXSlhVTVY4R1lrN19wdU1rOVJjR080cU9COEJvcWNacHg5bGNLNEh1M09tXzVqOWgxR2tONHU0UmxXVmFWR0Y4UUlIdnIyckVzVW43QjhXNTIwQWkwLXJBanVsRElKUTA0WWhkQWFuZ2JJN3BxS2RQTkI0S1ZxQWppR2FFVHVRVWdpeVYwVF9wamVYQl9jbXZ3dGM2SV9HVTVRNDZzZGEzYmI3dFVrRGRJYWhRTjk?oc=5",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaHpLWnd5UmI4UFZZd0tJYTEycW4wY3ZmblVVMlozd2tncmc0bkxOa2x1OWhsaDBtSDBOY1FYb09MSW5pTmxWZVE5MmhQdlN0QTdIWTV3OXNPNFFvM0I2ODIyTjlIZC1pSkhSb3cxMjVVZFNjdFpSd2pDR0JKUzh6Sk1XOE84bEZ0RnRpT3duRkNxSmtoSnk4ZXRjY1EyVXRHZEkzODN5U2gzVXgxZ2JONWNkOS1KOFZvRDR2c3BTYkVrS3JiSkhDTlJaUkE?oc=5",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0g2Mm1xb1F4bGRwbjlJNnctQUswYzJoSVRqZUtHWUhCZFF5cTB6UUpqT1ZaNGxOOWRtOURvMGJTN3BmRUFlNW5fY2NBdnlVbTlsZl9VeFhrcEhKSlBqd0JKZHhYNHhySmZNYVhDQUlsTTZPLTRYYVA0ZlF3bVAyTUE0Ql94R3ZRZnVSUDNfcGdHcG43MHR2ZVRHRHpKRkUwUTBfLWYxaEt0NGNMQ1hPTUl5dHVGRWRPbW5Gdmd0M3ZuendTc05OZTFRRmQ1dw?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZUNVMllYQXZfRW1uUkZTU0xCa093M0dMU3UwbjQtdmtlOGdLeGhhcEI1UGY0MC1zLURNQ05SQjJ3OVdtT1FOZnBYSWFwX1o1Rlpqa3Ztai1pSURpMnh5UnRnUlg2SkNCMXIxa2tWbTFfWmZuN0JxdFZxNVptR0Vra2lzcFVYNTNXYk84NXlYLTY2UFFXVW9TSG1YNzVYZHFmdjF1MkdVME5FaURfWHMyVHpsSTNoS1NjUkJieFV2MmZsQ3lqbGhfZ2Vqbmp6dw?oc=5",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVNQSVFjTlJCUFBZejhUYU55RHFqX3VJbGNBVEhDNV9rY0phZ0lvRHhyTWR1RjlTcGE4YmRaOUp2UU1WWHJHV0RsSmJMRWhoRm1rcDVfV3ZOZXRvTGFjWnJQa1hCVl80ZnlIdG5EYzVzM2dWclhsNDVCRm1ITnBPWjlETVEyeEViTWlkUnFyWi1fUUhjcjhFdlllYWdmeXlmNjM3eUpSRDNvajV4ZVB3UHBCeDRZNkE3Mkx2YmNlWmlaclVSbUxpXzI1NE1CclE?oc=5",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZi0yU0E0OE9rLThEbUhDeDFVdUxwZHB3Rlh2bGFGbkhzMXJNMUNSTW0yTXZDQ2dXd1RBU1RkSjBaWXUzaU5aMkVoSmhHM1djWGNMVVJaU3RYSXVrT250UmZIT3NvRkxzNzRhV291eDZ4bk9NeU8xei1OMHI4UkRBVkNTUzhXNDR5Z2dkTlBrRlhCUWlGaE0wWEZJRTFLSWVXU2Q1bnR0TmhYdV8tZ2psQlc5M3dXVUNOSkdGQ3VXQW1JYW5Vc3N3Q2MxZUFNMUE?oc=5",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0RYRG1HS1ZRa09VNTBlNTBEYTltUTRtdnNqMUVraWNmVFlDeGxUS0RidXlWcTRSMTZadHMwUDlmWWFZX0hrWGVCaC1PYkkydF9FcDNZMjl6M25NUXlxcFJmWWpmN3pyeEdTcGMxUVVObC1QZFZVM0hBMjRFWE11SEE1dGtLYlRvVk9xUGZmanl5eGdRZFRuaTNqdmJCZ3U0WjhiSTNyeUt2WmJ0WFJtV1hRX0ZBVlNrb0drZkRHX1NTbi1FU29iQ29DV2xYcWs?oc=5",
@@ -6626,6 +6758,7 @@
   "https://news.mit.edu/2026/satellite-data-reveal-how-antarcticas-ice-cliffs-behave-over-time-1015",
   "https://news.mit.edu/2026/shape-sensing-sheet-digitally-tracks-movement-bends-twists-1008",
   "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
+  "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
   "https://news.mit.edu/2026/study-pinpoints-states-with-steepest-warming-trends-1030",
   "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
   "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
@@ -6740,6 +6873,7 @@
   "https://www.cam.ac.uk/news/cambridges-shared-future-building-a-stronger-city-together",
   "https://www.cam.ac.uk/news/from-awareness-to-action-launching-embers-of-hope-science-behind-the-series-as-cop31-begins",
   "https://www.cam.ac.uk/news/good-growth-innovate-cambridge-summit-2026",
+  "https://www.cam.ac.uk/news/philanthropist-jennifer-gross-gives-ps2m-to-support-sustainability-mission-at-cambridges-whittle",
   "https://www.cam.ac.uk/news/university-of-cambridge-and-cpca-announce-fully-funded-internships-for-local-young-people",
   "https://www.cam.ac.uk/news/update-from-nazir-afzal-obe-on-part-one-of-independent-review-following-the-death-of-professor-jason",
   "https://www.cam.ac.uk/news/women-scientists-almost-entirely-omitted-from-exam-boards-compulsory-learning-material-for-uk",
@@ -6773,6 +6907,7 @@
   "https://www.washington.edu/news/2026/11/30/november-research-highlights-ai-agents-hazardous-species-ocean-salinity-more/",
   "https://www.washington.edu/news/2026/12/02/uw-researchers-receive-1-3m-to-develop-intertidal-aquaculture-as-a-natural-climate-solution/",
   "https://www.washington.edu/news/2026/12/15/artsci-roundup-january-2027/",
-  "https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/"
+  "https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/",
+  "https://ysph.yale.edu/news-article/should-babies-get-an-early-dose-of-the-measles-vaccine-a-new-pophive-dashboard-provides-county-level-data-to-help-decide/"
  ]
 }
