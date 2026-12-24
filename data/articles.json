@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:35:28+00:00",
+ "updated": "2026-12-24T18:50:28+00:00",
  "briefing": {
   "headline": "Cancer, mental health and exercise",
   "period": "Dec 18–24",
@@ -44,6 +44,41 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+   "title": "Surfacing the hidden architecture of synapses",
+   "source": "MIT",
+   "desk": "news",
+   "published": "2026-12-24T15:50:00+00:00",
+   "seen": "2026-12-24T18:50:28+00:00",
+   "cats": [
+    "Research",
+    "Neuroscience",
+    "Synapses",
+    "Medicine",
+    "Autism",
+    "Alzheimer's",
+    "Schizophrenia",
+    "Brain and cognitive sciences"
+   ],
+   "description": "MIT McGovern Institute neuroscientists shed new light on the features and function of the brain’s signaling stations, with implications for autism spectrum disorder, schizophrenia, and Alzheimer’s disease.",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-mcgovern-Biotin-labeled-excitatory-synapses-on-PV-interneuron.jpg?itok=vw7tjgcK",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior — and when their function becomes distorted, how this contributes to brain disorders.",
+    "MIT researchers at the McGovern Institute for Brain Research recently revealed the molecular composition of synapses that act on an important class of neurons. In an open-access paper published Dec. 9 in Neuron, the team combined a suite of scientific methods to form a new approach for dissecting synaptic diversity across the brain.",
+    "“Although we know of so many different cell types that exist within the brain, we actually know very little about the diversity of synapses that uniquely modulate their activity,” says Guoping Feng, the James W. and Patricia T. Poitras Professor in Brain and Cognitive Sciences at MIT, director of the Hock E. Tan and K. Lisa Yang Center for Autism Research at MIT, and senior author of the paper. “Here, we introduce a method for detailing the unique architecture of synapses, which can help us understand how their features might contribute to a range of neurological disorders.”",
+    "Their work provides an adaptable approach for analyzing synapses across brain circuits, species, development, and disease to inform new treatments that restore proper neural signaling. Menglong Zeng is a postdoc in the Feng lab, a current Simons Foundation Bridge to Independence Fellow, a former J. Douglas Tan Fellow in the Yang Tan Collective, and former fellow in the Simons Center for the Social Brain. He shares co-first authorship with postdocs Jinyoung Kang in the lab of MIT professor and McGovern investigator Ed Boyden and Lace M. Riggs in the Feng lab.",
+    "Parvalbumin (PV) interneurons are sparse, but mighty. They make up only a small fraction of all neurons in the brain yet play a major role in directing the organ’s activity. “If the entire neuronal population is a symphony orchestra, then PV interneurons are the conductor,” Zeng explains. “They are busy directing which neurons should play, how strongly, and who should play together.”",
+    "PV interneurons exert their influence by silencing other neurons. “These cells synchronize brain activity by telling specific neurons when not to play,” he says.",
+    "Since impairments in PV interneurons have been linked to several brain disorders — including autism spectrum disorder (ASD), schizophrenia, and Alzheimer’s disease — they have gained the attention of neuroscientists. But in seeking to better understand these neurons, researchers have largely focused on their inhibitory properties. Fewer studies have probed their excitatory synapses, which relay signals that encourage neurons to act in a particular way. “A single neuron has thousands to tens of thousands of synapses, and each cell type has unique synaptic features,” says Zeng. He and his team wondered how the molecular composition of those excitatory synapses — which, until now, had been unknown — guides the behavior of PV interneurons, and what features might become impaired in disease."
+   ],
+   "lede": "MIT McGovern Institute neuroscientists shed new light on the features and function of the brain’s signaling stations, with implications for autism spectrum disorder, schizophrenia, and Alzheimer’s disease.",
+   "tags": [
+    "brain"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFVLSGw0Nk5NVm5MeWc1ZUZvdERaSmRtUGtMaXdBMHM0djdRTzE4SWRqZDBYeWdSYlBBcm1OX1ViQUFzMXFXN2VyY2cwSDJxeG9QQy1sQlN3SVJXc1J5akJOYkN0Q3BEaGkydlhYVndCZUlMX1lrZDc0am5EeWNyYUNqeDdLVUN3TGZibEJUVWh4UFlkLUxkeXJPdlVDUEUy?oc=5",
    "title": "Community-Engaged Research Working Group in Environmental Health",
@@ -5863,6 +5898,7 @@
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBILUVRTzh0cHhzcTRaeUN1NXdvc0lURzBTdy1XZzNYdmZvaVJnYmdTYjNUWGthTVhrQkhNM0phTlR4b1JQUF9uNnMxRE9BaTJHUDlLeA?oc=5",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsYXlRdkFmSWxoS25iTXdrZjFuZ0FsRUVVWTJhYmpIbFpBZ1I2cFRMdDVBWm9EdXR2NndDUURUdHJoako5akhseTMxVWJfdThDOXE4SA?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WUXl5YnVHbGtKTFl4YXpteHRsN0pNUUFRRzBpQWkyV2d4TVNqeFp5OUtNN29fem5PaG9XRlpoVGxlaW5NYUlpWGw4NDVtSnl2VWFIU01B?oc=5",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUjFiV1hfbmNvTTA5UlltTG5FYURBbkNxUXJWVVVfaGtPb0hXYW02OFJvLXNNMVpzRmxUVlQ1aFlCSUhoRDNSTnZIalFrdXRaWlZ2bEFn?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pa2JVUE9Kdk45TGkxdERjNFJjZG5rOFo2VzhtT09HdzBJMG5haGtTTVlEeFl0RU5CZm9lVUZVS3g3aXlVUTBIeG1yUU1STTBGMGpFeVlR?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdWtraFBRU2NDOTF0NmRneWs1NUtKQ01IMVY5RUliWm53N3NnVmlVb2RZNFBRNktveThOOUt3ZWVobGpDbGpsNDBUN2lYZUxlMVFVT2dn?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01QlgyWmZjM194T2o5bDhsandPY1JNelJxSkVYazB6eG9wWFRWb1FaRVBCczJuM3VMQXJXYTE3Zlh6Z2VOVDdTTDNaVkw5ZDFfZDJhcmJXOEp4UDQ?oc=5",
@@ -5910,6 +5946,7 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENEFxS05NX1ltNGI1UVlaOVRjUVFlTi1wc0E3LVF6VmUzcVJOREVEV0xOaXcyWGR2d2JZNFEtZ0p4eHVOZkVaVkw3STdZS3R1LVpEd0tvUnZORzA?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FdUptbG9oUG85U3VCdDZPc2xhV2UwUjAzOElMM3NPcHpiWDFaY0NQZmNtRUpwa1pEX1ZMUXBPa0oySEFSSjRiN3N0a2R6QmF6WHd2MVJhdmRiNWc?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IV1dhVW9sYkNhTjVrWV91UXFrbGJRbFlSZF91UmNzazE0ejR5UnAybHVKQ25jaEszb1REa3ZGWmE3ZUVsODNucjZvd0xFMm5mOGhxQ2hHSjBDVDg?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LaEd2bXYyXy1iaTIzc0lJVWNJSmZfbTlBeVBxTkF4Ty1DVnYxMnlnbmxHMkhVVmxaR2Q0N3pvTUtYQ1dCVGZybmliTFVoVWRIV1lVREJWV2NXNXM?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMzUxQ05hdUNpdGF4bjFmbmxXVHFaRHRZWmRtRFNjcnVGNEsyQzZFZ0RhSWZfZ3l2bDJPdWUzWmh1NTJfRXoxdFlIOXB5azBXejc2VDJZZjd1ekU?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MZUc5OXlrVzFiYV9CWC0yOWZSeEtFUlBLdzBoLWk1STQzVUFxbXI5eVdtb2hNa2hOZm9La3pTSTJfNXhWUWZiTC1tQVJxZUNWaDJMZjlJU1lwY0k?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Na1Ztck82VU1QZDNHd1lFTGFfT3ZmUklUX0xyUEd4c2JBeXZ5ekk0WXJrNFItOWFpRWNTMW10MkU0cUJpVGpMYkpXS09FaGxBNVlDVUljdXYzM2c?oc=5",
@@ -5988,6 +6025,7 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlZnlzZ1EwQTZYNW1yU0ZIZU01UGNwWjFtRXY1bGx6U2VFNHFEWFVtOUdBdGNsdEd0ekJlZndieU5UQWhhRWlIWDNLRWFBclBCWExXMVlybEdzZ2c?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrcG5LVGo5S25aRklLZjFzZVVkNkNoUjNXZ2xjbEpnNTBfMXNqcTVLQkt5WHVOczBBYTFaSnNSYUlOOWRxenVKNV9RMnVQMWVXcnRjemNTNEx1ZnM?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuLWFoN21ENE9hdnp3OTVEMUY3QWdtTVZEbXNHdk9IV2o4Y19YQjgzNGNMenUzSmEtMTJKcU4taV9TWXhFdzBEYjlyb2RUWHVVZ3IySlAyZUVGcU0?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwN3hEYTQ4Z3ctZE9sYldiSWpiQzdaNE84cGxpRHd0cnRYQV9mTFY4VGhCaTRYWjByQ3gxNjdVV2MzbVJzVGRIZjFkRXZNZ3dRNW5CUlR3cy16ZTQ?oc=5",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUDJXbmM3SXFQWFZNaXRnRjN3Mll6WHlILVZkSm1mSlFlSzdkMUJ1NGY4TV9NcTJ5X0llZERsaHZmbTVPT0JkRy11N01aa3EzUWd1U004ZzI4bWc?oc=5",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZkZ5RGVZdHBFemdMMFU0ZjBhMjlMNGJiNkNHa2JmeHMwYk5yRUJHSkhHSUc3S3NCa0VxRmtoQnpwRDZaNlQ2cUFvRzAteE9rRkx1enVfcVU?oc=5",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV3NFYlZWR2Fmb2pFQmZRR0pEWFAzbmxGVV9la00wUkllSXBYaF9qRU0zM2NEdGVSU2hFenktaWozVkIwRDFDX0plWTV0RWNhT3RNQlRVVks?oc=5",
@@ -6119,6 +6157,7 @@
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUVhhS1MxUml6cGNfM3VpVjQtbzhvcWtERFRWNVFqVk1RWTV5RTBqMWZLMjltX2NzTmJkaktCcTFJV1B3ZksxVnBiLUZMcXlEZzlsSUxRR05SVUxh?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lTVl2ZHBXVlU4dEhzUmE3M2dLcGNDMUhJd2luMHpsQ2lPZm4xU0o2cjhsUUdleGpRNG8zUGVJRGM2SUlJMXNSbzBfR01jN2JmaWtMNTluVnIxME5U?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85QXdyUzJKQktYVlNOcDVZTzFiVElCdHAzeXA0VkhvNFpVY20zMWlqWjloQzFVU0hzQnVjQ3NEV0RmZ3dxQmlVSXg1T0xnNmZXdE8yVjcwOU1zd2FI?oc=5",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96LWw2LTh2RGU0bEt2dF9hQ0Y1VW5Za2gxc0FDWEQzcTZTcjhGQTBHLTBvbThiNXM5R1hIWUNxN1FGYWlDUU9HZGQ2YzRKWXlqWU9yLTAtY1NPN2xv?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BLVJKVjJyZmdWaEtMRG1XZjJxUE93YnhwYXRFRnZtamtwT2swNU55QlhsbUhET3NyTVkyTXhZeFJSa2JkNUpUZ1hFZEh5cUJEMUVjWlBaSXNtdkVC?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTGNaMllfZ1RuLXc3Y09oaTdXSEVWa2VtV2FCZ2Z4bHdoaHZqeERCS0ROUmt5SkR0QVIzQkExRGhPX3I4d3htdklZdmg1WGtQWG9MQUt5VW13cjJW?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YNS1nVnQ2b01XenJTWUxNVjIxQVR6cHFSQTlhcEFsb1Y4WEpvR0daZWRCZ2FPTGpBQ3k1NGhUZW5xN1V0RzlfamZ4Y0lsUDNkOHFMMkJfWlRvanVf?oc=5",
@@ -6310,6 +6349,7 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5jUzRWZUMwWlB3SVFkcVNQMVQyRTlONEVBYmhSLWJEc19obll1Vnc1YmZITmlNa2VKN1hDQUZhZ1J4N1BQeTVORkJhOFV0aTFJV3dmTEs2UFVPc092VHBuY3FKcnNaN1NuWk1Pako0Q3ZvQQ?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5nd2NUdXlISTNPUDE0Y3pHMVdjOTZ2TVZrT2VQejdxV1VKWHhybUpvTTZNR0ZLSTNuN2FJeDJaa3J4OWVBNloxNFdQLV81azJHdnRfTlQxVzE1ZVJDa1hsbmZPLUlmQlhWVjJ3NloxNDI3Zw?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5sREFxVHQyU2RUNUV4VmF6SUdGUUdrV0VFdGJYV1RjeFFPOVFldkJZUGpxSmNpbVp3MFU2eXlXVnBiYU1BQ0o5ZFJXc2pFc2FrMUNocFVUMDcxQ1Zlbm1oand1VWFkV1dzX2QwRzFBaUU3dw?oc=5",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5ySkYxSFVILUJtQ21YU3R3RW1idUV3Yl9IMUtKVXd1TEhBOExZT3drUl9wRHNCVVBHRXVUQ2drVzFSbC00YUhqb1YtbHR5X1VSemI1X2E5TFR4WXRVT19zSHJFS2d0cG9YUkNYX09PZ3V2dw?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcFh0Z3d4NFplOExJcnRseWdzZzUwRVdNS2RlTnpMZ0RnWm85cFpMTzFmZTFJQlVxMUJZNjNaT191QWVFWGZnTHJpLUxtTTU0X0YxcEdnc3hia3hYdjlERHc5dE9YOFZfSXZ6T3htb1FPZw?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE9odzNXeFBzakZhQTBTQVRVRG5sSTNkeWtJbURyTDBPbjEyTzg0VkpKUFRkRmU1OENVX1BES0s5elNvdkNUSEFlRU4zcGsyenlaVWQxWkhlSm5YeDJ0MENFSF9SVGowMWhsaWo3TS12dHd0UQ?oc=5",
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBadEZjZnBPUFJlYmlFd0wxbzNjSUxfNkZIOU9zblduRUpiSGtIeVdRWW5ycl9qdXJGYUg0dERxZ2xscThLd29xTVYzbWEtdlZBUF9tMzNBeV9DR1Q2dFZGbzFZNklrVG9PZmktaHVrenNNUQ?oc=5",
