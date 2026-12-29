@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-29T03:00:19+00:00",
+ "updated": "2026-12-29T11:10:34+00:00",
  "briefing": {
-  "headline": "Cancer, mental health and environmental exposures",
-  "period": "Dec 22–28",
-  "made": "2026-12-28T20:05:53+00:00",
+  "headline": "Cancer, dementia and mental health",
+  "period": "Dec 23–29",
+  "made": "2026-12-29T11:10:34+00:00",
   "bullets": [
    {
     "text": "Yale School of Medicine researchers are building an AI model of the progression of neurofibromatosis type 2 tumors.",
     "source": "Yale",
     "url": "https://medicine.yale.edu/news-article/reducing-uncertainty-rare-brain-tumor-disease/",
     "theme": "cancer"
+   },
+   {
+    "text": "MIT McGovern Institute neuroscientists shed new light on the features and function of the brain’s signaling stations, with implications for autism spectrum disorder, schizophrenia, and Alzheimer’s disease.",
+    "source": "MIT",
+    "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+    "theme": "dementia"
    },
    {
     "text": "Community-Engaged Research Working Group in Environmental Health",
@@ -24,22 +30,10 @@
     "theme": "environmental exposures"
    },
    {
-    "text": "MIT McGovern Institute neuroscientists shed new light on the features and function of the brain’s signaling stations, with implications for autism spectrum disorder, schizophrenia, and Alzheimer’s disease.",
-    "source": "MIT",
-    "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
-    "theme": "dementia"
-   },
-   {
     "text": "MIT News highlights some of its most-read stories covering MIT research from 2026.",
     "source": "MIT",
     "url": "https://news.mit.edu/2026/mit-top-research-stories-1222",
     "theme": "sleep"
-   },
-   {
-    "text": "Public messaging for summer concurrent risks",
-    "source": "University College London",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jVkViMGxfeG5PR3EzaW91UUQ4U3ZfTVBjUXJmQTlMQkwzWFNsSGJzMm1nWHBJTUVIV1JJeXpsbG5FVTAzOWFzRmNTUEF5alFOUjRkNHcwbGJEbjQ?oc=5",
-    "theme": "aging"
    }
   ]
  },
