@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45:02+00:00",
+ "updated": "2026-12-30T07:58:27+00:00",
  "briefing": {
   "headline": "Cancer, dementia and mental health",
   "period": "Dec 23–29",
@@ -38,6 +38,20 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jMzRUajktU1gzUFd0RTFNWFItU2I4dElVUk9mWlZKRlZqYUlRVUU3SlVMRjBkaVFOcXNXbk9KVVlNMHdDUGZSQjFpX2F6Q05F?oc=5",
+   "title": "Risk factors for the development of breast cancer",
+   "source": "Harvard",
+   "desk": "news",
+   "published": "2026-12-29T19:19:17+00:00",
+   "seen": "2026-12-30T07:58:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "longevity"
+   ]
+  },
   {
    "url": "https://news.berkeley.edu/2026/12/29/with-the-aid-of-a-video-game-neuroscientists-map-every-brain-area-we-use-to-navigate-the-world/",
    "title": "With the aid of a video game, neuroscientists map every brain area we use to navigate the world",
@@ -340,7 +354,7 @@
     "neighborhood"
    ],
    "description": "Older adults who live in neighborhoods that combine substantial greenery with nearby amenities may experience better brain health than those who live in predominantly urban or very rural areas, say University of Michigan researchers.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Older adults who live in neighborhoods that combine substantial greenery with nearby amenities may experience better brain health than those who live in predominantly urban or very rural areas, say University of…",
    "tags": [
     "brain"
@@ -729,7 +743,7 @@
     "weight loss"
    ],
    "description": "For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan-led study finds.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health…",
    "tags": [
     "longevity"
@@ -750,7 +764,7 @@
     "pain"
    ],
    "description": "People who live with chronic pain often feel depressed, but among Black older adults, feeling lonely or isolated may contribute more to their depression than the pain itself, a new University of Michigan study found.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "People who live with chronic pain often feel depressed, but among Black older adults, feeling lonely or isolated may contribute more to their depression than the pain itself, a new University of Michigan study found.",
    "tags": [
     "brain",
@@ -6250,6 +6264,7 @@
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzQ1RhUTdHRzJ1ZXItS2IzSGJPTzFEeHJaMUVXUzVrUVhzUm1KODhFX21hUkhNeDJUNHlyU0dWUVNsdkZ5QmYyR1pUVThLRnE5OVd0UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBILUVRTzh0cHhzcTRaeUN1NXdvc0lURzBTdy1XZzNYdmZvaVJnYmdTYjNUWGthTVhrQkhNM0phTlR4b1JQUF9uNnMxRE9BaTJHUDlLeA?oc=5",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsYXlRdkFmSWxoS25iTXdrZjFuZ0FsRUVVWTJhYmpIbFpBZ1I2cFRMdDVBWm9EdXR2NndDUURUdHJoako5akhseTMxVWJfdThDOXE4SA?oc=5",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Wkl2VHdHSjB3cVY4NlJ3NkdDZ1hBTno5RTlJVmVlODdCb3BRc19ZWDNvT2FpLXJ3a2RUN2h1LWFRMm5zSmVXUlVrQlB6OG5xdWZoQ3RR?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WUXl5YnVHbGtKTFl4YXpteHRsN0pNUUFRRzBpQWkyV2d4TVNqeFp5OUtNN29fem5PaG9XRlpoVGxlaW5NYUlpWGw4NDVtSnl2VWFIU01B?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUjFiV1hfbmNvTTA5UlltTG5FYURBbkNxUXJWVVVfaGtPb0hXYW02OFJvLXNNMVpzRmxUVlQ1aFlCSUhoRDNSTnZIalFrdXRaWlZ2bEFn?oc=5",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pa2JVUE9Kdk45TGkxdERjNFJjZG5rOFo2VzhtT09HdzBJMG5haGtTTVlEeFl0RU5CZm9lVUZVS3g3aXlVUTBIeG1yUU1STTBGMGpFeVlR?oc=5",
@@ -6858,6 +6873,7 @@
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZjE0Qi1uMjJVRGpkb3hybTFzT0pmSkNtSHlqelBWS1BFLUg2QmRhSXFzY0hacFlESmlmV0drdWRxRFZIT1FrMU1pZVlFc0pxSGE4Umg4cGM4UnVwcDk0UG1Lc3FWb0FfQjlXb0VnZTBkcDFzVUdRZEtyaUhkc2M?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVXM0V0FNdXZVQkk1VVBRTWhaaEFkMnYxZHc5UjgyaThFRC1GQk11VGphQjVLVExPRkV4R193NF9DMXVnOV9ZR3YyMWhJZ3p4S2gwb3FQUlc1bXZ5Z2VrWlFjNFZRVzRLazdDVnMxZWtSNWotQ0JSaUpTc0ozXzg?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wcGMwU3dndGE2VWJ2NnhRams0RHJTLWkydlBxaFZpX2JCRU1seGtDNi15cHNtMnpkaEVyX1IxQ1VlYVBOdXdfbng5THgtM2g3RTg0S0EwTlhqaXdNOEFyNUJtUTlDZlhXdXc0MWRlN1l5cWNiVVo0em9iTEU?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VlNQdWluRGx3OGpVZUs0VmJHY1hjTEVTVWMxVVJLNWg4WHNuZ3psUnhJSVl0TkxyRDFpRzhSUThkMXZGYWVyc011bkRRRk01dXBHbmxCZzB1N2g2M3FSNDJZOHVfcHZwbGt1WTg5aHU2SnJVMEh1ZlBZX00?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ERjBac2hkMlBnYW1DRVhYWm5DemdQMFF6VnBwOGdBUGRsREpCVm45MVpXQi1Yc2lNX1FUWkpJN0kxdUpWWUhBSHZySEpsWm4wM1ltc2N1U2xUQmZVVGVMNWpQZWktVGV4UHpmZ1dPRDYweXozY1Q5RnY0U3o?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wcG9oVEhEeThnLVMtWTNRZmROMG1zLWp5aUJVUXpxcGE1QW95WlVJNVBnSlVyaWtFVUZsTXRhaGFaR1M1bkdNZ3d1bzc5Yi1tR3BEVWlwUUJ3V1dMMGtIakRSaFZ2MVk5RG9sT0NXR3J4STZUMWh6U2JzaDU?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zVDJvZ1ZfRjVtSVU3TFJsUi1TWGp5SkVTUXhVRnFMRTFVSkxuS0JkOHhuQTQtYmpENXdUWHlQbWNTYy1SZEZLMVl0OG1CZS1ocDk3ZEl6ZnE5T2JpQXFmS3Z1ZHYyaUhTc1ZTVnZGVGVYSzRTR3RyeVBTYjg?oc=5",
@@ -7577,6 +7593,7 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDBjNVN0U1U0Z042NmVKdmVRR2l6REpKRFkwR1hmcnczYTRWWVBLY2RZVVdrQWg1a2tOVk5DWmRhYjhoOVU4eEZLcUU4Nm1Rd09zY3V4V1UxaURUSUZWZ1RVb0dwS010ZFhaVS1zLThEXzJGSER0c0c3OG1ncmRSSlc4ZU5yZ0tnb3phSlJ4QkkyNGo2NEV0MVU5RTFzWGFqTDRVUkp6b3hGRTRyUmttc2NSOA?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1Bwd0RyNzFUMU56S0s5UVl5ZFlnNnM3SDltbnROakphZFA5NVpYa3dvNmFoZXNaNDRVY2NZV2lmZDhYUGJWTTlJcDl5NE9RalZNNjBmT1B4Y0V6NTFxMDNIUS1jVEFsM2FCMVh4eGFOTzlJeGo2SUxpTWdtT2hfXzlDdlYxSFJZY0RuendjLXpIZlNGamxGTzM1eFNJTmJrQzBubnFVcDUwdDU2S05yN3dQQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXy1vcnNrYkZiSF81S09mbXRmSHpwVFVJbDVyMVF6WU40V0ZDRElxYmwzWDZkbzY5SE9sSFh5X2kyN3pwUDdxN2xGSXp2THFQbDVIS3pzQUxRRGp4dUgtc0lmM2FCZEFQaDV4WnRhRHNsWG9ia2Y3OWY2RThRWU8zYzlncU9GZk9raDVTSE8xcnNPVnBiT3BHQzUwSldQMF9kUFZXMC14c09oY1ZqdjdhUzc4UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM3VIWDdPWmJOdkJFeTJHT2cyTHh2dFZ0enVnTFVJTFh0bWVXWVBMNWY1eDVRenRNNlc1dkhJcEVjWTE4aWdVbHdmbmxNVEs4ZmhoemZfbmpoTnY4X2lkZnF5R0pKUTNuTmhIdjdHbDgyOEVNT2J4NkNJTVBIY3UwVk5nWHpxUEk2NGw5eWtIU3FSTHozdnVWZVhXam8wT1VJc1VfZEVzNmo2SGlfbDZfaEpKRQ?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklpX09pWDFLZzU3WC1jY0dmeUZxUHFhcTc2dm9DRTkyZmJKaTFVZWdra1NLTzd1aGFVUmtlNkdUbVNTWXJIckkyLVhMamM1clF6TzZuamo5aUVHdUs2RXEzazhKejE3NWM2aU5TajlBa29keXNoLVJzVVNUNVhBcmZ2YUVaVzRZTkZ2LTJkQXlrQzNURlJzYWR5WXBrWVVMVGxvekhIZWRHZGNsbi1lS0JERQ?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVJRQ1RVUmVKNWYzWXhHQU9VcVI1MW9OUDhiNlZTYVZWWjRXVm5CajluRFFOdWEzekFRMVBZWGxiREduRXVHNXJGbHdTOTBhSVNIbmxJRXBjNmxseUZRSTJQc2VtSXJxMVRscmlyQ2U5RG5DUFY3MmVWN25ZM2k5VmpwdFhRQ0V4SlMyTmRUbkxlek5feDNBR0s2ZWw3WTJuTmNtQmJoRm94ZXNLSS1TLUZzcw?oc=5",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlBsWWJzZllQTkJkV1ZNcjBPVUlsSlFGYVl4SzhLbG9CQS1tMTNxWVF1LTVfeURUYnQ1ejBzRTM3a191NTA0dGZWSk03azF1ZEREQ0xjTlVYX1JhUUJBVWFXOERTd0pXd2NGNUxHM1hZa201Q1Q3YjlLMkdHRVhRdklBTzR4OWF5bVhOdFNHMTVEdXhCMG9kbmhsVS1tQk5CUTlYWmJIaUExYlhWX3VzSWZ2OE8?oc=5",
