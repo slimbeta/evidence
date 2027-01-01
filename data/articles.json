@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T08:28:12+00:00",
+ "updated": "2027-01-01T17:30:28+00:00",
  "briefing": {
-  "headline": "Cancer, dementia and environmental exposures",
-  "period": "Dec 25–31",
-  "made": "2026-12-31T11:07:08+00:00",
+  "headline": "Cancer, dementia and metabolic health",
+  "period": "Dec 26–Jan 1",
+  "made": "2027-01-01T17:30:28+00:00",
   "bullets": [
    {
     "text": "||The immune \"neighborhood\" around a pre-cancerous lesion may help researchers determine whether that lesion will become invasive cancer.",
@@ -12,10 +12,16 @@
     "theme": "cancer"
    },
    {
-    "text": "MIT McGovern Institute neuroscientists shed new light on the features and function of the brain’s signaling stations, with implications for autism spectrum disorder, schizophrenia, and Alzheimer’s disease.",
-    "source": "MIT",
-    "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+    "text": "Association between digital health indicators and psychosocial factors linked to dementia",
+    "source": "University College London",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdDRRT1E2TE1ELURrOG9hc2pJMDhiNUtyWlJvMEd6bGxDR3pLbmpOb25EMEdnSTlZVUNTNHlsdURqWlgtdlJnaU11RFV2VVJ4YkUzRmo1VktuUQ?oc=5",
     "theme": "dementia"
+   },
+   {
+    "text": "Diabetes and drug-resistant tuberculosis: priorities beyond host-pathogen metabolism",
+    "source": "University College London",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBySGNVNjJfdnN4TkxDemtrN1BuSlVyWm9lUjVKbFFtUUNvRDRmMmdMTXJRZXJxOHFMbm5PeXQ5Y2p6ME1HVkJkRTBpSDMtck5mc0xDM0M4UU1xQm8?oc=5",
+    "theme": "metabolic health"
    },
    {
     "text": "UC Berkeley researchers have refined a way to measure hyperlocal air pollution — and identify the sources of that dirty air.",
